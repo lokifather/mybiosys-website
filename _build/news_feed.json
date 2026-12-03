@@ -6302,5 +6302,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "kr-digital-device-usability-qa-rev2",
+  "date": "2026-11-27",
+  "region": "kr",
+  "svc": "usability",
+  "ko": {
+   "title": "식약처, 디지털의료기기 사용적합성 심사 질의응답집(안내서-1464-02) 개정",
+   "sum": "식품의약품안전처가 2026년 11월 27일 「디지털의료기기 사용적합성 심사 질의응답집」(민원인 안내서)을 개정했습니다.",
+   "points": [
+    "문서명은 「디지털의료기기 사용적합성 심사 질의응답집」(민원인 안내서)이며, 등록번호는 안내서-1464-02, 등록일은 2026년 11월 27일입니다. 식품의약품안전평가원 의료기기심사부가 작성했고, 대외적으로 법적 효력을 가지지 않아 참고로만 활용하도록 명시합니다.",
+    "개정 이력에 따르면 안내서-1464-01은 2025년 11월 「디지털의료기기 사용적합성 허가·심사 질의응답집」으로 제정되었고, 이번 안내서-1464-02(2026년 11월)에서는 소프트웨어 결과 해석 방법, 사용자 그룹 분류 등 기존 사례를 명확화하고 신규 사례를 추가했습니다.",
+    "디지털의료기기 인·허가 시 제출되는 ‘사용적합성에 관한 자료’와 관련하여 자주 묻는 질의사항 등을 설명하는 문서입니다.",
+    "구성은 Part 1 사용 사양서(Use Specification), Part 2 위해 요인 관련 사용 시나리오, Part 3 사용적합성 시험, Part 4 총괄 평가, Part 5 기타입니다."
+   ],
+   "check": "세부 내용은 안내서 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "MFDS revises Q&A collection on usability review of digital medical devices (안내서-1464-02)",
+   "sum": "On 27 November 2026 the Ministry of Food and Drug Safety revised the \"Q&A Collection on Usability Review of Digital Medical Devices\" (guidance for applicants).",
+   "points": [
+    "The document is titled \"Q&A Collection on Usability Review of Digital Medical Devices\" (guidance for applicants), registration number 안내서-1464-02, with a registration date of 27 November 2026. It was prepared by the Medical Device Evaluation Department of the National Institute of Food and Drug Safety Evaluation and states that it has no external legal effect and should be used for reference only.",
+    "According to its revision history, 안내서-1464-01 was established in November 2025 as the \"Q&A Collection on Usability Licensing and Review of Digital Medical Devices\"; in this version, 안내서-1464-02 (November 2026), existing cases such as how to interpret software results and classification of user groups were clarified and new cases were added.",
+    "The document explains frequently asked questions related to the \"usability data\" submitted for digital medical device approval and certification.",
+    "Its structure is Part 1 Use Specification, Part 2 Hazard-Related Use Scenarios, Part 3 Usability Test, Part 4 Summative Evaluation and Part 5 Others."
+   ],
+   "check": "Check the guidance original for details."
+  },
+  "zh": {
+   "title": "食品医药品安全处修订数字医疗器械可用性审查问答集(안내서-1464-02)",
+   "sum": "2026年11月27日,食品医药品安全处修订了《数字医疗器械可用性审查问答集》(申请人指南)。",
+   "points": [
+    "文件名为《数字医疗器械可用性审查问答集》(申请人指南),登记编号为안내서-1464-02,登记日期为2026年11月27日。由食品医药品安全评价院医疗器械审查部编写,并明确对外不具有法律效力,仅供参考。",
+    "根据修订历史,안내서-1464-01于2025年11月以《数字医疗器械可用性许可·审查问答集》制定;在本版안내서-1464-02(2026年11月)中,对软件结果解释方法、用户组分类等既有案例进行了明确,并增加了新案例。",
+    "该文件说明数字医疗器械许可·认证时提交的“可用性资料”相关的常见问题。",
+    "内容构成为:第1部分使用规范(Use Specification)、第2部分与危害因素相关的使用场景、第3部分可用性试验、第4部分总结性评价、第5部分其他。"
+   ],
+   "check": "详细内容请查阅指南原文。"
+  },
+  "ja": {
+   "title": "食品医薬品安全処、デジタル医療機器ユーザビリティ審査質疑応答集(안내서-1464-02)を改正",
+   "sum": "2026年11月27日、食品医薬品安全処は「デジタル医療機器ユーザビリティ審査質疑応答集」(申請者向けガイド)を改正しました。",
+   "points": [
+    "文書名は「デジタル医療機器ユーザビリティ審査質疑応答集」(申請者向けガイド)で、登録番号は안내서-1464-02、登録日は2026年11月27日です。食品医薬品安全評価院医療機器審査部が作成し、対外的な法的効力を持たないため参考としてのみ活用するよう明記されています。",
+    "改正履歴によると、안내서-1464-01は2025年11月に「デジタル医療機器ユーザビリティ許可・審査質疑応答集」として制定され、今回の안내서-1464-02(2026年11月)では、ソフトウェア結果の解釈方法、ユーザーグループの分類など既存事例の明確化と新規事例の追加が行われました。",
+    "デジタル医療機器の認可・許可時に提出される「ユーザビリティに関する資料」に関するよくある質問などを説明する文書です。",
+    "構成は、Part 1 使用仕様書(Use Specification)、Part 2 ハザードに関連する使用シナリオ、Part 3 ユーザビリティ試験、Part 4 総括評価、Part 5 その他です。"
+   ],
+   "check": "詳細はガイド原文をご確認ください。"
+  },
+  "es": {
+   "title": "El MFDS revisa la colección de preguntas y respuestas sobre la evaluación de la usabilidad de productos sanitarios digitales (안내서-1464-02)",
+   "sum": "El 27 de noviembre de 2026, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) revisó la «Colección de preguntas y respuestas sobre la evaluación de la usabilidad de productos sanitarios digitales» (guía para solicitantes).",
+   "points": [
+    "El documento se titula «Colección de preguntas y respuestas sobre la evaluación de la usabilidad de productos sanitarios digitales» (guía para solicitantes), con el número de registro 안내서-1464-02 y fecha de registro el 27 de noviembre de 2026. Fue elaborado por el Departamento de Evaluación de Productos Sanitarios del Instituto Nacional de Evaluación de la Seguridad de Alimentos y Medicamentos y declara que no tiene efecto jurídico externo y que debe utilizarse solo como referencia.",
+    "Según su historial de revisiones, 안내서-1464-01 se estableció en noviembre de 2025 como «Colección de preguntas y respuestas sobre la autorización y evaluación de la usabilidad de productos sanitarios digitales»; en esta versión, 안내서-1464-02 (noviembre de 2026), se aclararon casos existentes, como el método de interpretación de resultados del software y la clasificación de grupos de usuarios, y se añadieron nuevos casos.",
+    "El documento explica preguntas frecuentes relacionadas con los «datos de usabilidad» presentados para la autorización y certificación de productos sanitarios digitales.",
+    "Su estructura comprende la Parte 1 Especificación de uso, la Parte 2 Escenarios de uso relacionados con peligros, la Parte 3 Ensayo de usabilidad, la Parte 4 Evaluación sumativa y la Parte 5 Otros."
+   ],
+   "check": "Consulte el original de la guía para los detalles."
+  },
+  "pt": {
+   "title": "O MFDS revê a coletânea de perguntas e respostas sobre a avaliação da usabilidade de dispositivos médicos digitais (안내서-1464-02)",
+   "sum": "A 27 de novembro de 2026, o Ministério da Segurança dos Alimentos e Medicamentos (MFDS) reviu a «Coletânea de perguntas e respostas sobre a avaliação da usabilidade de dispositivos médicos digitais» (orientação para requerentes).",
+   "points": [
+    "O documento intitula-se «Coletânea de perguntas e respostas sobre a avaliação da usabilidade de dispositivos médicos digitais» (orientação para requerentes), com o número de registo 안내서-1464-02 e data de registo de 27 de novembro de 2026. Foi elaborado pelo Departamento de Avaliação de Dispositivos Médicos do Instituto Nacional de Avaliação da Segurança de Alimentos e Medicamentos e declara que não tem efeito jurídico externo e que deve ser utilizado apenas como referência.",
+    "De acordo com o seu histórico de revisões, o 안내서-1464-01 foi estabelecido em novembro de 2025 como «Coletânea de perguntas e respostas sobre a autorização e avaliação da usabilidade de dispositivos médicos digitais»; nesta versão, 안내서-1464-02 (novembro de 2026), foram clarificados casos existentes, como o método de interpretação dos resultados do software e a classificação de grupos de utilizadores, e foram acrescentados novos casos.",
+    "O documento explica perguntas frequentes relacionadas com os «dados de usabilidade» apresentados para a autorização e certificação de dispositivos médicos digitais.",
+    "A sua estrutura compreende a Parte 1 Especificação de utilização, a Parte 2 Cenários de utilização relacionados com perigos, a Parte 3 Ensaio de usabilidade, a Parte 4 Avaliação sumativa e a Parte 5 Outros."
+   ],
+   "check": "Consulte o original da orientação para os detalhes."
+  },
+  "ru": {
+   "title": "MFDS пересмотрело сборник вопросов и ответов по экспертизе эксплуатационной пригодности цифровых медицинских изделий (안내서-1464-02)",
+   "sum": "27 ноября 2026 года Министерство безопасности пищевых продуктов и лекарственных средств (MFDS) пересмотрело «Сборник вопросов и ответов по экспертизе эксплуатационной пригодности цифровых медицинских изделий» (руководство для заявителей).",
+   "points": [
+    "Документ называется «Сборник вопросов и ответов по экспертизе эксплуатационной пригодности цифровых медицинских изделий» (руководство для заявителей), регистрационный номер — 안내서-1464-02, дата регистрации — 27 ноября 2026 года. Подготовлен Отделом экспертизы медицинских изделий Национального института оценки безопасности пищевых продуктов и лекарственных средств; в нём указано, что документ не имеет внешней юридической силы и используется только для справки.",
+    "Согласно истории изменений, 안내서-1464-01 был составлен в ноябре 2025 года как «Сборник вопросов и ответов по разрешению и экспертизе эксплуатационной пригодности цифровых медицинских изделий»; в данной версии 안내서-1464-02 (ноябрь 2026 года) уточнены существующие примеры, такие как способ интерпретации результатов программного обеспечения и классификация групп пользователей, и добавлены новые примеры.",
+    "Документ разъясняет часто задаваемые вопросы, связанные с «данными об эксплуатационной пригодности», представляемыми при разрешении и сертификации цифровых медицинских изделий.",
+    "Структура: часть 1 «Спецификация использования», часть 2 «Сценарии использования, связанные с источниками опасности», часть 3 «Испытание эксплуатационной пригодности», часть 4 «Итоговая оценка», часть 5 «Прочее»."
+   ],
+   "check": "Подробности см. в оригинале руководства."
+  },
+  "fr": {
+   "title": "Le MFDS révise le recueil de questions-réponses sur l'évaluation de l'aptitude à l'utilisation des dispositifs médicaux numériques (안내서-1464-02)",
+   "sum": "Le 27 novembre 2026, le ministère de la Sécurité des aliments et des médicaments (MFDS) a révisé le « Recueil de questions-réponses sur l'évaluation de l'aptitude à l'utilisation des dispositifs médicaux numériques » (guide destiné aux demandeurs).",
+   "points": [
+    "Le document s'intitule « Recueil de questions-réponses sur l'évaluation de l'aptitude à l'utilisation des dispositifs médicaux numériques » (guide destiné aux demandeurs), numéro d'enregistrement 안내서-1464-02, avec une date d'enregistrement au 27 novembre 2026. Il a été préparé par le Département d'évaluation des dispositifs médicaux de l'Institut national d'évaluation de la sécurité des aliments et des médicaments et indique qu'il n'a pas d'effet juridique externe et ne doit être utilisé qu'à titre de référence.",
+    "Selon son historique de révisions, le 안내서-1464-01 a été établi en novembre 2025 sous le titre « Recueil de questions-réponses sur l'autorisation et l'évaluation de l'aptitude à l'utilisation des dispositifs médicaux numériques » ; dans cette version, 안내서-1464-02 (novembre 2026), des cas existants, tels que la méthode d'interprétation des résultats du logiciel et la classification des groupes d'utilisateurs, ont été clarifiés et de nouveaux cas ont été ajoutés.",
+    "Le document explique les questions fréquemment posées relatives aux « données d'aptitude à l'utilisation » soumises pour l'autorisation et la certification des dispositifs médicaux numériques.",
+    "Sa structure comprend la Partie 1 Spécification d'utilisation, la Partie 2 Scénarios d'utilisation liés aux dangers, la Partie 3 Essai d'aptitude à l'utilisation, la Partie 4 Évaluation sommative et la Partie 5 Autres."
+   ],
+   "check": "Consultez l'original du guide pour les détails."
+  },
+  "de": {
+   "title": "MFDS überarbeitet die Frage-und-Antwort-Sammlung zur Gebrauchstauglichkeitsprüfung digitaler Medizinprodukte (안내서-1464-02)",
+   "sum": "Am 27. November 2026 hat das Ministerium für Lebensmittel- und Arzneimittelsicherheit (MFDS) die „Frage-und-Antwort-Sammlung zur Gebrauchstauglichkeitsprüfung digitaler Medizinprodukte“ (Leitfaden für Antragsteller) überarbeitet.",
+   "points": [
+    "Das Dokument trägt den Titel „Frage-und-Antwort-Sammlung zur Gebrauchstauglichkeitsprüfung digitaler Medizinprodukte“ (Leitfaden für Antragsteller) mit der Registrierungsnummer 안내서-1464-02 und dem Registrierungsdatum 27. November 2026. Es wurde von der Abteilung für Medizinproduktebewertung des Nationalen Instituts für die Bewertung der Lebensmittel- und Arzneimittelsicherheit erstellt und gibt an, keine externe Rechtswirkung zu haben und nur als Referenz zu dienen.",
+    "Laut Änderungsverlauf wurde 안내서-1464-01 im November 2025 als „Frage-und-Antwort-Sammlung zur Zulassung und Prüfung der Gebrauchstauglichkeit digitaler Medizinprodukte“ erstellt; in dieser Fassung, 안내서-1464-02 (November 2026), wurden bestehende Fälle wie die Methode zur Interpretation von Softwareergebnissen und die Klassifizierung von Benutzergruppen präzisiert und neue Fälle hinzugefügt.",
+    "Das Dokument erläutert häufig gestellte Fragen zu den „Gebrauchstauglichkeitsunterlagen“, die bei der Zulassung und Zertifizierung digitaler Medizinprodukte eingereicht werden.",
+    "Der Aufbau umfasst Teil 1 Gebrauchsspezifikation, Teil 2 gefährdungsbezogene Nutzungsszenarien, Teil 3 Gebrauchstauglichkeitsprüfung, Teil 4 summative Bewertung und Teil 5 Sonstiges."
+   ],
+   "check": "Einzelheiten entnehmen Sie dem Original des Leitfadens."
+  },
+  "src": [
+   [
+    "식품의약품안전처 게시글",
+    "MFDS (Ministry of Food and Drug Safety) post",
+    "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16010&srchFr=&srchTo=&srchWord=&srchTp=0&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&Data_stts_gubun=C1004&page=1",
+    {
+     "zh": "食品医药品安全处公告帖",
+     "ja": "食品医薬品安全処 投稿",
+     "es": "Publicación del MFDS",
+     "pt": "Publicação do MFDS",
+     "ru": "Публикация MFDS",
+     "fr": "Publication du MFDS",
+     "de": "Beitrag des MFDS"
+    }
+   ]
+  ]
  }
 ]
