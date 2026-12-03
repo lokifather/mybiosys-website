@@ -6060,5 +6060,108 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "kr-software-component-specification-considerations",
+  "date": "2026-11-30",
+  "region": "kr",
+  "svc": "cybersecurity",
+  "ko": {
+   "title": "식약처, 의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항 제정",
+   "sum": "식품의약품안전처가 2026년 11월 30일 「의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항」(안내서-1565-01)을 제정했습니다.",
+   "points": [
+    "문서명은 「의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항」이며, 등록번호는 안내서-1565-01입니다. 고시일과 등록일은 모두 2026년 11월 30일입니다.",
+    "식약처는 이 문서를 제정하였음을 알리며 업무에 참고하도록 안내했습니다."
+   ],
+   "check": "세부 내용은 안내서 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "MFDS establishes considerations for analysis and evaluation of medical device software component specifications",
+   "sum": "On 30 November 2026 the Ministry of Food and Drug Safety established \"Considerations for Analysis and Evaluation of Medical Device Software Component Specifications\" (안내서-1565-01).",
+   "points": [
+    "The document is titled \"Considerations for Analysis and Evaluation of Medical Device Software Component Specifications\" and carries registration number 안내서-1565-01. Its notification date and registration date are both 30 November 2026.",
+    "MFDS announced the establishment of the document and asked that it be referred to in work."
+   ],
+   "check": "Check the guidance original for details."
+  },
+  "zh": {
+   "title": "食品医药品安全处制定医疗器械软件组成部分明细表分析及评价考虑事项",
+   "sum": "2026年11月30日,食品医药品安全处制定了《医疗器械软件组成部分明细表分析及评价考虑事项》(안내서-1565-01)。",
+   "points": [
+    "文件名为《医疗器械软件组成部分明细表分析及评价考虑事项》,登记编号为안내서-1565-01。公告日期和登记日期均为2026年11月30日。",
+    "食品医药品安全处通知已制定该文件,并请在工作中参考。"
+   ],
+   "check": "详细内容请查阅指南原文。"
+  },
+  "ja": {
+   "title": "食品医薬品安全処、医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項を制定",
+   "sum": "2026年11月30日、食品医薬品安全処は「医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項」(안내서-1565-01)を制定しました。",
+   "points": [
+    "文書名は「医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項」で、登録番号は안내서-1565-01です。告示日と登録日はいずれも2026年11月30日です。",
+    "食品医薬品安全処は、この文書を制定したことを知らせ、業務の参考とするよう案内しました。"
+   ],
+   "check": "詳細はガイド原文をご確認ください。"
+  },
+  "es": {
+   "title": "El MFDS establece las consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios",
+   "sum": "El 30 de noviembre de 2026, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) estableció las «Consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios» (안내서-1565-01).",
+   "points": [
+    "El documento se titula «Consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios» y tiene el número de registro 안내서-1565-01. Sus fechas de notificación y de registro son ambas el 30 de noviembre de 2026.",
+    "El MFDS comunicó el establecimiento del documento y pidió que se consulte en el trabajo."
+   ],
+   "check": "Consulte el original de la guía para los detalles."
+  },
+  "pt": {
+   "title": "O MFDS estabelece as considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos",
+   "sum": "A 30 de novembro de 2026, o Ministério da Segurança dos Alimentos e Medicamentos (MFDS) estabeleceu as «Considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos» (안내서-1565-01).",
+   "points": [
+    "O documento intitula-se «Considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos» e tem o número de registo 안내서-1565-01. A data de notificação e a data de registo são ambas 30 de novembro de 2026.",
+    "O MFDS comunicou o estabelecimento do documento e pediu que seja consultado no trabalho."
+   ],
+   "check": "Consulte o original da orientação para os detalhes."
+  },
+  "ru": {
+   "title": "MFDS утвердило положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий",
+   "sum": "30 ноября 2026 года Министерство безопасности пищевых продуктов и лекарственных средств (MFDS) утвердило документ «Положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий» (안내서-1565-01).",
+   "points": [
+    "Документ называется «Положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий», регистрационный номер — 안내서-1565-01. Дата публикации и дата регистрации — 30 ноября 2026 года.",
+    "MFDS сообщило об утверждении документа и просило использовать его в работе в качестве справочного."
+   ],
+   "check": "Подробности см. в оригинале руководства."
+  },
+  "fr": {
+   "title": "Le MFDS établit les points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux",
+   "sum": "Le 30 novembre 2026, le ministère de la Sécurité des aliments et des médicaments (MFDS) a établi les « Points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux » (안내서-1565-01).",
+   "points": [
+    "Le document s'intitule « Points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux » et porte le numéro d'enregistrement 안내서-1565-01. Ses dates de notification et d'enregistrement sont toutes deux le 30 novembre 2026.",
+    "Le MFDS a annoncé l'établissement du document et a demandé qu'il soit consulté dans le travail."
+   ],
+   "check": "Consultez l'original du guide pour les détails."
+  },
+  "de": {
+   "title": "MFDS legt Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte fest",
+   "sum": "Am 30. November 2026 hat das Ministerium für Lebensmittel- und Arzneimittelsicherheit (MFDS) die „Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte“ (안내서-1565-01) festgelegt.",
+   "points": [
+    "Das Dokument trägt den Titel „Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte“ und die Registrierungsnummer 안내서-1565-01. Bekanntmachungs- und Registrierungsdatum sind jeweils der 30. November 2026.",
+    "Das MFDS gab die Festlegung des Dokuments bekannt und bat darum, es bei der Arbeit heranzuziehen."
+   ],
+   "check": "Einzelheiten entnehmen Sie dem Original des Leitfadens."
+  },
+  "src": [
+   [
+    "식품의약품안전처 민원인 안내서 게시판",
+    "MFDS (Ministry of Food and Drug Safety) guidance board",
+    "https://www.mfds.go.kr/brd/m_1060/list.do",
+    {
+     "zh": "食品医药品安全处公告帖",
+     "ja": "食品医薬品安全処 投稿",
+     "es": "Publicación del MFDS",
+     "pt": "Publicação do MFDS",
+     "ru": "Публикация MFDS",
+     "fr": "Publication du MFDS",
+     "de": "Beitrag des MFDS"
+    }
+   ]
+  ]
  }
 ]
