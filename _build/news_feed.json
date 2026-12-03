@@ -5818,5 +5818,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "kr-focused-ultrasound-stimulation-review-guide",
+  "date": "2026-11-30",
+  "region": "kr",
+  "svc": "technical-documentation",
+  "ko": {
+   "title": "식약처, 집속형초음파자극시스템 심사 가이드라인 고시",
+   "sum": "식품의약품안전처가 2026년 11월 30일 집속형초음파자극시스템의 성능시험, 동물시험, 임상시험 요구사항을 담은 심사 가이드라인(안내서)을 고시했습니다.",
+   "points": [
+    "문서명은 「집속형초음파자극시스템 심사 가이드라인」이며, 등록번호는 안내서-1555-01, 분야는 의료기기입니다. 고시일과 등록일은 모두 2026년 11월 30일입니다.",
+    "식약처는 산업계 애로사항과 현장의견을 반영하여 해외에서도 인정 가능한 국제 수준의 심사기준을 담았다고 밝혔습니다.",
+    "사용목적별 성능시험(시험방법) 요구사항을 제안했습니다.",
+    "동물시험(시험항목 및 관찰시점) 요구사항과 임상시험 요구사항을 제안했습니다."
+   ],
+   "check": "세부 요건은 안내서 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "MFDS issues review guideline for focused ultrasound stimulation systems",
+   "sum": "On 30 November 2026 the Ministry of Food and Drug Safety issued a review guideline (guidance document) containing performance test, animal study and clinical trial requirements for focused ultrasound stimulation systems.",
+   "points": [
+    "The document is titled \"Review Guideline for Focused Ultrasound Stimulation Systems\" and carries registration number 안내서-1555-01, in the field of medical devices. Its notification date and registration date are both 30 November 2026.",
+    "MFDS states that the guideline reflects industry difficulties and field opinions and contains review criteria at an international level that can also be recognized overseas.",
+    "It proposes performance test (test method) requirements by intended use.",
+    "It proposes animal study requirements (test items and observation time points) and clinical trial requirements."
+   ],
+   "check": "Check the guidance original for detailed requirements."
+  },
+  "zh": {
+   "title": "食品医药品安全处发布聚焦超声刺激系统审查指南",
+   "sum": "2026年11月30日,食品医药品安全处发布了包含聚焦超声刺激系统性能试验、动物试验和临床试验要求的审查指南(指导文件)。",
+   "points": [
+    "文件名为《聚焦超声刺激系统审查指南》,登记编号为안내서-1555-01,领域为医疗器械。公告日期和登记日期均为2026年11月30日。",
+    "食品医药品安全处表示,该指南反映了产业界的困难和现场意见,包含海外也可认可的国际水平审查标准。",
+    "按预期用途提出了性能试验(试验方法)要求。",
+    "提出了动物试验(试验项目及观察时间点)要求和临床试验要求。"
+   ],
+   "check": "详细要求请查阅指南原文。"
+  },
+  "ja": {
+   "title": "食品医薬品安全処、集束型超音波刺激システム審査ガイドラインを告示",
+   "sum": "2026年11月30日、食品医薬品安全処は、集束型超音波刺激システムの性能試験、動物試験、臨床試験の要求事項を盛り込んだ審査ガイドライン(ガイド)を告示しました。",
+   "points": [
+    "文書名は「集束型超音波刺激システム審査ガイドライン」で、登録番号は안내서-1555-01、分野は医療機器です。告示日と登録日はいずれも2026年11月30日です。",
+    "食品医薬品安全処は、産業界の困難事項と現場の意見を反映し、海外でも認められうる国際水準の審査基準を盛り込んだと述べています。",
+    "使用目的別の性能試験(試験方法)の要求事項を提案しています。",
+    "動物試験(試験項目及び観察時点)の要求事項と臨床試験の要求事項を提案しています。"
+   ],
+   "check": "詳細な要件はガイド原文をご確認ください。"
+  },
+  "es": {
+   "title": "El MFDS publica la guía de evaluación de sistemas de estimulación por ultrasonido focalizado",
+   "sum": "El 30 de noviembre de 2026, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) publicó una guía de evaluación (documento de orientación) con los requisitos de ensayos de rendimiento, estudios en animales y ensayos clínicos para los sistemas de estimulación por ultrasonido focalizado.",
+   "points": [
+    "El documento se titula «Guía de evaluación de sistemas de estimulación por ultrasonido focalizado» y tiene el número de registro 안내서-1555-01, en el ámbito de los productos sanitarios. Su fecha de notificación y su fecha de registro son ambas el 30 de noviembre de 2026.",
+    "El MFDS indica que la guía refleja las dificultades del sector y las opiniones del ámbito práctico, y contiene criterios de evaluación de nivel internacional que también pueden ser reconocidos en el extranjero.",
+    "Propone requisitos de ensayos de rendimiento (métodos de ensayo) según la finalidad prevista.",
+    "Propone requisitos de estudios en animales (parámetros de ensayo y momentos de observación) y requisitos de ensayos clínicos."
+   ],
+   "check": "Consulte el original de la guía para los requisitos detallados."
+  },
+  "pt": {
+   "title": "O MFDS publica a orientação de avaliação de sistemas de estimulação por ultrassons focalizados",
+   "sum": "A 30 de novembro de 2026, o Ministério da Segurança dos Alimentos e Medicamentos (MFDS) publicou uma orientação de avaliação (documento de orientação) com os requisitos de ensaios de desempenho, estudos em animais e ensaios clínicos para sistemas de estimulação por ultrassons focalizados.",
+   "points": [
+    "O documento intitula-se «Orientação de avaliação de sistemas de estimulação por ultrassons focalizados» e tem o número de registo 안내서-1555-01, na área dos dispositivos médicos. A data de notificação e a data de registo são ambas 30 de novembro de 2026.",
+    "O MFDS indica que a orientação reflete as dificuldades do setor e as opiniões do terreno e contém critérios de avaliação de nível internacional, que também podem ser reconhecidos no estrangeiro.",
+    "Propõe requisitos de ensaios de desempenho (métodos de ensaio) por finalidade prevista.",
+    "Propõe requisitos de estudos em animais (itens de ensaio e momentos de observação) e requisitos de ensaios clínicos."
+   ],
+   "check": "Consulte o original da orientação para os requisitos detalhados."
+  },
+  "ru": {
+   "title": "MFDS опубликовало руководство по экспертизе систем фокусированной ультразвуковой стимуляции",
+   "sum": "30 ноября 2026 года Министерство безопасности пищевых продуктов и лекарственных средств (MFDS) опубликовало руководство по экспертизе (методический документ) с требованиями к испытаниям характеристик, исследованиям на животных и клиническим испытаниям систем фокусированной ультразвуковой стимуляции.",
+   "points": [
+    "Документ называется «Руководство по экспертизе систем фокусированной ультразвуковой стимуляции», регистрационный номер — 안내서-1555-01, область — медицинские изделия. Дата публикации и дата регистрации — 30 ноября 2026 года.",
+    "MFDS сообщает, что руководство учитывает трудности отрасли и мнения с мест и содержит критерии экспертизы международного уровня, которые могут признаваться и за рубежом.",
+    "Предлагаются требования к испытаниям характеристик (методам испытаний) в зависимости от назначения.",
+    "Предлагаются требования к исследованиям на животных (показатели испытаний и сроки наблюдения) и к клиническим испытаниям."
+   ],
+   "check": "Подробные требования см. в оригинале руководства."
+  },
+  "fr": {
+   "title": "Le MFDS publie la ligne directrice d'évaluation des systèmes de stimulation par ultrasons focalisés",
+   "sum": "Le 30 novembre 2026, le ministère de la Sécurité des aliments et des médicaments (MFDS) a publié une ligne directrice d'évaluation (document d'orientation) contenant les exigences relatives aux essais de performance, aux études sur l'animal et aux essais cliniques pour les systèmes de stimulation par ultrasons focalisés.",
+   "points": [
+    "Le document s'intitule « Ligne directrice d'évaluation des systèmes de stimulation par ultrasons focalisés » et porte le numéro d'enregistrement 안내서-1555-01, dans le domaine des dispositifs médicaux. Sa date de notification et sa date d'enregistrement sont toutes deux le 30 novembre 2026.",
+    "Le MFDS indique que la ligne directrice reflète les difficultés du secteur et les avis du terrain et contient des critères d'évaluation de niveau international pouvant également être reconnus à l'étranger.",
+    "Elle propose des exigences d'essais de performance (méthodes d'essai) selon la destination.",
+    "Elle propose des exigences pour les études sur l'animal (éléments d'essai et moments d'observation) et pour les essais cliniques."
+   ],
+   "check": "Consultez l'original de la ligne directrice pour les exigences détaillées."
+  },
+  "de": {
+   "title": "MFDS veröffentlicht Prüfleitlinie für fokussierte Ultraschall-Stimulationssysteme",
+   "sum": "Am 30. November 2026 hat das Ministerium für Lebensmittel- und Arzneimittelsicherheit (MFDS) eine Prüfleitlinie (Leitfaden) mit Anforderungen an Leistungsprüfungen, Tierversuche und klinische Prüfungen für fokussierte Ultraschall-Stimulationssysteme veröffentlicht.",
+   "points": [
+    "Das Dokument trägt den Titel „Prüfleitlinie für fokussierte Ultraschall-Stimulationssysteme“ und die Registrierungsnummer 안내서-1555-01, Bereich Medizinprodukte. Bekanntmachungsdatum und Registrierungsdatum sind jeweils der 30. November 2026.",
+    "Das MFDS gibt an, dass die Leitlinie Schwierigkeiten der Industrie und Rückmeldungen aus der Praxis berücksichtigt und Prüfkriterien auf internationalem Niveau enthält, die auch im Ausland anerkannt werden können.",
+    "Sie schlägt Anforderungen an Leistungsprüfungen (Prüfmethoden) nach Zweckbestimmung vor.",
+    "Sie schlägt Anforderungen an Tierversuche (Prüfpunkte und Beobachtungszeitpunkte) sowie an klinische Prüfungen vor."
+   ],
+   "check": "Einzelheiten zu den Anforderungen entnehmen Sie dem Original der Leitlinie."
+  },
+  "src": [
+   [
+    "식품의약품안전처 민원인 안내서 게시판",
+    "MFDS (Ministry of Food and Drug Safety) guidance board",
+    "https://www.mfds.go.kr/brd/m_1060/list.do",
+    {
+     "zh": "食品医药品安全处 指南公告栏",
+     "ja": "食品医薬品安全処 ガイド掲示板",
+     "es": "Tablón de guías del MFDS",
+     "pt": "Quadro de orientações do MFDS",
+     "ru": "Раздел руководств MFDS",
+     "fr": "Tableau des lignes directrices du MFDS",
+     "de": "Leitfaden-Board des MFDS"
+    }
+   ]
+  ]
  }
 ]
