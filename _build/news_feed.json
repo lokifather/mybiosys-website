@@ -6423,5 +6423,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "us-fda-super-intelligence-terminology-eo-14434",
+  "date": "2026-11-16",
+  "region": "us",
+  "svc": "ai-medical-device",
+  "ko": {
+   "title": "FDA, 행정명령 14434호에 따라 새 문서에서 \"Super Intelligence\"·\"SI\" 용어 사용",
+   "sum": "미국 FDA가 2026년 11월 16일 행정명령 14434호에 따라 같은 날부터 새로 발행하는 대외 문서에 \"Artificial Intelligence\"·\"AI\" 대신 \"Super Intelligence\"·\"SI\"를 사용한다고 안내했습니다.",
+   "points": [
+    "행정명령 14434호(제목 \"Inaugurating the Era of Super Intelligence\")는 2026년 9월 29일 발령되었습니다. 행정부 부처와 기관이 \"법이 허용하는 최대 범위에서\" 공식 서신, 대외 소통, 웹사이트, 보고서, 정책 문서 등 법령이 아닌 문서에서 \"Artificial Intelligence\"와 \"AI\" 대신 \"Super Intelligence\"와 \"SI\"를 사용하도록 지시합니다. 제3조(a)는 법에 달리 정한 경우를 제외하고 SI를 15 U.S.C. 9401(3)에서 정의한 \"artificial intelligence\"에 포함되는 기술과 시스템으로 정의합니다.",
+    "FDA는 2026년 11월 16일부터 새로 발행하는 대외 문서와 소통에 \"해당되고 법이 허용하는 범위에서\" 새 용어를 사용합니다. 페이지에는 연방 기관이 AI 대신 SI를 사용하고 있으며 전환 기간 중 FDA 콘텐츠에서 두 용어가 모두 보일 수 있다는 안내문이 게시되어 있습니다.",
+    "기존 가이던스, 규정, 연방관보 공고 등 이미 발행된 문서는 현재 문구대로 유효하며, 각 문서의 다음 실질 개정 시 용어가 반영됩니다. 웹 콘텐츠, 양식, 전자 제출 템플릿, 데이터베이스는 정기 유지보수 주기에 따라 갱신되고 구체적인 일정은 제시되지 않았습니다. 법령이나 규정이 \"artificial intelligence\" 또는 \"AI\"를 사용하는 경우 FDA는 해당 표현을 그대로 인용합니다.",
+    "이 행정명령은 행정부 기관에 적용되며, FDA에 정보를 제출하는 스폰서, 신청자, 제조업체 등에게 새로운 요구사항을 만들지 않습니다. 확립된 명칭(established names), 고유명칭(proprietary names), 상표명(trade names), 표시사항(labeling)도 이에 포함됩니다."
+   ],
+   "check": "세부 내용은 FDA 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "FDA uses \"Super Intelligence\" and \"SI\" in new documents under Executive Order 14434",
+   "sum": "On 16 November 2026 the US FDA announced that, under Executive Order 14434, it uses \"Super Intelligence\" and \"SI\" instead of \"Artificial Intelligence\" and \"AI\" in newly issued public-facing documents from that date.",
+   "points": [
+    "Executive Order 14434, titled \"Inaugurating the Era of Super Intelligence\", was issued on 29 September 2026. It directs executive departments and agencies, \"to the maximum extent permitted by law\", to use \"Super Intelligence\" and \"SI\" instead of \"Artificial Intelligence\" and \"AI\" in official correspondence, public communications, websites, reports, policy documents and other non-statutory documents. Section 3(a) defines SI, except where otherwise provided by law, as the technologies and systems encompassed by the term \"artificial intelligence\" as defined in 15 U.S.C. 9401(3).",
+    "Beginning 16 November 2026, FDA uses the new terms in newly issued public-facing documents and communications, \"as applicable and permitted by law\". The page carries a notice that federal agencies are now using SI in place of AI and that both terms may appear across FDA content during the transition.",
+    "Existing guidance documents, regulations, Federal Register notices and other previously issued documents remain in effect as written, and terminology will be conformed at each document's next substantive revision. Web content, forms, electronic submission templates and databases will be updated on their normal maintenance cycles, and no specific timeline is given. Where a statute or regulation uses \"artificial intelligence\" or \"AI\", FDA will continue to quote and cite those terms as written.",
+    "The Order applies to executive agencies and does not create new requirements for sponsors, applicants, manufacturers or others who submit information to FDA, including for established names, proprietary names, trade names and labeling."
+   ],
+   "check": "Check the FDA original for details."
+  },
+  "zh": {
+   "title": "FDA依据第14434号行政命令在新文件中使用\"Super Intelligence\"和\"SI\"",
+   "sum": "2026年11月16日,美国FDA宣布,依据第14434号行政命令,自当日起在新发布的对外文件中使用\"Super Intelligence\"和\"SI\",取代\"Artificial Intelligence\"和\"AI\"。",
+   "points": [
+    "第14434号行政命令(标题为\"Inaugurating the Era of Super Intelligence\")于2026年9月29日发布。该命令指示行政部门和机构\"在法律允许的最大范围内\",在官方信函、对外沟通、网站、报告、政策文件及其他非法定文件中,使用\"Super Intelligence\"和\"SI\"取代\"Artificial Intelligence\"和\"AI\"。第3条(a)款规定,除法律另有规定外,SI指15 U.S.C. 9401(3)所定义的\"artificial intelligence\"一词所涵盖的技术和系统。",
+    "自2026年11月16日起,FDA在新发布的对外文件和沟通中\"在适用且法律允许的范围内\"使用新术语。页面载有提示:联邦机构正在以SI取代AI,过渡期间FDA内容中可能同时出现两个术语。",
+    "已发布的现有指南、法规、联邦公报公告及其他文件\"按原文继续有效\",术语将在各文件下一次实质性修订时统一。网站内容、表格、电子提交模板和数据库将按正常维护周期更新,未给出具体时间表。凡法律或法规使用\"artificial intelligence\"或\"AI\"之处,FDA将继续按原文引用。",
+    "该命令适用于行政机构,不会对向FDA提交信息的申办方、申请人、制造商或其他人产生新的要求,包括既定名称(established names)、专有名称(proprietary names)、商品名(trade names)和标签(labeling)。"
+   ],
+   "check": "详细内容请查阅FDA原文。"
+  },
+  "ja": {
+   "title": "FDA、大統領令14434号に基づき新規文書で「Super Intelligence」「SI」の用語を使用",
+   "sum": "2026年11月16日、米国FDAは、大統領令14434号に基づき、同日以降に新たに発行する対外文書で「Artificial Intelligence」「AI」に代えて「Super Intelligence」「SI」を使用すると案内しました。",
+   "points": [
+    "大統領令14434号(題名「Inaugurating the Era of Super Intelligence」)は2026年9月29日に発令されました。行政各省庁・機関に対し、「法律で許される最大限の範囲で」、公式書簡、対外コミュニケーション、ウェブサイト、報告書、政策文書など法令ではない文書において、「Artificial Intelligence」「AI」に代えて「Super Intelligence」「SI」を使用するよう指示しています。第3条(a)は、法律に別段の定めがある場合を除き、SIを15 U.S.C. 9401(3)で定義される「artificial intelligence」に含まれる技術およびシステムと定義しています。",
+    "2026年11月16日以降、FDAは新たに発行する対外文書およびコミュニケーションで「該当する場合で、法律で許される範囲で」新しい用語を使用します。ページには、連邦機関がAIに代えてSIを使用していること、移行期間中はFDAのコンテンツに両方の用語が表示される場合があることを示す通知が掲載されています。",
+    "既存のガイダンス、規則、連邦官報の告示など発行済みの文書は「現行の文言のまま」有効であり、各文書の次回の実質的な改訂時に用語が整合されます。ウェブコンテンツ、様式、電子提出テンプレート、データベースは通常の保守サイクルで更新され、具体的な時期は示されていません。法令や規則が「artificial intelligence」または「AI」を用いている場合、FDAはその表現を原文のまま引用します。",
+    "この大統領令は行政機関に適用され、FDAに情報を提出するスポンサー、申請者、製造業者などに新たな要件を課すものではありません。確立された名称(established names)、固有名称(proprietary names)、商標名(trade names)、表示(labeling)も含まれます。"
+   ],
+   "check": "詳細はFDA原文をご確認ください。"
+  },
+  "es": {
+   "title": "La FDA usa «Super Intelligence» y «SI» en los nuevos documentos en virtud de la Orden Ejecutiva 14434",
+   "sum": "El 16 de noviembre de 2026, la FDA de EE. UU. anunció que, en virtud de la Orden Ejecutiva 14434, usa «Super Intelligence» y «SI» en lugar de «Artificial Intelligence» y «AI» en los documentos públicos de nueva emisión desde esa fecha.",
+   "points": [
+    "La Orden Ejecutiva 14434, titulada «Inaugurating the Era of Super Intelligence», se emitió el 29 de septiembre de 2026. Ordena a los departamentos y organismos del poder ejecutivo que, «en la máxima medida permitida por la ley», usen «Super Intelligence» y «SI» en lugar de «Artificial Intelligence» y «AI» en la correspondencia oficial, las comunicaciones públicas, los sitios web, los informes, los documentos de política y otros documentos no legales. La sección 3(a) define SI, salvo disposición legal en contrario, como las tecnologías y sistemas comprendidos en el término «artificial intelligence» definido en 15 U.S.C. 9401(3).",
+    "A partir del 16 de noviembre de 2026, la FDA usa los nuevos términos en los documentos y comunicaciones públicos de nueva emisión, «según corresponda y lo permita la ley». La página incluye un aviso de que los organismos federales están usando SI en lugar de AI y de que ambos términos pueden aparecer en el contenido de la FDA durante la transición.",
+    "Las guías, reglamentos, avisos del Federal Register y otros documentos ya emitidos siguen vigentes tal como están redactados, y la terminología se ajustará en la próxima revisión sustancial de cada documento. El contenido web, los formularios, las plantillas de presentación electrónica y las bases de datos se actualizarán según sus ciclos normales de mantenimiento, sin que se indique un calendario concreto. Cuando una ley o un reglamento use «artificial intelligence» o «AI», la FDA seguirá citando esos términos tal como figuran.",
+    "La Orden se aplica a los organismos del poder ejecutivo y no crea nuevos requisitos para los patrocinadores, solicitantes, fabricantes u otras personas que presenten información a la FDA, incluidos los nombres establecidos (established names), los nombres propietarios (proprietary names), los nombres comerciales (trade names) y el etiquetado (labeling)."
+   ],
+   "check": "Consulte el original de la FDA para los detalles."
+  },
+  "pt": {
+   "title": "A FDA usa «Super Intelligence» e «SI» nos novos documentos ao abrigo da Ordem Executiva 14434",
+   "sum": "A 16 de novembro de 2026, a FDA dos EUA anunciou que, ao abrigo da Ordem Executiva 14434, usa «Super Intelligence» e «SI» em vez de «Artificial Intelligence» e «AI» nos documentos públicos de nova emissão a partir dessa data.",
+   "points": [
+    "A Ordem Executiva 14434, intitulada «Inaugurating the Era of Super Intelligence», foi emitida a 29 de setembro de 2026. Determina que os departamentos e organismos do poder executivo, «na máxima medida permitida por lei», usem «Super Intelligence» e «SI» em vez de «Artificial Intelligence» e «AI» na correspondência oficial, nas comunicações públicas, nos sítios Web, nos relatórios, nos documentos de política e noutros documentos não legais. A secção 3(a) define SI, salvo disposição legal em contrário, como as tecnologias e sistemas abrangidos pelo termo «artificial intelligence» definido em 15 U.S.C. 9401(3).",
+    "A partir de 16 de novembro de 2026, a FDA usa os novos termos nos documentos e comunicações públicos de nova emissão, «conforme aplicável e permitido por lei». A página inclui um aviso de que os organismos federais estão a usar SI em vez de AI e de que ambos os termos podem surgir no conteúdo da FDA durante a transição.",
+    "As orientações, regulamentos, avisos do Federal Register e outros documentos já emitidos mantêm-se em vigor tal como redigidos, e a terminologia será ajustada na próxima revisão substancial de cada documento. O conteúdo Web, os formulários, os modelos de submissão eletrónica e as bases de dados serão atualizados nos respetivos ciclos normais de manutenção, sem calendário específico. Quando uma lei ou um regulamento utilize «artificial intelligence» ou «AI», a FDA continuará a citar esses termos tal como constam.",
+    "A Ordem aplica-se aos organismos do poder executivo e não cria novos requisitos para os promotores, requerentes, fabricantes ou outras pessoas que submetam informação à FDA, incluindo os nomes estabelecidos (established names), os nomes de marca registada (proprietary names), os nomes comerciais (trade names) e a rotulagem (labeling)."
+   ],
+   "check": "Consulte o original da FDA para os detalhes."
+  },
+  "ru": {
+   "title": "FDA применяет термины «Super Intelligence» и «SI» в новых документах в соответствии с указом 14434",
+   "sum": "16 ноября 2026 года FDA США сообщило, что в соответствии с исполнительным указом 14434 с этой даты в новых публичных документах использует «Super Intelligence» и «SI» вместо «Artificial Intelligence» и «AI».",
+   "points": [
+    "Исполнительный указ 14434 под названием «Inaugurating the Era of Super Intelligence» издан 29 сентября 2026 года. Он предписывает ведомствам и учреждениям исполнительной власти «в максимально допустимой законом степени» использовать «Super Intelligence» и «SI» вместо «Artificial Intelligence» и «AI» в официальной переписке, публичных сообщениях, на веб-сайтах, в отчётах, политических документах и других документах, не являющихся нормативными актами. Раздел 3(a) определяет SI, если иное не предусмотрено законом, как технологии и системы, охватываемые термином «artificial intelligence» согласно 15 U.S.C. 9401(3).",
+    "С 16 ноября 2026 года FDA использует новые термины в новых публичных документах и сообщениях «в применимых случаях и в пределах, допускаемых законом». На странице размещено уведомление о том, что федеральные ведомства используют SI вместо AI и что в переходный период в материалах FDA могут встречаться оба термина.",
+    "Ранее изданные руководства, нормативные акты, уведомления Federal Register и другие документы «остаются в силе в прежней редакции», а терминология будет приведена в соответствие при следующем существенном пересмотре каждого документа. Веб-контент, формы, шаблоны электронной подачи и базы данных будут обновляться в обычном цикле обслуживания; конкретные сроки не указаны. Если закон или нормативный акт использует «artificial intelligence» или «AI», FDA продолжит цитировать эти термины в оригинальной формулировке.",
+    "Указ распространяется на ведомства исполнительной власти и не создаёт новых требований для спонсоров, заявителей, производителей и иных лиц, представляющих информацию в FDA, включая установленные наименования (established names), собственные наименования (proprietary names), торговые наименования (trade names) и маркировку (labeling)."
+   ],
+   "check": "Подробности см. в оригинале FDA."
+  },
+  "fr": {
+   "title": "La FDA utilise « Super Intelligence » et « SI » dans les nouveaux documents en vertu du décret 14434",
+   "sum": "Le 16 novembre 2026, la FDA américaine a annoncé qu'en vertu du décret exécutif 14434, elle utilise « Super Intelligence » et « SI » au lieu de « Artificial Intelligence » et « AI » dans les documents publics nouvellement émis à compter de cette date.",
+   "points": [
+    "Le décret exécutif 14434, intitulé « Inaugurating the Era of Super Intelligence », a été signé le 29 septembre 2026. Il demande aux départements et agences de l'exécutif, « dans toute la mesure permise par la loi », d'utiliser « Super Intelligence » et « SI » au lieu de « Artificial Intelligence » et « AI » dans la correspondance officielle, les communications publiques, les sites web, les rapports, les documents de politique et les autres documents non législatifs. La section 3(a) définit SI, sauf disposition légale contraire, comme les technologies et systèmes englobés par le terme « artificial intelligence » tel que défini à 15 U.S.C. 9401(3).",
+    "À compter du 16 novembre 2026, la FDA utilise les nouveaux termes dans les documents et communications publics nouvellement émis, « le cas échéant et dans la mesure permise par la loi ». La page comporte un avis indiquant que les agences fédérales utilisent SI à la place de AI et que les deux termes peuvent apparaître dans les contenus de la FDA pendant la transition.",
+    "Les lignes directrices, règlements, avis du Federal Register et autres documents déjà émis « restent en vigueur tels que rédigés », et la terminologie sera harmonisée lors de la prochaine révision substantielle de chaque document. Les contenus web, formulaires, modèles de soumission électronique et bases de données seront mis à jour selon leurs cycles de maintenance habituels, sans calendrier précis. Lorsqu'une loi ou un règlement emploie « artificial intelligence » ou « AI », la FDA continuera de citer ces termes tels qu'ils sont rédigés.",
+    "Le décret s'applique aux agences de l'exécutif et ne crée pas de nouvelles exigences pour les promoteurs, demandeurs, fabricants ou autres personnes qui soumettent des informations à la FDA, y compris pour les noms établis (established names), les noms exclusifs (proprietary names), les noms commerciaux (trade names) et l'étiquetage (labeling)."
+   ],
+   "check": "Consultez l'original de la FDA pour les détails."
+  },
+  "de": {
+   "title": "FDA verwendet gemäß Executive Order 14434 in neuen Dokumenten „Super Intelligence“ und „SI“",
+   "sum": "Am 16. November 2026 gab die US-amerikanische FDA bekannt, dass sie gemäß Executive Order 14434 ab diesem Tag in neu veröffentlichten öffentlichen Dokumenten „Super Intelligence“ und „SI“ anstelle von „Artificial Intelligence“ und „AI“ verwendet.",
+   "points": [
+    "Die Executive Order 14434 mit dem Titel „Inaugurating the Era of Super Intelligence“ wurde am 29. September 2026 erlassen. Sie weist die Ministerien und Behörden der Exekutive an, „im größtmöglichen gesetzlich zulässigen Umfang“ in offizieller Korrespondenz, öffentlicher Kommunikation, auf Websites, in Berichten, Grundsatzdokumenten und anderen nicht gesetzlichen Dokumenten „Super Intelligence“ und „SI“ anstelle von „Artificial Intelligence“ und „AI“ zu verwenden. Abschnitt 3(a) definiert SI, sofern gesetzlich nichts anderes bestimmt ist, als die Technologien und Systeme, die der in 15 U.S.C. 9401(3) definierte Begriff „artificial intelligence“ umfasst.",
+    "Ab dem 16. November 2026 verwendet die FDA die neuen Begriffe in neu veröffentlichten öffentlichen Dokumenten und Mitteilungen, „soweit anwendbar und gesetzlich zulässig“. Die Seite enthält einen Hinweis, dass Bundesbehörden nun SI anstelle von AI verwenden und während der Übergangszeit in FDA-Inhalten beide Begriffe erscheinen können.",
+    "Bestehende Leitfäden, Vorschriften, Federal-Register-Bekanntmachungen und andere bereits veröffentlichte Dokumente „bleiben wie verfasst in Kraft“, und die Terminologie wird bei der nächsten wesentlichen Überarbeitung des jeweiligen Dokuments angepasst. Webinhalte, Formulare, Vorlagen für die elektronische Einreichung und Datenbanken werden im Rahmen der regulären Wartungszyklen aktualisiert; ein konkreter Zeitplan wird nicht genannt. Verwendet ein Gesetz oder eine Vorschrift „artificial intelligence“ oder „AI“, zitiert die FDA diese Begriffe weiterhin wie verfasst.",
+    "Die Verfügung gilt für Behörden der Exekutive und schafft keine neuen Anforderungen für Sponsoren, Antragsteller, Hersteller oder andere, die der FDA Informationen übermitteln, einschließlich established names, proprietary names, trade names und Kennzeichnung (labeling)."
+   ],
+   "check": "Einzelheiten entnehmen Sie dem FDA-Original."
+  },
+  "src": [
+   [
+    "미국 FDA 웹페이지",
+    "US FDA web page",
+    "https://www.fda.gov/science-research/fda-and-super-intelligence/fdas-use-super-intelligence-and-si-under-executive-order-14434",
+    {
+     "zh": "美国FDA 网页",
+     "ja": "米国FDA ウェブページ",
+     "es": "Página web de la FDA de EE. UU.",
+     "pt": "Página Web da FDA dos EUA",
+     "ru": "Веб-страница FDA США",
+     "fr": "Page web de la FDA américaine",
+     "de": "Webseite der US-FDA"
+    }
+   ]
+  ]
  }
 ]
