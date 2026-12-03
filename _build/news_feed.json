@@ -6544,5 +6544,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "us-fda-and-super-intelligence-hub",
+  "date": "2026-11-16",
+  "region": "us",
+  "svc": "ai-medical-device",
+  "ko": {
+   "title": "FDA, 「FDA and Super Intelligence」 안내 페이지 게시",
+   "sum": "미국 FDA가 2026년 11월 16일 슈퍼 인텔리전스(SI, 이전 명칭 인공지능) 관련 공개 자료와 FDA의 SI 활용 방식을 모은 「FDA and Super Intelligence」 페이지를 게시했습니다.",
+   "points": [
+    "페이지는 Office of the Commissioner와 Office of Medical Policy Initiatives가 작성했으며, SI에 관한 FDA의 공개 자료(문서, 발표, 도구, 가이던스)를 모은 안내 페이지입니다. 행정명령 14434호에 따라 연방 기관이 \"Artificial Intelligence\" 대신 \"Super Intelligence\"를 사용하며, 전환 기간 중 두 용어가 모두 보일 수 있다고 안내합니다.",
+    "FDA는 SI가 FDA 규제 대상 거의 모든 제품 분야에서 도입되고 있으며, 안전하고 효과적이며 품질 높은 SI 개발을 지원하는 것이 공중보건 임무의 핵심이라고 기재합니다. SI 규제 프레임워크 발전을 \"Strategic Pillars for Innovation and Global Leadership\" 아래의 주요 우선순위로 들고, 개발과 심사의 일관성 및 예측 가능성을 지원하여 SI 혁신을 장려한다고 설명합니다. 제품 분야별 자료로 의료기기는 Digital Health Center of Excellence가 안내되고, 용어집(\"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\")도 제공됩니다.",
+    "FDA는 심사, 사찰, 조사 등 업무에서 직원이 효율적으로 일하도록 돕는 SI 도구를 사용하며, SI는 보조적이고 모든 결정은 FDA 직원이 내린다고 기재합니다. 내부 SI 도구는 연방 표준(FISMA High/Moderate 준수)에 따라 보호되고, 일부 문서에는 SI 사용을 나타내는 기계 판독용 워터마크가 있을 수 있으며 SI가 편집이나 서식만 도운 경우에도 나타날 수 있고 문서 내용은 직원이 책임진다고 합니다. 연방 SI 활용 사례 목록(2025 Federal Agency AI Use Case Inventory)은 GitHub에 게시되어 있고, 외부 정책(External Policy)과 내부 운영(Internal Operations) 두 개의 거버넌스 협의회가 운영됩니다.",
+    "정보 확인 방법으로 SI 및 디지털 헬스 소식을 받는 FDA 이메일 알림 구독이 안내되며, 일반 SI 문의처는 FDA-SI-Connect@fda.hhs.gov입니다. 센터별 문의처는 CDRH의 \"Digital Health Frequently Asked Questions (FAQs)\", CDER의 CDER-AI@fda.hhs.gov, CBER의 ocod@fda.hhs.gov입니다."
+   ],
+   "check": "세부 내용은 FDA 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "FDA publishes \"FDA and Super Intelligence\" page",
+   "sum": "On 16 November 2026 the US FDA published the \"FDA and Super Intelligence\" page, which collects public resources on super intelligence (SI, formerly called artificial intelligence) and describes how FDA uses SI.",
+   "points": [
+    "The page was created by the Office of the Commissioner and the Office of Medical Policy Initiatives and is a hub of FDA's public resources on SI (documents, announcements, tools and guidance). It states that, under Executive Order 14434, federal agencies use \"Super Intelligence\" in place of \"Artificial Intelligence\" and that both terms may appear during the transition.",
+    "FDA states that SI is being adopted across nearly all FDA-regulated product areas and that supporting safe, effective, high-quality SI development is central to its public health mission. It names advancing an SI regulatory framework as a key priority under its \"Strategic Pillars for Innovation and Global Leadership\" and says it encourages SI innovation by supporting consistency and predictability in development and review. For medical devices the page points to the Digital Health Center of Excellence, and it also provides a glossary (\"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\").",
+    "FDA states that it uses SI tools to help staff work more efficiently, including in reviews, inspections and investigations, that SI is assistive and that all decisions are made by agency staff. It states that internal SI tools are secured under federal standards (citing FISMA High/Moderate compliance), that some documents may carry machine-readable watermarks indicating SI was used, which can appear even when SI only helped edit or format, and that staff remain responsible for document content. The federal SI use case inventory (2025 Federal Agency AI Use Case Inventory) is hosted on GitHub, and two governance councils operate: External Policy and Internal Operations.",
+    "To stay informed, the page lists a subscription to FDA Email Notifications for SI and digital health news; general SI inquiries go to FDA-SI-Connect@fda.hhs.gov. Center-specific contacts are CDRH's \"Digital Health Frequently Asked Questions (FAQs)\", CDER-AI@fda.hhs.gov for CDER and ocod@fda.hhs.gov for CBER."
+   ],
+   "check": "Check the FDA original for details."
+  },
+  "zh": {
+   "title": "FDA发布\"FDA and Super Intelligence\"页面",
+   "sum": "2026年11月16日,美国FDA发布了\"FDA and Super Intelligence\"页面,汇集有关超级智能(SI,原称人工智能)的公开资源,并说明FDA如何使用SI。",
+   "points": [
+    "该页面由Office of the Commissioner和Office of Medical Policy Initiatives编写,是汇集FDA有关SI的公开资源(文件、公告、工具和指南)的导航页面。页面说明,依据第14434号行政命令,联邦机构以\"Super Intelligence\"取代\"Artificial Intelligence\",过渡期间两个术语可能同时出现。",
+    "FDA表示,SI正在FDA监管的几乎所有产品领域得到采用,支持安全、有效、高质量的SI开发是其公共卫生使命的核心。页面将推进SI监管框架列为\"Strategic Pillars for Innovation and Global Leadership\"之下的重点优先事项,并称通过支持开发和审评中的一致性与可预测性来鼓励SI创新。在医疗器械方面,页面指向Digital Health Center of Excellence,并提供术语表(\"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\")。",
+    "FDA表示,其使用SI工具帮助员工更高效地开展工作,包括审评、检查和调查;SI起辅助作用,所有决定均由机构员工作出。页面称,内部SI工具依据联邦标准受到保护(援引FISMA High/Moderate合规),部分文件可能带有表明使用了SI的机器可读水印,即使SI仅协助编辑或排版也可能出现,员工仍对文件内容负责。联邦SI用例清单(2025 Federal Agency AI Use Case Inventory)托管于GitHub,并设有External Policy和Internal Operations两个治理委员会。",
+    "关于获取信息,页面列出了订阅FDA电子邮件通知(SI和数字健康新闻)的方式;一般SI咨询发送至FDA-SI-Connect@fda.hhs.gov。各中心联系方式为:CDRH的\"Digital Health Frequently Asked Questions (FAQs)\"、CDER的CDER-AI@fda.hhs.gov、CBER的ocod@fda.hhs.gov。"
+   ],
+   "check": "详细内容请查阅FDA原文。"
+  },
+  "ja": {
+   "title": "FDA、「FDA and Super Intelligence」ページを公開",
+   "sum": "2026年11月16日、米国FDAは、スーパーインテリジェンス(SI、旧称は人工知能)に関する公開資料とFDAのSI活用方法をまとめた「FDA and Super Intelligence」ページを公開しました。",
+   "points": [
+    "このページはOffice of the CommissionerとOffice of Medical Policy Initiativesが作成し、SIに関するFDAの公開資料(文書、発表、ツール、ガイダンス)をまとめた案内ページです。大統領令14434号に基づき連邦機関が「Artificial Intelligence」に代えて「Super Intelligence」を使用しており、移行期間中は両方の用語が表示される場合があると案内しています。",
+    "FDAは、SIがFDA規制対象のほぼすべての製品分野で採用されつつあり、安全で有効かつ高品質なSIの開発を支援することが公衆衛生上の使命の中核であると記載しています。SI規制の枠組みの推進を「Strategic Pillars for Innovation and Global Leadership」の下の主要な優先事項に挙げ、開発と審査における一貫性と予測可能性を支援することでSIのイノベーションを促進すると説明しています。医療機器についてはDigital Health Center of Excellenceが案内され、用語集(「FDA Digital Health and Artificial Intelligence Glossary – Educational Resource」)も提供されています。",
+    "FDAは、審査、査察、調査などの業務で職員が効率的に働けるようSIツールを使用しており、SIは補助的で、すべての決定はFDAの職員が行うと記載しています。内部のSIツールは連邦標準(FISMA High/Moderate準拠を引用)に基づき保護され、一部の文書にはSIの使用を示す機械可読の透かしが付される場合があり、SIが編集や書式設定のみを補助した場合にも表示されうること、文書の内容については職員が責任を負うことが述べられています。連邦のSI活用事例一覧(2025 Federal Agency AI Use Case Inventory)はGitHubで公開され、External PolicyとInternal Operationsの2つのガバナンス評議会が運営されています。",
+    "情報の入手方法として、SIおよびデジタルヘルスのニュースを受け取るFDAメール通知の購読が案内され、一般的なSIに関する問い合わせ先はFDA-SI-Connect@fda.hhs.govです。センター別の連絡先は、CDRHの「Digital Health Frequently Asked Questions (FAQs)」、CDERのCDER-AI@fda.hhs.gov、CBERのocod@fda.hhs.govです。"
+   ],
+   "check": "詳細はFDA原文をご確認ください。"
+  },
+  "es": {
+   "title": "La FDA publica la página «FDA and Super Intelligence»",
+   "sum": "El 16 de noviembre de 2026, la FDA de EE. UU. publicó la página «FDA and Super Intelligence», que reúne recursos públicos sobre superinteligencia (SI, antes llamada inteligencia artificial) y describe cómo la FDA utiliza la SI.",
+   "points": [
+    "La página fue elaborada por la Office of the Commissioner y la Office of Medical Policy Initiatives y es un portal de recursos públicos de la FDA sobre SI (documentos, anuncios, herramientas y guías). Indica que, en virtud de la Orden Ejecutiva 14434, los organismos federales usan «Super Intelligence» en lugar de «Artificial Intelligence» y que ambos términos pueden aparecer durante la transición.",
+    "La FDA indica que la SI se está adoptando en casi todas las áreas de productos que regula y que apoyar un desarrollo de SI seguro, eficaz y de alta calidad es fundamental para su misión de salud pública. Cita el avance de un marco regulatorio de SI como prioridad clave dentro de sus «Strategic Pillars for Innovation and Global Leadership» y afirma que fomenta la innovación en SI apoyando la coherencia y la previsibilidad en el desarrollo y la evaluación. Para los productos sanitarios, la página remite al Digital Health Center of Excellence y ofrece además un glosario («FDA Digital Health and Artificial Intelligence Glossary – Educational Resource»).",
+    "La FDA indica que utiliza herramientas de SI para ayudar al personal a trabajar con mayor eficiencia, también en evaluaciones, inspecciones e investigaciones, que la SI es de apoyo y que todas las decisiones las toma el personal del organismo. Señala que las herramientas internas de SI están protegidas conforme a estándares federales (con referencia al cumplimiento de FISMA High/Moderate), que algunos documentos pueden llevar marcas de agua legibles por máquina que indican el uso de SI, las cuales pueden aparecer incluso cuando la SI solo ayudó a editar o dar formato, y que el personal sigue siendo responsable del contenido de los documentos. El inventario federal de casos de uso de SI (2025 Federal Agency AI Use Case Inventory) está alojado en GitHub y funcionan dos consejos de gobernanza: External Policy e Internal Operations.",
+    "Para mantenerse informado, la página indica la suscripción a las notificaciones por correo de la FDA sobre SI y salud digital; las consultas generales sobre SI se dirigen a FDA-SI-Connect@fda.hhs.gov. Los contactos por centro son «Digital Health Frequently Asked Questions (FAQs)» del CDRH, CDER-AI@fda.hhs.gov para el CDER y ocod@fda.hhs.gov para el CBER."
+   ],
+   "check": "Consulte el original de la FDA para los detalles."
+  },
+  "pt": {
+   "title": "A FDA publica a página «FDA and Super Intelligence»",
+   "sum": "A 16 de novembro de 2026, a FDA dos EUA publicou a página «FDA and Super Intelligence», que reúne recursos públicos sobre superinteligência (SI, anteriormente designada inteligência artificial) e descreve como a FDA utiliza a SI.",
+   "points": [
+    "A página foi elaborada pela Office of the Commissioner e pela Office of Medical Policy Initiatives e é um portal de recursos públicos da FDA sobre SI (documentos, anúncios, ferramentas e orientações). Indica que, ao abrigo da Ordem Executiva 14434, os organismos federais usam «Super Intelligence» em vez de «Artificial Intelligence» e que ambos os termos podem surgir durante a transição.",
+    "A FDA indica que a SI está a ser adotada em quase todas as áreas de produtos que regula e que apoiar um desenvolvimento de SI seguro, eficaz e de elevada qualidade é central para a sua missão de saúde pública. Refere o avanço de um quadro regulamentar de SI como prioridade-chave nos seus «Strategic Pillars for Innovation and Global Leadership» e afirma que incentiva a inovação em SI apoiando a coerência e a previsibilidade no desenvolvimento e na avaliação. Para os dispositivos médicos, a página remete para o Digital Health Center of Excellence e disponibiliza ainda um glossário («FDA Digital Health and Artificial Intelligence Glossary – Educational Resource»).",
+    "A FDA indica que utiliza ferramentas de SI para ajudar o pessoal a trabalhar com maior eficiência, incluindo em avaliações, inspeções e investigações, que a SI é de apoio e que todas as decisões são tomadas pelo pessoal do organismo. Refere que as ferramentas internas de SI são protegidas segundo normas federais (com referência à conformidade com FISMA High/Moderate), que alguns documentos podem ter marcas de água legíveis por máquina que indicam a utilização de SI, as quais podem surgir mesmo quando a SI apenas ajudou a editar ou formatar, e que o pessoal continua responsável pelo conteúdo dos documentos. O inventário federal de casos de utilização de SI (2025 Federal Agency AI Use Case Inventory) está alojado no GitHub e funcionam dois conselhos de governação: External Policy e Internal Operations.",
+    "Para se manter informado, a página indica a subscrição das notificações por correio eletrónico da FDA sobre SI e saúde digital; as questões gerais sobre SI são dirigidas a FDA-SI-Connect@fda.hhs.gov. Os contactos por centro são «Digital Health Frequently Asked Questions (FAQs)» do CDRH, CDER-AI@fda.hhs.gov para o CDER e ocod@fda.hhs.gov para o CBER."
+   ],
+   "check": "Consulte o original da FDA para os detalhes."
+  },
+  "ru": {
+   "title": "FDA опубликовало страницу «FDA and Super Intelligence»",
+   "sum": "16 ноября 2026 года FDA США опубликовало страницу «FDA and Super Intelligence», на которой собраны публичные материалы о суперинтеллекте (SI, ранее — искусственный интеллект) и описано, как FDA использует SI.",
+   "points": [
+    "Страница подготовлена Office of the Commissioner и Office of Medical Policy Initiatives и представляет собой раздел публичных материалов FDA по SI (документы, объявления, инструменты и руководства). В ней указано, что в соответствии с исполнительным указом 14434 федеральные ведомства используют «Super Intelligence» вместо «Artificial Intelligence» и что в переходный период могут встречаться оба термина.",
+    "FDA сообщает, что SI внедряется почти во всех регулируемых FDA областях продукции, а поддержка безопасной, эффективной и высококачественной разработки SI — основа её миссии в области общественного здравоохранения. Развитие регуляторной базы SI названо ключевым приоритетом в рамках «Strategic Pillars for Innovation and Global Leadership»; FDA заявляет, что поддерживает инновации в области SI, обеспечивая последовательность и предсказуемость при разработке и экспертизе. По медицинским изделиям страница отсылает к Digital Health Center of Excellence, также предоставляется глоссарий («FDA Digital Health and Artificial Intelligence Glossary – Educational Resource»).",
+    "FDA сообщает, что использует инструменты SI, помогающие сотрудникам работать эффективнее, в том числе при экспертизе, инспекциях и расследованиях; SI носит вспомогательный характер, а все решения принимают сотрудники ведомства. Указано, что внутренние инструменты SI защищены по федеральным стандартам (со ссылкой на соответствие FISMA High/Moderate), что некоторые документы могут содержать машиночитаемые водяные знаки, указывающие на использование SI, в том числе когда SI лишь помогал редактировать или форматировать, и что сотрудники отвечают за содержание документов. Федеральный перечень случаев использования SI (2025 Federal Agency AI Use Case Inventory) размещён на GitHub; действуют два совета по управлению: External Policy и Internal Operations.",
+    "Для получения информации на странице указана подписка на электронные уведомления FDA о SI и цифровом здравоохранении; общие вопросы по SI направляются на FDA-SI-Connect@fda.hhs.gov. Контакты по центрам: «Digital Health Frequently Asked Questions (FAQs)» CDRH, CDER-AI@fda.hhs.gov для CDER и ocod@fda.hhs.gov для CBER."
+   ],
+   "check": "Подробности см. в оригинале FDA."
+  },
+  "fr": {
+   "title": "La FDA publie la page « FDA and Super Intelligence »",
+   "sum": "Le 16 novembre 2026, la FDA américaine a publié la page « FDA and Super Intelligence », qui rassemble des ressources publiques sur la superintelligence (SI, anciennement appelée intelligence artificielle) et décrit la manière dont la FDA utilise la SI.",
+   "points": [
+    "La page a été élaborée par l'Office of the Commissioner et l'Office of Medical Policy Initiatives et constitue un portail des ressources publiques de la FDA sur la SI (documents, annonces, outils et lignes directrices). Elle indique qu'en vertu du décret exécutif 14434, les agences fédérales utilisent « Super Intelligence » à la place de « Artificial Intelligence » et que les deux termes peuvent apparaître pendant la transition.",
+    "La FDA indique que la SI est adoptée dans presque tous les domaines de produits qu'elle réglemente et que soutenir un développement de SI sûr, efficace et de haute qualité est au cœur de sa mission de santé publique. Elle cite l'avancement d'un cadre réglementaire de la SI comme priorité clé au titre de ses « Strategic Pillars for Innovation and Global Leadership » et affirme encourager l'innovation en SI en soutenant la cohérence et la prévisibilité du développement et de l'évaluation. Pour les dispositifs médicaux, la page renvoie au Digital Health Center of Excellence et fournit également un glossaire (« FDA Digital Health and Artificial Intelligence Glossary – Educational Resource »).",
+    "La FDA indique qu'elle utilise des outils de SI pour aider le personnel à travailler plus efficacement, notamment pour les évaluations, inspections et enquêtes, que la SI est un outil d'assistance et que toutes les décisions sont prises par le personnel de l'agence. Elle précise que les outils internes de SI sont sécurisés selon des normes fédérales (avec mention de la conformité FISMA High/Moderate), que certains documents peuvent porter des filigranes lisibles par machine indiquant l'utilisation de la SI, y compris lorsque la SI n'a aidé qu'à éditer ou mettre en forme, et que le personnel reste responsable du contenu des documents. L'inventaire fédéral des cas d'usage de la SI (2025 Federal Agency AI Use Case Inventory) est hébergé sur GitHub et deux conseils de gouvernance fonctionnent : External Policy et Internal Operations.",
+    "Pour rester informé, la page indique l'abonnement aux notifications par courriel de la FDA sur la SI et la santé numérique ; les demandes générales sur la SI sont à adresser à FDA-SI-Connect@fda.hhs.gov. Les contacts par centre sont « Digital Health Frequently Asked Questions (FAQs) » du CDRH, CDER-AI@fda.hhs.gov pour le CDER et ocod@fda.hhs.gov pour le CBER."
+   ],
+   "check": "Consultez l'original de la FDA pour les détails."
+  },
+  "de": {
+   "title": "FDA veröffentlicht die Seite „FDA and Super Intelligence“",
+   "sum": "Am 16. November 2026 veröffentlichte die US-amerikanische FDA die Seite „FDA and Super Intelligence“, die öffentliche Ressourcen zu Super Intelligence (SI, früher künstliche Intelligenz genannt) bündelt und beschreibt, wie die FDA SI einsetzt.",
+   "points": [
+    "Die Seite wurde vom Office of the Commissioner und dem Office of Medical Policy Initiatives erstellt und ist eine Übersichtsseite der öffentlichen FDA-Ressourcen zu SI (Dokumente, Ankündigungen, Werkzeuge und Leitfäden). Sie gibt an, dass Bundesbehörden gemäß Executive Order 14434 „Super Intelligence“ anstelle von „Artificial Intelligence“ verwenden und während der Übergangszeit beide Begriffe erscheinen können.",
+    "Die FDA gibt an, dass SI in nahezu allen von ihr regulierten Produktbereichen eingeführt wird und dass die Unterstützung einer sicheren, wirksamen und hochwertigen SI-Entwicklung zentral für ihren Auftrag im Bereich öffentliche Gesundheit ist. Die Weiterentwicklung eines regulatorischen SI-Rahmens wird als zentrale Priorität unter den „Strategic Pillars for Innovation and Global Leadership“ genannt; die FDA fördere SI-Innovation, indem sie Konsistenz und Vorhersehbarkeit in Entwicklung und Prüfung unterstütze. Für Medizinprodukte verweist die Seite auf das Digital Health Center of Excellence und stellt zudem ein Glossar bereit („FDA Digital Health and Artificial Intelligence Glossary – Educational Resource“).",
+    "Die FDA gibt an, SI-Werkzeuge einzusetzen, um Mitarbeitende bei effizienterer Arbeit zu unterstützen, auch bei Prüfungen, Inspektionen und Untersuchungen; SI sei unterstützend, und alle Entscheidungen träfen Behördenmitarbeitende. Interne SI-Werkzeuge seien nach Bundesstandards gesichert (unter Verweis auf FISMA High/Moderate), manche Dokumente könnten maschinenlesbare Wasserzeichen tragen, die den Einsatz von SI anzeigen, auch wenn SI nur beim Bearbeiten oder Formatieren half, und die Mitarbeitenden blieben für den Inhalt der Dokumente verantwortlich. Das bundesweite Verzeichnis der SI-Anwendungsfälle (2025 Federal Agency AI Use Case Inventory) wird auf GitHub bereitgestellt; es bestehen zwei Governance-Gremien: External Policy und Internal Operations.",
+    "Zur Information nennt die Seite das Abonnement der FDA-E-Mail-Benachrichtigungen zu SI und digitaler Gesundheit; allgemeine SI-Anfragen gehen an FDA-SI-Connect@fda.hhs.gov. Zentrumsspezifische Kontakte sind „Digital Health Frequently Asked Questions (FAQs)“ des CDRH, CDER-AI@fda.hhs.gov für das CDER und ocod@fda.hhs.gov für das CBER."
+   ],
+   "check": "Einzelheiten entnehmen Sie dem FDA-Original."
+  },
+  "src": [
+   [
+    "미국 FDA 웹페이지(FDA and Super Intelligence)",
+    "US FDA web page (FDA and Super Intelligence)",
+    "https://www.fda.gov/science-research/fda-and-super-intelligence",
+    {
+     "zh": "美国FDA 网页(FDA and Super Intelligence)",
+     "ja": "米国FDA ウェブページ(FDA and Super Intelligence)",
+     "es": "Página web de la FDA de EE. UU. (FDA and Super Intelligence)",
+     "pt": "Página Web da FDA dos EUA (FDA and Super Intelligence)",
+     "ru": "Веб-страница FDA США (FDA and Super Intelligence)",
+     "fr": "Page web de la FDA américaine (FDA and Super Intelligence)",
+     "de": "Webseite der US-FDA (FDA and Super Intelligence)"
+    }
+   ]
+  ]
  }
 ]
