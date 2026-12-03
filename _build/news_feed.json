@@ -6070,8 +6070,10 @@
    "title": "식약처, 의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항 제정",
    "sum": "식품의약품안전처가 2026년 11월 30일 「의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항」(안내서-1565-01)을 제정했습니다.",
    "points": [
-    "문서명은 「의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항」이며, 등록번호는 안내서-1565-01입니다. 고시일과 등록일은 모두 2026년 11월 30일입니다.",
-    "식약처는 이 문서를 제정하였음을 알리며 업무에 참고하도록 안내했습니다."
+    "문서명은 「의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항」(민원인 안내서)이며, 등록번호는 안내서-1565-01입니다. 고시일과 등록일은 2026년 11월 30일, 승인일자는 2026년 11월 30일(제정)이며, 식품의약품안전평가원 의료기기심사부가 작성했습니다.",
+    "식약처가 수행한 연구사업을 통해 소프트웨어 구성요소 명세서(SBOM, Software Bill of Materials)에 대한 이해를 돕기 위해 마련되었으며, 정보제공 목적으로 법적 구속력을 갖지 않고 기존의 규정을 대체하지 않는다고 명시합니다. 현재 의료기기 심사 시 소프트웨어 구성요소 명세서를 적용하지 않는다고 기재합니다.",
+    "「디지털의료기기 전자적 침해행위 보안지침」(식약처 고시 제2025-30호) 제16조가 소프트웨어 구성요소 명세서의 활용을 정하고 있음을 인용하며, 의료기기 업체가 분석 및 평가에 활용하고자 하는 경우 참고할 정보를 제공한다고 설명합니다.",
+    "구성은 일반사항(배경 및 목적, 용어의 설명), 소프트웨어 구성요소 명세서 개념 및 항목(정의, 표준, 생성, 항목), 분석도구 및 평가 방법(의료기기 소프트웨어의 유형, 분석도구 유형, 명세서 기반 취약점 위협 분석·평가), 결론입니다."
    ],
    "check": "세부 내용은 안내서 원문에서 확인하세요."
   },
@@ -6079,8 +6081,10 @@
    "title": "MFDS establishes considerations for analysis and evaluation of medical device software component specifications",
    "sum": "On 30 November 2026 the Ministry of Food and Drug Safety established \"Considerations for Analysis and Evaluation of Medical Device Software Component Specifications\" (안내서-1565-01).",
    "points": [
-    "The document is titled \"Considerations for Analysis and Evaluation of Medical Device Software Component Specifications\" and carries registration number 안내서-1565-01. Its notification date and registration date are both 30 November 2026.",
-    "MFDS announced the establishment of the document and asked that it be referred to in work."
+    "The document is titled \"Considerations for Analysis and Evaluation of Medical Device Software Component Specifications\" (guidance for applicants), registration number 안내서-1565-01. Its notification and registration dates are 30 November 2026 and its approval date is 30 November 2026 (establishment); it was prepared by the Medical Device Evaluation Department of the National Institute of Food and Drug Safety Evaluation.",
+    "It was prepared through a research project carried out by MFDS to help understanding of the software component specification (SBOM, Software Bill of Materials), and states that it is for information purposes, is not legally binding and does not replace existing regulations. It records that software component specifications are not currently applied in medical device review.",
+    "It cites Article 16 of the \"Security Guidelines on Electronic Intrusion of Digital Medical Devices\" (MFDS Notification No. 2025-30), which provides for the use of software component specifications, and explains that it provides information for medical device companies that wish to use them for analysis and evaluation.",
+    "Its structure is general matters (background and purpose, explanation of terms), concept and items of the software component specification (definition, standards, generation, items), analysis tools and evaluation methods (types of medical device software, types of analysis tools, specification-based vulnerability threat analysis and evaluation) and a conclusion."
    ],
    "check": "Check the guidance original for details."
   },
@@ -6088,8 +6092,10 @@
    "title": "食品医药品安全处制定医疗器械软件组成部分明细表分析及评价考虑事项",
    "sum": "2026年11月30日,食品医药品安全处制定了《医疗器械软件组成部分明细表分析及评价考虑事项》(안내서-1565-01)。",
    "points": [
-    "文件名为《医疗器械软件组成部分明细表分析及评价考虑事项》,登记编号为안내서-1565-01。公告日期和登记日期均为2026年11月30日。",
-    "食品医药品安全处通知已制定该文件,并请在工作中参考。"
+    "文件名为《医疗器械软件组成部分明细表分析及评价考虑事项》(申请人指南),登记编号为안내서-1565-01。公告日期和登记日期为2026年11月30日,批准日期为2026年11月30日(制定),由食品医药品安全评价院医疗器械审查部编写。",
+    "该文件通过食品医药品安全处开展的研究项目编写,旨在帮助理解软件组成部分明细表(SBOM,Software Bill of Materials),并明确其以提供信息为目的、不具有法律约束力、不取代现行规定。文件记载,目前医疗器械审查中不适用软件组成部分明细表。",
+    "文件引用了《数字医疗器械电子侵害行为安全指南》(食品医药品安全处公告第2025-30号)第16条,该条规定可使用软件组成部分明细表,并说明为拟将其用于分析和评价的医疗器械企业提供参考信息。",
+    "内容构成为:一般事项(背景及目的、术语说明)、软件组成部分明细表概念及项目(定义、标准、生成、项目)、分析工具及评价方法(医疗器械软件类型、分析工具类型、基于明细表的漏洞威胁分析·评价)和结论。"
    ],
    "check": "详细内容请查阅指南原文。"
   },
@@ -6097,8 +6103,10 @@
    "title": "食品医薬品安全処、医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項を制定",
    "sum": "2026年11月30日、食品医薬品安全処は「医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項」(안내서-1565-01)を制定しました。",
    "points": [
-    "文書名は「医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項」で、登録番号は안내서-1565-01です。告示日と登録日はいずれも2026年11月30日です。",
-    "食品医薬品安全処は、この文書を制定したことを知らせ、業務の参考とするよう案内しました。"
+    "文書名は「医療機器ソフトウェア構成要素明細書の分析及び評価の考慮事項」(申請者向けガイド)で、登録番号は안내서-1565-01です。告示日と登録日は2026年11月30日、承認日は2026年11月30日(制定)で、食品医薬品安全評価院医療機器審査部が作成しました。",
+    "食品医薬品安全処が実施した研究事業を通じて、ソフトウェア構成要素明細書(SBOM、Software Bill of Materials)の理解を助けるために作成され、情報提供を目的とし、法的拘束力を持たず、既存の規定に代わるものではないと明記されています。現在、医療機器の審査ではソフトウェア構成要素明細書を適用していないと記載されています。",
+    "「デジタル医療機器電子的侵害行為セキュリティ指針」(食品医薬品安全処告示第2025-30号)第16条がソフトウェア構成要素明細書の活用を定めていることを引用し、医療機器事業者が分析及び評価に活用しようとする場合に参考となる情報を提供すると説明しています。",
+    "構成は、一般事項(背景及び目的、用語の説明)、ソフトウェア構成要素明細書の概念及び項目(定義、標準、生成、項目)、分析ツール及び評価方法(医療機器ソフトウェアの類型、分析ツールの類型、明細書に基づく脆弱性脅威の分析・評価)、結論です。"
    ],
    "check": "詳細はガイド原文をご確認ください。"
   },
@@ -6106,8 +6114,10 @@
    "title": "El MFDS establece las consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios",
    "sum": "El 30 de noviembre de 2026, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) estableció las «Consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios» (안내서-1565-01).",
    "points": [
-    "El documento se titula «Consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios» y tiene el número de registro 안내서-1565-01. Sus fechas de notificación y de registro son ambas el 30 de noviembre de 2026.",
-    "El MFDS comunicó el establecimiento del documento y pidió que se consulte en el trabajo."
+    "El documento se titula «Consideraciones para el análisis y la evaluación de las especificaciones de componentes de software de productos sanitarios» (guía para solicitantes), con el número de registro 안내서-1565-01. Sus fechas de notificación y de registro son el 30 de noviembre de 2026 y su fecha de aprobación es el 30 de noviembre de 2026 (establecimiento); fue elaborado por el Departamento de Evaluación de Productos Sanitarios del Instituto Nacional de Evaluación de la Seguridad de Alimentos y Medicamentos.",
+    "Se elaboró mediante un proyecto de investigación del MFDS para facilitar la comprensión de la especificación de componentes de software (SBOM, Software Bill of Materials), y declara que tiene fines informativos, que no es jurídicamente vinculante y que no sustituye a la normativa vigente. Indica que actualmente las especificaciones de componentes de software no se aplican en la evaluación de productos sanitarios.",
+    "Cita el artículo 16 de las «Directrices de seguridad frente a intrusiones electrónicas en productos sanitarios digitales» (Notificación del MFDS n.º 2025-30), que prevé el uso de las especificaciones de componentes de software, y explica que ofrece información para las empresas de productos sanitarios que deseen utilizarlas en el análisis y la evaluación.",
+    "Su estructura comprende cuestiones generales (antecedentes y finalidad, explicación de términos), concepto y elementos de la especificación de componentes de software (definición, normas, generación, elementos), herramientas de análisis y métodos de evaluación (tipos de software de productos sanitarios, tipos de herramientas de análisis, análisis y evaluación de amenazas de vulnerabilidades basados en la especificación) y una conclusión."
    ],
    "check": "Consulte el original de la guía para los detalles."
   },
@@ -6115,8 +6125,10 @@
    "title": "O MFDS estabelece as considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos",
    "sum": "A 30 de novembro de 2026, o Ministério da Segurança dos Alimentos e Medicamentos (MFDS) estabeleceu as «Considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos» (안내서-1565-01).",
    "points": [
-    "O documento intitula-se «Considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos» e tem o número de registo 안내서-1565-01. A data de notificação e a data de registo são ambas 30 de novembro de 2026.",
-    "O MFDS comunicou o estabelecimento do documento e pediu que seja consultado no trabalho."
+    "O documento intitula-se «Considerações para a análise e avaliação das especificações de componentes de software de dispositivos médicos» (orientação para requerentes), com o número de registo 안내서-1565-01. As datas de notificação e de registo são 30 de novembro de 2026 e a data de aprovação é 30 de novembro de 2026 (estabelecimento); foi elaborado pelo Departamento de Avaliação de Dispositivos Médicos do Instituto Nacional de Avaliação da Segurança de Alimentos e Medicamentos.",
+    "Foi elaborado através de um projeto de investigação do MFDS para facilitar a compreensão da especificação de componentes de software (SBOM, Software Bill of Materials) e declara que tem fins informativos, que não é juridicamente vinculativo e que não substitui a regulamentação existente. Indica que, atualmente, as especificações de componentes de software não são aplicadas na avaliação de dispositivos médicos.",
+    "Cita o artigo 16.º das «Diretrizes de segurança contra intrusões eletrónicas em dispositivos médicos digitais» (Notificação do MFDS n.º 2025-30), que prevê a utilização das especificações de componentes de software, e explica que fornece informação para as empresas de dispositivos médicos que pretendam utilizá-las na análise e avaliação.",
+    "A sua estrutura compreende questões gerais (enquadramento e finalidade, explicação de termos), conceito e elementos da especificação de componentes de software (definição, normas, geração, elementos), ferramentas de análise e métodos de avaliação (tipos de software de dispositivos médicos, tipos de ferramentas de análise, análise e avaliação de ameaças de vulnerabilidades com base na especificação) e uma conclusão."
    ],
    "check": "Consulte o original da orientação para os detalhes."
   },
@@ -6124,8 +6136,10 @@
    "title": "MFDS утвердило положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий",
    "sum": "30 ноября 2026 года Министерство безопасности пищевых продуктов и лекарственных средств (MFDS) утвердило документ «Положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий» (안내서-1565-01).",
    "points": [
-    "Документ называется «Положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий», регистрационный номер — 안내서-1565-01. Дата публикации и дата регистрации — 30 ноября 2026 года.",
-    "MFDS сообщило об утверждении документа и просило использовать его в работе в качестве справочного."
+    "Документ называется «Положения по анализу и оценке спецификаций компонентов программного обеспечения медицинских изделий» (руководство для заявителей), регистрационный номер — 안내서-1565-01. Даты публикации и регистрации — 30 ноября 2026 года, дата утверждения — 30 ноября 2026 года (разработан впервые); подготовлен Отделом экспертизы медицинских изделий Национального института оценки безопасности пищевых продуктов и лекарственных средств.",
+    "Документ подготовлен в рамках исследовательского проекта MFDS для облегчения понимания спецификации компонентов программного обеспечения (SBOM, Software Bill of Materials); в нём указано, что он носит информационный характер, не имеет юридически обязательной силы и не заменяет действующие нормы. Отмечено, что в настоящее время при экспертизе медицинских изделий спецификации компонентов программного обеспечения не применяются.",
+    "В документе приводится статья 16 «Руководства по безопасности в отношении электронных вторжений для цифровых медицинских изделий» (уведомление MFDS № 2025-30), предусматривающая использование спецификаций компонентов программного обеспечения, и поясняется, что документ предоставляет информацию для компаний, желающих использовать их для анализа и оценки.",
+    "Структура: общие вопросы (предпосылки и цель, пояснение терминов), понятие и пункты спецификации компонентов ПО (определение, стандарты, создание, пункты), инструменты анализа и методы оценки (типы ПО медицинских изделий, типы инструментов анализа, анализ и оценка угроз уязвимостей на основе спецификации) и заключение."
    ],
    "check": "Подробности см. в оригинале руководства."
   },
@@ -6133,8 +6147,10 @@
    "title": "Le MFDS établit les points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux",
    "sum": "Le 30 novembre 2026, le ministère de la Sécurité des aliments et des médicaments (MFDS) a établi les « Points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux » (안내서-1565-01).",
    "points": [
-    "Le document s'intitule « Points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux » et porte le numéro d'enregistrement 안내서-1565-01. Ses dates de notification et d'enregistrement sont toutes deux le 30 novembre 2026.",
-    "Le MFDS a annoncé l'établissement du document et a demandé qu'il soit consulté dans le travail."
+    "Le document s'intitule « Points à considérer pour l'analyse et l'évaluation des spécifications des composants logiciels des dispositifs médicaux » (guide destiné aux demandeurs), numéro d'enregistrement 안내서-1565-01. Ses dates de notification et d'enregistrement sont le 30 novembre 2026 et sa date d'approbation est le 30 novembre 2026 (établissement) ; il a été préparé par le Département d'évaluation des dispositifs médicaux de l'Institut national d'évaluation de la sécurité des aliments et des médicaments.",
+    "Il a été préparé dans le cadre d'un projet de recherche du MFDS pour faciliter la compréhension de la spécification des composants logiciels (SBOM, Software Bill of Materials) et indique qu'il est fourni à titre d'information, n'est pas juridiquement contraignant et ne remplace pas la réglementation existante. Il précise que les spécifications des composants logiciels ne sont actuellement pas appliquées dans l'évaluation des dispositifs médicaux.",
+    "Il cite l'article 16 des « Lignes directrices de sécurité contre les intrusions électroniques pour les dispositifs médicaux numériques » (notification du MFDS n° 2025-30), qui prévoit l'utilisation des spécifications des composants logiciels, et explique qu'il fournit des informations aux entreprises de dispositifs médicaux souhaitant les utiliser pour l'analyse et l'évaluation.",
+    "Sa structure comprend les généralités (contexte et objectif, explication des termes), le concept et les éléments de la spécification des composants logiciels (définition, normes, génération, éléments), les outils d'analyse et méthodes d'évaluation (types de logiciels de dispositifs médicaux, types d'outils d'analyse, analyse et évaluation des menaces de vulnérabilités fondées sur la spécification) et une conclusion."
    ],
    "check": "Consultez l'original du guide pour les détails."
   },
@@ -6142,16 +6158,18 @@
    "title": "MFDS legt Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte fest",
    "sum": "Am 30. November 2026 hat das Ministerium für Lebensmittel- und Arzneimittelsicherheit (MFDS) die „Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte“ (안내서-1565-01) festgelegt.",
    "points": [
-    "Das Dokument trägt den Titel „Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte“ und die Registrierungsnummer 안내서-1565-01. Bekanntmachungs- und Registrierungsdatum sind jeweils der 30. November 2026.",
-    "Das MFDS gab die Festlegung des Dokuments bekannt und bat darum, es bei der Arbeit heranzuziehen."
+    "Das Dokument trägt den Titel „Hinweise zur Analyse und Bewertung von Softwarekomponenten-Spezifikationen für Medizinprodukte“ (Leitfaden für Antragsteller) mit der Registrierungsnummer 안내서-1565-01. Bekanntmachungs- und Registrierungsdatum sind der 30. November 2026, das Genehmigungsdatum ist der 30. November 2026 (Erstfassung); es wurde von der Abteilung für Medizinproduktebewertung des Nationalen Instituts für die Bewertung der Lebensmittel- und Arzneimittelsicherheit erstellt.",
+    "Es wurde im Rahmen eines vom MFDS durchgeführten Forschungsprojekts erstellt, um das Verständnis der Softwarekomponenten-Spezifikation (SBOM, Software Bill of Materials) zu fördern, und gibt an, dass es der Information dient, rechtlich nicht bindend ist und bestehende Vorschriften nicht ersetzt. Es vermerkt, dass Softwarekomponenten-Spezifikationen derzeit bei der Prüfung von Medizinprodukten nicht angewendet werden.",
+    "Es zitiert Artikel 16 der „Sicherheitsrichtlinie gegen elektronische Eingriffe bei digitalen Medizinprodukten“ (MFDS-Bekanntmachung Nr. 2025-30), der die Nutzung von Softwarekomponenten-Spezifikationen vorsieht, und erläutert, dass es Informationen für Medizinproduktehersteller bereitstellt, die sie für Analyse und Bewertung nutzen möchten.",
+    "Der Aufbau umfasst Allgemeines (Hintergrund und Zweck, Begriffserklärungen), Konzept und Inhalte der Softwarekomponenten-Spezifikation (Definition, Normen, Erstellung, Inhalte), Analysewerkzeuge und Bewertungsmethoden (Arten von Medizinprodukte-Software, Arten von Analysewerkzeugen, spezifikationsbasierte Analyse und Bewertung von Schwachstellenbedrohungen) und ein Fazit."
    ],
    "check": "Einzelheiten entnehmen Sie dem Original des Leitfadens."
   },
   "src": [
    [
-    "식품의약품안전처 민원인 안내서 게시판",
-    "MFDS (Ministry of Food and Drug Safety) guidance board",
-    "https://www.mfds.go.kr/brd/m_1060/list.do",
+    "식품의약품안전처 게시글",
+    "MFDS (Ministry of Food and Drug Safety) post",
+    "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16026&srchFr=&srchTo=&srchWord=&srchTp=0&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&Data_stts_gubun=C1004&page=1",
     {
      "zh": "食品医药品安全处公告帖",
      "ja": "食品医薬品安全処 投稿",
