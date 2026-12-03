@@ -6665,5 +6665,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "us-fda-digital-health-ai-glossary",
+  "date": "2026-11-06",
+  "region": "us",
+  "svc": "ai-medical-device",
+  "ko": {
+   "title": "FDA, 「디지털 헬스 및 인공지능 용어집」 교육 자료 페이지 게시",
+   "sum": "미국 FDA가 「FDA Digital Health and Artificial Intelligence Glossary – Educational Resource」 페이지를 게시했으며, 페이지 메타데이터의 게시일은 2026년 11월 6일입니다.",
+   "points": [
+    "문서명은 「FDA Digital Health and Artificial Intelligence Glossary – Educational Resource」이며, 페이지 메타데이터의 게시일은 2026년 11월 6일, 수정일과 표시된 \"Content current as of\" 일자는 2024년 9월 26일이고 인용 연도는 2024년입니다. 행정명령 14434호에 따라 연방 기관이 \"Artificial Intelligence\" 대신 \"Super Intelligence\"를 사용하며 전환 기간 중 두 용어가 모두 보일 수 있다는 안내문이 게시되어 있습니다.",
+    "페이지는 이 용어집을 디지털 헬스, 인공지능, 머신러닝 분야에서 흔히 쓰이는 용어 모음으로 설명하며, 정의는 합의 표준 기구와 발표된 문헌에서 가져오거나 수정한 것입니다. 일반 교육 목적이며 FDA의 가이던스, 정책, 권고가 아니고 법적 강제력이 있는 요구사항이 아니며 연방 식품·의약품·화장품법(FD&C Act)과 시행 규정상의 요구사항에 영향을 주지 않는다고 명시합니다. FDA는 적절한 경우 정기적으로 갱신할 계획이며 의견은 digitalhealth@fda.hhs.gov로 받습니다.",
+    "항목은 A부터 W까지 알파벳순으로 배열되며, 각 항목에는 대개 정의와 출처가 있고 동의어·관련 용어나 의료 분야 예시가 포함된 경우도 있습니다. 항목 예는 Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card, Watermarking 등입니다.",
+    "주요 정의로, AI는 인간이 정한 목표를 위해 \"실제 또는 가상 환경에 영향을 주는 예측, 권고 또는 결정\"을 내리는 기계 기반 시스템(출처 15 U.S.C. 9401(3))이고, ML은 데이터를 바탕으로 과제 수행이 나아지도록 AI 알고리즘을 훈련하는 기법의 집합입니다. Locked Model은 매개변수를 갱신할 수 없어 같은 입력에 같은 출력을 내고 사용에 따라 변하지 않는 모델이며, Continual Machine Learning은 이전 지식을 유지하면서 새 데이터를 반영하며 시간에 따라 적응하는 모델입니다. Assistive AI는 사람의 판단을 돕는 제안이나 정보만 제공하고 Autonomous AI는 사람의 개입 없이 과제를 수행하고 결정하며, 둘은 스펙트럼으로 설명됩니다. Data Drift는 배포된 모델이 받는 입력 데이터 분포가 시간에 따라 달라져 성능이 저하될 수 있는 변화를 뜻합니다."
+   ],
+   "check": "세부 내용은 FDA 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "FDA publishes Digital Health and Artificial Intelligence Glossary educational resource page",
+   "sum": "The US FDA published the \"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\" page, whose metadata gives a publication date of 6 November 2026.",
+   "points": [
+    "The document is titled \"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\". The page metadata lists a publication date of 6 November 2026; the modification date and the displayed \"Content current as of\" date are 26 September 2024, and the citation year is 2024. A notice states that, under Executive Order 14434, federal agencies use \"Super Intelligence\" in place of \"Artificial Intelligence\" and that both terms may appear during the transition.",
+    "The page describes the glossary as a compilation of commonly used terms in the digital health, artificial intelligence and machine learning space, with definitions taken or adapted from consensus standards bodies and published literature. It states that the glossary is for general educational purposes, does not constitute agency guidance, policy or recommendations, does not constitute legally enforceable requirements and does not affect requirements under the Federal Food, Drug, and Cosmetic Act or its implementing regulations. FDA plans to update it routinely as appropriate and invites feedback at digitalhealth@fda.hhs.gov.",
+    "Entries are arranged alphabetically from A to W; each typically has a definition and a source, and some include synonyms, related terms or healthcare examples. Example entries include Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card and Watermarking.",
+    "Among the definitions, AI is a machine-based system that makes \"predictions, recommendations, or decisions influencing real or virtual environments\" for human-defined objectives (source: 15 U.S.C. 9401(3)), and ML is a set of techniques used to train AI algorithms to improve at a task based on data. A Locked Model gives the same output for the same input and does not change with use because its parameters cannot be updated, while Continual Machine Learning adapts over time by incorporating new data while retaining prior knowledge. Assistive AI only provides suggestions or information to help humans decide, while Autonomous AI performs tasks and makes decisions without human intervention; the page says these exist on a spectrum. Data Drift is a change in the distribution of input data a deployed model receives over time, which can degrade performance."
+   ],
+   "check": "Check the FDA original for details."
+  },
+  "zh": {
+   "title": "FDA发布数字健康与人工智能术语表教育资源页面",
+   "sum": "美国FDA发布了\"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\"页面,页面元数据显示的发布日期为2026年11月6日。",
+   "points": [
+    "文件名为\"FDA Digital Health and Artificial Intelligence Glossary – Educational Resource\"。页面元数据列出的发布日期为2026年11月6日;修改日期和页面显示的\"Content current as of\"日期为2024年9月26日,引用年份为2024年。页面载有提示:依据第14434号行政命令,联邦机构以\"Super Intelligence\"取代\"Artificial Intelligence\",过渡期间两个术语可能同时出现。",
+    "页面将该术语表描述为数字健康、人工智能和机器学习领域常用术语的汇编,定义取自或改编自共识标准机构和已发表文献。页面明确:术语表用于一般教育目的,不构成机构指南、政策或建议,不构成具有法律强制力的要求,也不影响《联邦食品、药品和化妆品法》及其实施法规下的要求。FDA计划在适当时定期更新,并通过digitalhealth@fda.hhs.gov征集反馈。",
+    "条目按字母顺序从A到W排列;每个条目通常包含定义和来源,部分包含同义词、相关术语或医疗保健示例。条目示例包括Artificial Intelligence (AI)、AI Performance Monitoring、Assistive AI、Autonomous AI、Continual Machine Learning、Data Drift、Foundation Models、Generative Artificial Intelligence、Large Language Model (LLM)、Locked Model、Machine Learning (ML)、Model Card和Watermarking等。",
+    "在这些定义中,AI是为人类设定的目标作出\"影响真实或虚拟环境的预测、建议或决策\"的基于机器的系统(来源15 U.S.C. 9401(3)),ML是基于数据训练AI算法以提升任务表现的一组技术。Locked Model因参数无法更新而对相同输入给出相同输出、不随使用而变化;Continual Machine Learning则在保留既有知识的同时纳入新数据并随时间适应。Assistive AI仅提供建议或信息以帮助人类决策,Autonomous AI则无需人工干预即可执行任务并作出决策,页面称二者处于一个连续谱上。Data Drift指已部署模型所接收输入数据的分布随时间发生的变化,可能导致性能下降。"
+   ],
+   "check": "详细内容请查阅FDA原文。"
+  },
+  "ja": {
+   "title": "FDA、デジタルヘルスおよび人工知能用語集の教育資料ページを公開",
+   "sum": "米国FDAは「FDA Digital Health and Artificial Intelligence Glossary – Educational Resource」ページを公開し、ページのメタデータ上の公開日は2026年11月6日です。",
+   "points": [
+    "文書名は「FDA Digital Health and Artificial Intelligence Glossary – Educational Resource」です。ページのメタデータの公開日は2026年11月6日で、更新日と表示されている「Content current as of」の日付は2024年9月26日、引用年は2024年です。大統領令14434号に基づき連邦機関が「Artificial Intelligence」に代えて「Super Intelligence」を使用しており、移行期間中は両方の用語が表示される場合があるとの通知が掲載されています。",
+    "ページはこの用語集を、デジタルヘルス、人工知能、機械学習の分野でよく使われる用語の集成と説明し、定義は合意標準機関や公表文献から引用または改変したものとしています。用語集は一般的な教育目的であり、機関のガイダンス、方針、推奨ではなく、法的強制力のある要件ではなく、連邦食品・医薬品・化粧品法およびその施行規則上の要件に影響しないと明記されています。FDAは適宜定期的に更新する予定で、意見はdigitalhealth@fda.hhs.govで受け付けています。",
+    "項目はAからWまでアルファベット順に配列され、各項目には通常、定義と出典があり、同義語、関連用語、医療分野の例が付く場合もあります。項目例には、Artificial Intelligence (AI)、AI Performance Monitoring、Assistive AI、Autonomous AI、Continual Machine Learning、Data Drift、Foundation Models、Generative Artificial Intelligence、Large Language Model (LLM)、Locked Model、Machine Learning (ML)、Model Card、Watermarkingなどがあります。",
+    "主な定義として、AIは人間が定めた目標のために「実環境または仮想環境に影響を与える予測、推奨または決定」を行う機械ベースのシステム(出典15 U.S.C. 9401(3))、MLはデータに基づいて課題の遂行が向上するようAIアルゴリズムを訓練する手法の集合です。Locked Modelはパラメータを更新できないため同じ入力に同じ出力を返し、使用によって変化しないモデルであり、Continual Machine Learningは以前の知識を保持しながら新しいデータを取り込み、時間とともに適応するモデルです。Assistive AIは人間の判断を助ける提案や情報のみを提供し、Autonomous AIは人間の介入なしに課題を実行し決定を行い、両者は連続的なものと説明されています。Data Driftは、展開されたモデルが受け取る入力データの分布が時間とともに変化し、性能が低下しうることを指します。"
+   ],
+   "check": "詳細はFDA原文をご確認ください。"
+  },
+  "es": {
+   "title": "La FDA publica la página de recurso educativo del glosario de salud digital e inteligencia artificial",
+   "sum": "La FDA de EE. UU. publicó la página «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource», cuyos metadatos indican como fecha de publicación el 6 de noviembre de 2026.",
+   "points": [
+    "El documento se titula «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource». Los metadatos de la página indican como fecha de publicación el 6 de noviembre de 2026; la fecha de modificación y la fecha mostrada de «Content current as of» son el 26 de septiembre de 2024, y el año de la cita es 2024. Un aviso indica que, en virtud de la Orden Ejecutiva 14434, los organismos federales usan «Super Intelligence» en lugar de «Artificial Intelligence» y que ambos términos pueden aparecer durante la transición.",
+    "La página describe el glosario como una recopilación de términos de uso común en el ámbito de la salud digital, la inteligencia artificial y el aprendizaje automático, con definiciones tomadas o adaptadas de organismos de normas por consenso y de literatura publicada. Indica que el glosario tiene fines educativos generales, no constituye guía, política ni recomendaciones del organismo, no constituye requisitos legalmente exigibles y no afecta a los requisitos de la Ley Federal de Alimentos, Medicamentos y Cosméticos ni de sus reglamentos de aplicación. La FDA prevé actualizarlo periódicamente cuando proceda y recibe comentarios en digitalhealth@fda.hhs.gov.",
+    "Las entradas se ordenan alfabéticamente de la A a la W; cada una suele tener una definición y una fuente, y algunas incluyen sinónimos, términos relacionados o ejemplos del ámbito sanitario. Entre las entradas se encuentran Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card y Watermarking.",
+    "Entre las definiciones, la IA es un sistema basado en máquinas que hace «predicciones, recomendaciones o decisiones que influyen en entornos reales o virtuales» para objetivos definidos por humanos (fuente: 15 U.S.C. 9401(3)), y el aprendizaje automático (ML) es un conjunto de técnicas para entrenar algoritmos de IA a mejorar en una tarea a partir de datos. Un Locked Model da la misma salida para la misma entrada y no cambia con el uso porque sus parámetros no pueden actualizarse, mientras que el Continual Machine Learning se adapta con el tiempo incorporando nuevos datos y conservando el conocimiento previo. La Assistive AI solo ofrece sugerencias o información para ayudar a las personas a decidir, mientras que la Autonomous AI realiza tareas y toma decisiones sin intervención humana; la página indica que existen en un espectro. Data Drift es un cambio en la distribución de los datos de entrada que recibe un modelo desplegado a lo largo del tiempo, que puede degradar el rendimiento."
+   ],
+   "check": "Consulte el original de la FDA para los detalles."
+  },
+  "pt": {
+   "title": "A FDA publica a página de recurso educativo do glossário de saúde digital e inteligência artificial",
+   "sum": "A FDA dos EUA publicou a página «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource», cujos metadados indicam como data de publicação 6 de novembro de 2026.",
+   "points": [
+    "O documento intitula-se «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource». Os metadados da página indicam como data de publicação 6 de novembro de 2026; a data de modificação e a data apresentada de «Content current as of» são 26 de setembro de 2024, e o ano da citação é 2024. Um aviso indica que, ao abrigo da Ordem Executiva 14434, os organismos federais usam «Super Intelligence» em vez de «Artificial Intelligence» e que ambos os termos podem surgir durante a transição.",
+    "A página descreve o glossário como uma compilação de termos de uso comum no domínio da saúde digital, da inteligência artificial e da aprendizagem automática, com definições retiradas ou adaptadas de organismos de normalização por consenso e de literatura publicada. Indica que o glossário tem fins educativos gerais, não constitui orientação, política nem recomendações do organismo, não constitui requisitos juridicamente exigíveis e não afeta os requisitos da Lei Federal de Alimentos, Medicamentos e Cosméticos nem dos seus regulamentos de execução. A FDA prevê atualizá-lo periodicamente, quando adequado, e recebe comentários em digitalhealth@fda.hhs.gov.",
+    "As entradas estão ordenadas alfabeticamente de A a W; cada uma tem normalmente uma definição e uma fonte, e algumas incluem sinónimos, termos relacionados ou exemplos da área da saúde. Entre as entradas contam-se Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card e Watermarking.",
+    "Entre as definições, a IA é um sistema baseado em máquinas que faz «previsões, recomendações ou decisões que influenciam ambientes reais ou virtuais» para objetivos definidos por humanos (fonte: 15 U.S.C. 9401(3)), e a aprendizagem automática (ML) é um conjunto de técnicas para treinar algoritmos de IA a melhorar numa tarefa com base em dados. Um Locked Model dá a mesma saída para a mesma entrada e não se altera com a utilização porque os seus parâmetros não podem ser atualizados, ao passo que o Continual Machine Learning adapta-se ao longo do tempo incorporando novos dados e mantendo o conhecimento anterior. A Assistive AI apenas fornece sugestões ou informação para ajudar as pessoas a decidir, ao passo que a Autonomous AI executa tarefas e toma decisões sem intervenção humana; a página indica que existem num espetro. Data Drift é uma alteração na distribuição dos dados de entrada recebidos por um modelo implementado ao longo do tempo, que pode degradar o desempenho."
+   ],
+   "check": "Consulte o original da FDA para os detalhes."
+  },
+  "ru": {
+   "title": "FDA опубликовало образовательную страницу «Глоссарий цифрового здравоохранения и искусственного интеллекта»",
+   "sum": "FDA США опубликовало страницу «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource»; в метаданных страницы дата публикации — 6 ноября 2026 года.",
+   "points": [
+    "Документ называется «FDA Digital Health and Artificial Intelligence Glossary – Educational Resource». В метаданных страницы указана дата публикации 6 ноября 2026 года; дата изменения и отображаемая дата «Content current as of» — 26 сентября 2024 года, год цитирования — 2024. Размещено уведомление о том, что в соответствии с исполнительным указом 14434 федеральные ведомства используют «Super Intelligence» вместо «Artificial Intelligence» и что в переходный период могут встречаться оба термина.",
+    "Страница описывает глоссарий как подборку часто используемых терминов в области цифрового здравоохранения, искусственного интеллекта и машинного обучения; определения взяты или адаптированы из документов органов по консенсусным стандартам и опубликованной литературы. Указано, что глоссарий предназначен для общих образовательных целей, не является руководством, политикой или рекомендациями ведомства, не устанавливает юридически обязательных требований и не влияет на требования Федерального закона о пищевых продуктах, лекарственных средствах и косметике и его исполнительных правил. FDA планирует регулярно обновлять его по мере необходимости; отзывы принимаются по адресу digitalhealth@fda.hhs.gov.",
+    "Статьи расположены в алфавитном порядке от A до W; обычно каждая содержит определение и источник, некоторые включают синонимы, связанные термины или примеры из здравоохранения. Среди статей: Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card и Watermarking.",
+    "Среди определений: ИИ — основанная на машинах система, которая делает «прогнозы, рекомендации или решения, влияющие на реальную или виртуальную среду» для заданных человеком целей (источник: 15 U.S.C. 9401(3)); машинное обучение (ML) — набор методов обучения алгоритмов ИИ улучшать выполнение задачи на основе данных. Locked Model даёт один и тот же результат на одни и те же входные данные и не изменяется в ходе использования, так как её параметры нельзя обновлять; Continual Machine Learning адаптируется со временем, включая новые данные и сохраняя прежние знания. Assistive AI лишь предлагает варианты или информацию, помогая человеку принять решение, а Autonomous AI выполняет задачи и принимает решения без участия человека; на странице сказано, что они образуют спектр. Data Drift — изменение распределения входных данных, поступающих в развёрнутую модель, со временем, которое может ухудшить её работу."
+   ],
+   "check": "Подробности см. в оригинале FDA."
+  },
+  "fr": {
+   "title": "La FDA publie la page de ressource pédagogique du glossaire de la santé numérique et de l'intelligence artificielle",
+   "sum": "La FDA américaine a publié la page « FDA Digital Health and Artificial Intelligence Glossary – Educational Resource », dont les métadonnées indiquent une date de publication au 6 novembre 2026.",
+   "points": [
+    "Le document s'intitule « FDA Digital Health and Artificial Intelligence Glossary – Educational Resource ». Les métadonnées de la page indiquent une date de publication au 6 novembre 2026 ; la date de modification et la date affichée « Content current as of » sont le 26 septembre 2024, et l'année de citation est 2024. Un avis indique qu'en vertu du décret exécutif 14434, les agences fédérales utilisent « Super Intelligence » à la place de « Artificial Intelligence » et que les deux termes peuvent apparaître pendant la transition.",
+    "La page décrit le glossaire comme une compilation de termes couramment utilisés dans le domaine de la santé numérique, de l'intelligence artificielle et de l'apprentissage automatique, dont les définitions sont reprises ou adaptées d'organismes de normalisation par consensus et de la littérature publiée. Elle indique que le glossaire est destiné à des fins pédagogiques générales, ne constitue pas une ligne directrice, une politique ni des recommandations de l'agence, ne constitue pas des exigences juridiquement exécutoires et n'affecte pas les exigences de la loi fédérale sur les aliments, les médicaments et les cosmétiques ni de ses règlements d'application. La FDA prévoit de le mettre à jour régulièrement, le cas échéant, et reçoit les commentaires à digitalhealth@fda.hhs.gov.",
+    "Les entrées sont classées par ordre alphabétique de A à W ; chacune comporte généralement une définition et une source, et certaines incluent des synonymes, des termes connexes ou des exemples du domaine de la santé. Parmi les entrées figurent Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card et Watermarking.",
+    "Parmi les définitions, l'IA est un système fondé sur des machines qui fait des « prédictions, recommandations ou décisions influençant des environnements réels ou virtuels » pour des objectifs définis par l'humain (source : 15 U.S.C. 9401(3)), et l'apprentissage automatique (ML) est un ensemble de techniques servant à entraîner des algorithmes d'IA à s'améliorer dans une tâche à partir de données. Un Locked Model donne la même sortie pour la même entrée et ne change pas avec l'usage car ses paramètres ne peuvent pas être mis à jour, tandis que le Continual Machine Learning s'adapte au fil du temps en intégrant de nouvelles données tout en conservant les connaissances antérieures. L'Assistive AI ne fournit que des suggestions ou des informations pour aider les humains à décider, tandis que l'Autonomous AI exécute des tâches et prend des décisions sans intervention humaine ; la page indique qu'elles se situent sur un spectre. Le Data Drift est un changement de la distribution des données d'entrée reçues par un modèle déployé au fil du temps, pouvant dégrader les performances."
+   ],
+   "check": "Consultez l'original de la FDA pour les détails."
+  },
+  "de": {
+   "title": "FDA veröffentlicht Bildungsressourcen-Seite zum Glossar für digitale Gesundheit und künstliche Intelligenz",
+   "sum": "Die US-amerikanische FDA hat die Seite „FDA Digital Health and Artificial Intelligence Glossary – Educational Resource“ veröffentlicht, deren Metadaten als Veröffentlichungsdatum den 6. November 2026 nennen.",
+   "points": [
+    "Das Dokument trägt den Titel „FDA Digital Health and Artificial Intelligence Glossary – Educational Resource“. Die Metadaten der Seite nennen als Veröffentlichungsdatum den 6. November 2026; Änderungsdatum und das angezeigte Datum „Content current as of“ sind der 26. September 2024, das Zitierjahr ist 2024. Ein Hinweis besagt, dass Bundesbehörden gemäß Executive Order 14434 „Super Intelligence“ anstelle von „Artificial Intelligence“ verwenden und während der Übergangszeit beide Begriffe erscheinen können.",
+    "Die Seite beschreibt das Glossar als Zusammenstellung häufig verwendeter Begriffe aus den Bereichen digitale Gesundheit, künstliche Intelligenz und maschinelles Lernen; die Definitionen stammen aus Konsensnormungsgremien und veröffentlichter Literatur oder sind daran angelehnt. Es wird angegeben, dass das Glossar allgemeinen Bildungszwecken dient, keine Leitlinie, Politik oder Empfehlung der Behörde darstellt, keine rechtlich durchsetzbaren Anforderungen darstellt und die Anforderungen nach dem Federal Food, Drug, and Cosmetic Act und seinen Durchführungsvorschriften nicht berührt. Die FDA plant, es bei Bedarf regelmäßig zu aktualisieren, und nimmt Rückmeldungen unter digitalhealth@fda.hhs.gov entgegen.",
+    "Die Einträge sind alphabetisch von A bis W angeordnet; jeder enthält in der Regel eine Definition und eine Quelle, manche auch Synonyme, verwandte Begriffe oder Beispiele aus dem Gesundheitswesen. Beispiele für Einträge sind Artificial Intelligence (AI), AI Performance Monitoring, Assistive AI, Autonomous AI, Continual Machine Learning, Data Drift, Foundation Models, Generative Artificial Intelligence, Large Language Model (LLM), Locked Model, Machine Learning (ML), Model Card und Watermarking.",
+    "Zu den Definitionen: KI ist ein maschinenbasiertes System, das für von Menschen festgelegte Ziele „Vorhersagen, Empfehlungen oder Entscheidungen trifft, die reale oder virtuelle Umgebungen beeinflussen“ (Quelle: 15 U.S.C. 9401(3)); maschinelles Lernen (ML) ist eine Gruppe von Techniken, mit denen KI-Algorithmen anhand von Daten trainiert werden, um bei einer Aufgabe besser zu werden. Ein Locked Model liefert bei gleicher Eingabe dieselbe Ausgabe und verändert sich durch die Nutzung nicht, weil seine Parameter nicht aktualisiert werden können, während Continual Machine Learning sich im Zeitverlauf anpasst, indem es neue Daten aufnimmt und früheres Wissen behält. Assistive AI liefert nur Vorschläge oder Informationen zur Entscheidungshilfe für Menschen, Autonomous AI führt Aufgaben aus und trifft Entscheidungen ohne menschliches Eingreifen; die Seite gibt an, dass sie auf einem Spektrum liegen. Data Drift ist eine Veränderung der Verteilung der Eingabedaten, die ein eingesetztes Modell im Zeitverlauf erhält und die die Leistung verschlechtern kann."
+   ],
+   "check": "Einzelheiten entnehmen Sie dem FDA-Original."
+  },
+  "src": [
+   [
+    "미국 FDA 웹페이지(디지털 헬스 및 인공지능 용어집)",
+    "US FDA web page (Digital Health and Artificial Intelligence Glossary)",
+    "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource",
+    {
+     "zh": "美国FDA 网页(数字健康与人工智能术语表)",
+     "ja": "米国FDA ウェブページ(デジタルヘルスおよび人工知能用語集)",
+     "es": "Página web de la FDA de EE. UU. (glosario de salud digital e inteligencia artificial)",
+     "pt": "Página Web da FDA dos EUA (glossário de saúde digital e inteligência artificial)",
+     "ru": "Веб-страница FDA США (глоссарий цифрового здравоохранения и искусственного интеллекта)",
+     "fr": "Page web de la FDA américaine (glossaire de la santé numérique et de l'intelligence artificielle)",
+     "de": "Webseite der US-FDA (Glossar für digitale Gesundheit und künstliche Intelligenz)"
+    }
+   ]
+  ]
  }
 ]
