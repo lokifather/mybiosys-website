@@ -448,7 +448,10 @@ def news_page(lang):
 
 def library_page(lang):
     c = Ctx(lang, "library.html"); u = LIB_UI[lang]
-    def row(k, v): return f"<li><b>{u[k]}:</b> {esc(v)}</li>"
+    def row(k, v):
+        if v is None: return ""
+        if isinstance(v, dict): v = v[lang]
+        return f"<li><b>{u[k]}:</b> {esc(v)}</li>"
     items = ""
     for it in sorted(LIB, key=lambda x: x["date"], reverse=True):
         if "links" in it:  # 링크만 제공하는 항목(MDCG 문서, Q&A 등)
@@ -457,10 +460,10 @@ def library_page(lang):
             items += (f'<li class="news-item" id="{it["slug"]}"><time datetime="{it["date"]}">{it["date"]}</time><div>'
                       f'<h3>{esc(_l(it["title"]))}</h3><ul class="srcs">{lk}</ul></div></li>')
             continue
-        rows = (row("kind", it["kind"][lang]) + row("no", it["no"]) + row("nb", it["nb"]) + row("dt", it["dt"]) + row("cls", it["cls"])
-                + row("field", it["field"][lang]) + row("start", it["start"]) + row("purpose", it["purpose"][lang]))
-        links = (f'<li><a href="{it["orig"]}" target="_blank" rel="noopener">{u["orig"]}</a></li>'
-                 f'<li><a href="{it["page"]}" target="_blank" rel="noopener">{u["page"]}</a></li>')
+        rows = (row("kind", it["kind"]) + row("no", it["no"]) + row("nb", it["nb"]) + row("dt", it["dt"]) + row("cls", it["cls"])
+                + row("field", it["field"]) + row("start", it.get("start")) + row("recv", it.get("recv")) + row("purpose", it["purpose"]))
+        links = f'<li><a href="{it["orig"]}" target="_blank" rel="noopener">{u["orig"]}</a></li>'
+        if it.get("page"): links += f'<li><a href="{it["page"]}" target="_blank" rel="noopener">{u["page"]}</a></li>'
         items += (f'<li class="news-item" id="{it["slug"]}"><time datetime="{it["date"]}">{it["date"]}</time><div>'
                   f'<h3>{esc(it["title"][lang])}</h3><ul class="bullets">{rows}</ul>'
                   f'<p class="muted" style="margin-top:12px"><b>{u["src"]}</b></p><ul class="srcs">{links}</ul></div></li>')
