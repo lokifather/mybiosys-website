@@ -92,3 +92,9 @@ LIB = [
               "de": "Bestimmt zur Ligatur und zum Verschluss von Blutgefäßen oder tubulären Geweben bei chirurgischen Eingriffen, bei denen kein dauerhafter Verschluss erforderlich ist; nicht anwendbar bei großen Arterien und großen Venen."},
   "orig": _URL_PDF, "page": _URL_PAGE},
 ]
+
+LIB.append({"slug": "cecp-ema-ex-0000171363", "date": "2026-09-29",
+ "title": {"ko": "CECP 전문가 결정·의견 EMA/EX/0000171363 (정형외과, 외상학, 재활, 류마티스학)",
+           "en": "CECP expert decision and opinion EMA/EX/0000171363 (orthopaedics, traumatology, rehabilitation, rheumatology)"},
+ "links": [{"label": {"ko": "원문(PDF)", "en": "Original (PDF)"},
+            "url": "https://health.ec.europa.eu/document/download/1b4338db-3ad6-4415-aefb-22f7c39f8b46_en?filename=cecp-ema-ex-0000171363_opinion_en.pdf"}]})
