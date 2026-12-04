@@ -3,6 +3,7 @@ import importlib
 import i18n_src, os, json, posixpath, html, re
 from content import *
 from news import *
+from library import LIB, LIB_UI, LIB_UPDATED
 
 OUT = os.environ.get("SITE_OUT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 esc = html.escape
@@ -153,6 +154,7 @@ def header(c):
 <nav class="nav" id="nav" aria-label="main">
 <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">{t["nav_services"]}</button><ul class="dd-menu">{menu}</ul></div>
 <a href="{c.link("news.html")}"{cur("news.html")}>{t["nav_insights"]}</a>
+<a href="{c.link("library.html")}"{cur("library.html")}>{LIB_UI[c.lang]["nav"]}</a>
 <a href="{c.link("index.html", "#contact")}">{t["nav_contact"]}</a>
 </nav>
 <a class="pill fill cta-pill" href="{c.link("index.html", "#contact")}">{t["cta_contact"]}</a>
@@ -171,7 +173,7 @@ def footer(c):
 <div class="cols">
 <div><a class="logo" href="{c.link("index.html")}">{logo_svg()}<img class="wm" src="{c.asset("img/wordmark-white.png")}" alt="mybiosys" width="720" height="154"></a><p>{t["foot_about"]}</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>{t["foot_services"]}</h2><ul>{svc}</ul></div>
-<div><h2>{t["foot_info"]}</h2><ul><li><a href="{c.link("news.html")}">{t["nav_insights"]}</a></li><li><a href="{c.link("privacy.html")}">{t["privacy"]}</a></li>{li}</ul></div>
+<div><h2>{t["foot_info"]}</h2><ul><li><a href="{c.link("news.html")}">{t["nav_insights"]}</a></li><li><a href="{c.link("library.html")}">{LIB_UI[c.lang]["nav"]}</a></li><li><a href="{c.link("privacy.html")}">{t["privacy"]}</a></li>{li}</ul></div>
 </div>
 <p class="copy">© 2026 mybiosys</p>
 </div></footer>'''
@@ -444,6 +446,23 @@ def news_page(lang):
 <p class="muted note">{t["news_note"]}</p></div>'''
     page(c, t["ins_page_title"], t["ins_page_desc"], body)
 
+def library_page(lang):
+    c = Ctx(lang, "library.html"); u = LIB_UI[lang]
+    def row(k, v): return f"<li><b>{u[k]}:</b> {esc(v)}</li>"
+    items = ""
+    for it in sorted(LIB, key=lambda x: x["date"], reverse=True):
+        rows = (row("kind", it["kind"][lang]) + row("no", it["no"]) + row("nb", it["nb"]) + row("dt", it["dt"]) + row("cls", it["cls"])
+                + row("field", it["field"][lang]) + row("start", it["start"]) + row("purpose", it["purpose"][lang]))
+        links = (f'<li><a href="{it["orig"]}" target="_blank" rel="noopener">{u["orig"]}</a></li>'
+                 f'<li><a href="{it["page"]}" target="_blank" rel="noopener">{u["page"]}</a></li>')
+        items += (f'<li class="news-item" id="{it["slug"]}"><time datetime="{it["date"]}">{it["date"]}</time><div>'
+                  f'<h3>{esc(it["title"][lang])}</h3><ul class="bullets">{rows}</ul>'
+                  f'<p class="muted" style="margin-top:12px"><b>{u["src"]}</b></p><ul class="srcs">{links}</ul></div></li>')
+    body = f'''<div class="wrap"><div class="page-head"><h1>{u["h"]}</h1><p class="lead">{u["p"]}</p>
+<p class="muted" style="margin-top:12px;font-size:.92rem">{u["upd"]}: {LIB_UPDATED}</p></div>
+<ul class="news">{items}</ul><p class="muted note">{u["note"]}</p></div>'''
+    page(c, u["title"], u["p"][:150], body)
+
 def privacy(lang):
     c = Ctx(lang, "privacy.html"); d = PRIVACY[lang]
     inner = blocks(d["body"]).replace("{email}", f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
@@ -466,11 +485,11 @@ def notfound():
     for a in ["css/style.css", "js/main.js", "favicon.svg"]:
         s = s.replace('"' + a + '"', '"/' + a + '"')
     s = re.sub(r'href="(index\.html)([^"]*)"', r'href="/\1\2"', s)
-    s = re.sub(r'href="(services/|news\.html|privacy\.html|en/)', r'href="/\1', s)
+    s = re.sub(r'href="(services/|news\.html|library\.html|privacy\.html|en/)', r'href="/\1', s)
     open(p, "w", encoding="utf-8").write(s)
 
 for lang in LANGS:
-    home(lang); news_page(lang); privacy(lang)
+    home(lang); news_page(lang); library_page(lang); privacy(lang)
     for n in NEWS: news_detail(lang, n)
     for s in SERVICES: service(lang, s)
 notfound()
@@ -479,8 +498,8 @@ open(os.path.join(OUT, "favicon.svg"), "w").write(logo_svg("#1D2640", True))
 open(os.path.join(OUT, "CNAME"), "w").write(DOMAIN + "\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n")
-_pages = ["index.html", "news.html", "privacy.html"] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
-_mod = {f"news/{n['slug']}.html": n["date"] for n in NEWS}
+_pages = ["index.html", "news.html", "library.html", "privacy.html"] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
+_mod = {f"news/{n['slug']}.html": n["date"] for n in NEWS}; _mod["library.html"] = LIB_UPDATED
 _ent = []
 for lp in _pages:
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="https://{DOMAIN}/{out_path(lg, lp)}"/>' for lg in LANGS)
