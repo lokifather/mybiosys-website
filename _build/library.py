@@ -200,3 +200,9 @@ LIB.append({"slug": "cecp-annual-overview-2022-2023", "date": "2024-03-25",
             "url": "https://health.ec.europa.eu/document/download/4c43abea-b989-434b-9ac1-94134bf1a538_en?filename=md_annual-overview-cecp-2022-2023_en.pdf"},
            {"label": {"ko": "공고 페이지", "en": "Announcement page"},
             "url": "https://health.ec.europa.eu/latest-updates/annual-overview-devices-subject-clinical-evaluation-consultation-procedure-cecp-july-2022-june-2023-2024-03-25_en"}]})
+
+LIB.append({"slug": "eudamed-overview", "date": "2026-06-01",
+ "title": {"ko": "EUDAMED(유럽 의료기기 데이터베이스) 개요",
+           "en": "EUDAMED (European Database on Medical Devices) overview"},
+ "links": [{"label": {"ko": "EUDAMED 개요 페이지", "en": "EUDAMED overview page"},
+            "url": "https://health.ec.europa.eu/medical-devices-eudamed/overview_en"}]})
