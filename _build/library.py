@@ -192,3 +192,9 @@ LIB.append({"slug": "mdcg-advice-paclitaxel-coated-devices-pad", "date": "2024-1
             "url": "https://health.ec.europa.eu/document/download/5fa75ef2-cef3-4646-a8b3-4754271cf1eb_en?filename=mdcg_20240805_other-advice-pcd_pad_0.pdf"},
            {"label": {"ko": "공고 페이지", "en": "Announcement page"},
             "url": "https://health.ec.europa.eu/latest-updates/advice-use-paclitaxel-coated-devices-peripheral-artery-disease-and-potential-association-higher-2024-10-23_en"}]})
+
+LIB.append({"slug": "cecp-annual-overview-2022-2023", "date": "2024-03-25",
+ "title": {"ko": "임상평가 자문절차(CECP) 대상 기기 연간 개요 (2022년 7월~2023년 6월)",
+           "en": "Annual overview of devices subject to the clinical evaluation consultation procedure (CECP) - July 2022 – June 2023"},
+ "links": [{"label": {"ko": "원문(PDF)", "en": "Original (PDF)"},
+            "url": "https://health.ec.europa.eu/document/download/4c43abea-b989-434b-9ac1-94134bf1a538_en?filename=md_annual-overview-cecp-2022-2023_en.pdf"}]})
