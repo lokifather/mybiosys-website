@@ -184,3 +184,9 @@ LIB.append({"slug": "cecp-ema-ex-0000236104", "date": "2025-03-12",
               "fr": "Destiné à améliorer le diamètre luminal coronaire chez les patients atteints d'une cardiopathie ischémique symptomatique.",
               "de": "Bestimmt zur Verbesserung des koronaren Lumendurchmessers bei Patienten mit symptomatischer ischämischer Herzerkrankung."},
   "orig": "https://health.ec.europa.eu/document/download/a274863e-c578-4f6d-a525-1c3b5c0aebb6_en?filename=cecp-2025-0000236104_opinion_en_0.pdf", "page": "https://health.ec.europa.eu/latest-updates/expert-decision-and-opinion-context-clinical-evaluation-consultation-procedure-cecp-2025-03-12_en"})
+
+LIB.append({"slug": "mdcg-advice-paclitaxel-coated-devices-pad", "date": "2024-10-23",
+ "title": {"ko": "말초동맥질환에서 파클리탁셀 코팅 기기의 사용 및 사망률 상승과의 잠재적 연관성에 관한 조언 (2024년 8월 5일)",
+           "en": "Advice on the use of paclitaxel-coated devices in peripheral artery disease and potential association with higher mortality (5 August 2024)"},
+ "links": [{"label": {"ko": "원문(PDF)", "en": "Original (PDF)"},
+            "url": "https://health.ec.europa.eu/document/download/5fa75ef2-cef3-4646-a8b3-4754271cf1eb_en?filename=mdcg_20240805_other-advice-pcd_pad_0.pdf"}]})
