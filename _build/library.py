@@ -155,4 +155,4 @@ LIB.append({"slug": "cecp-ema-ex-0000232089", "date": "2025-06-24",
               "ru": "Искусственно поддерживать дыхательную функцию в случаях, когда лёгкие не справляются.",
               "fr": "Maintenir artificiellement la fonction respiratoire dans les cas où le poumon est défaillant.",
               "de": "Künstliche Aufrechterhaltung der Atemfunktion in Fällen, in denen die Lunge versagt."},
-  "orig": "https://health.ec.europa.eu/document/download/80f2432d-a9da-48ae-8ebb-0054b4922033_en?filename=cecp-2025-0000232089_opinion_en.pdf", "page": None})
+  "orig": "https://health.ec.europa.eu/document/download/80f2432d-a9da-48ae-8ebb-0054b4922033_en?filename=cecp-2025-0000232089_opinion_en.pdf", "page": "https://health.ec.europa.eu/latest-updates/expert-decision-and-opinion-context-clinical-evaluation-consultation-procedure-cecp-2025-06-24_en"})
