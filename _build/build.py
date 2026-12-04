@@ -451,6 +451,12 @@ def library_page(lang):
     def row(k, v): return f"<li><b>{u[k]}:</b> {esc(v)}</li>"
     items = ""
     for it in sorted(LIB, key=lambda x: x["date"], reverse=True):
+        if "links" in it:  # 링크만 제공하는 항목(MDCG 문서, Q&A 등)
+            _l = lambda d: d.get(lang) or d["en"]
+            lk = "".join(f'<li><a href="{x["url"]}" target="_blank" rel="noopener">{esc(_l(x["label"]))}</a></li>' for x in it["links"])
+            items += (f'<li class="news-item" id="{it["slug"]}"><time datetime="{it["date"]}">{it["date"]}</time><div>'
+                      f'<h3>{esc(_l(it["title"]))}</h3><ul class="srcs">{lk}</ul></div></li>')
+            continue
         rows = (row("kind", it["kind"][lang]) + row("no", it["no"]) + row("nb", it["nb"]) + row("dt", it["dt"]) + row("cls", it["cls"])
                 + row("field", it["field"][lang]) + row("start", it["start"]) + row("purpose", it["purpose"][lang]))
         links = (f'<li><a href="{it["orig"]}" target="_blank" rel="noopener">{u["orig"]}</a></li>'
