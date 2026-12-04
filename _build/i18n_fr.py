@@ -50,7 +50,7 @@ UI = {
  "nd_points": "Points clés", "nd_sources": "Sources officielles", "nd_back": "Retour aux actualités réglementaires", "nd_check": "À vérifier",
  "nd_related": "Service associé", "nd_more": "Lire la suite", "nd_ask": "Poser une question sur ce sujet", "nd_notice": "Résumé d'annonces officielles, à titre de référence uniquement. Les documents d'origine font foi.",
 }
-REGIONS = {"kr": "Corée", "eu": "UE", "us": "États-Unis", "cn": "Chine", "uk": "Royaume-Uni", "intl": "International", "jp": "Japon", "au": "Australie", "ca": "Canada", "br": "Brésil", "me": "Moyen-Orient", "sea": "Asie du Sud-Est",
+REGIONS = {"kr": "Corée", "eu": "UE", "us": "États-Unis", "cn": "Chine", "uk": "Royaume-Uni", "intl": "Normes", "jp": "Japon", "au": "Australie", "ca": "Canada", "br": "Brésil", "me": "Moyen-Orient", "sea": "Asie du Sud-Est",
            "ar": "Argentine", "il": "Israël", "ke": "Kenya", "mx": "Mexique", "za": "Afrique du Sud", "tw": "Taïwan"}
 MAP = {"a0": "Logiciel", "a1": "Cybersécurité", "a2": "Erreur d'utilisation", "b0": "Dysfonctionnement", "b1": "Accès non autorisé", "b2": "Erreur d'utilisation",
        "c0": "Validation des entrées", "c1": "Contrôle d'accès", "c2": "Alerte de l'interface", "d0": "Test d'intégration", "d1": "Analyse de vulnérabilités", "d2": "Étude d'aptitude à l'utilisation",

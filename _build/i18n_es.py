@@ -50,7 +50,7 @@ UI = {
  "nd_points": "Puntos clave", "nd_sources": "Fuentes oficiales", "nd_back": "Volver a las novedades regulatorias", "nd_check": "Conviene comprobar",
  "nd_related": "Servicio relacionado", "nd_more": "Leer más", "nd_ask": "Consultar sobre este tema", "nd_notice": "Resumen de comunicados oficiales, solo como referencia. Los documentos originales son los que prevalecen.",
 }
-REGIONS = {"kr": "Corea", "eu": "UE", "us": "EE. UU.", "cn": "China", "uk": "Reino Unido", "intl": "Internacional", "jp": "Japón", "au": "Australia", "ca": "Canadá", "br": "Brasil", "me": "Oriente Medio", "sea": "Sudeste Asiático",
+REGIONS = {"kr": "Corea", "eu": "UE", "us": "EE. UU.", "cn": "China", "uk": "Reino Unido", "intl": "Normas", "jp": "Japón", "au": "Australia", "ca": "Canadá", "br": "Brasil", "me": "Oriente Medio", "sea": "Sudeste Asiático",
            "ar": "Argentina", "il": "Israel", "ke": "Kenia", "mx": "México", "za": "Sudáfrica", "tw": "Taiwán"}
 MAP = {"a0": "Software", "a1": "Ciberseguridad", "a2": "Error de uso", "b0": "Mal funcionamiento", "b1": "Acceso no autorizado", "b2": "Error de uso",
        "c0": "Validación de entradas", "c1": "Control de acceso", "c2": "Aviso en la interfaz", "d0": "Prueba de integración", "d1": "Análisis de vulnerabilidades", "d2": "Estudio de usabilidad",

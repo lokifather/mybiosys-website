@@ -9,7 +9,7 @@ REGIONS = {
     "us": {"ko": "미국", "en": "US"},
     "cn": {"ko": "중국", "en": "China"},
     "uk": {"ko": "영국", "en": "UK"},
-    "intl": {"ko": "국제", "en": "International"},
+    "intl": {"ko": "표준", "en": "Standards"},
     "jp": {"ko": "일본", "en": "Japan"},
     "au": {"ko": "호주", "en": "Australia"},
     "ca": {"ko": "캐나다", "en": "Canada"},

@@ -50,7 +50,7 @@ UI = {
  "nd_points": "Kernpunkte", "nd_sources": "Offizielle Quellen", "nd_back": "Zurück zu den regulatorischen Neuigkeiten", "nd_check": "Zu prüfen",
  "nd_related": "Zugehörige Leistung", "nd_more": "Weiterlesen", "nd_ask": "Zu diesem Thema anfragen", "nd_notice": "Zusammenfassung offizieller Veröffentlichungen, nur zur Orientierung. Maßgeblich sind die Originaldokumente.",
 }
-REGIONS = {"kr": "Korea", "eu": "EU", "us": "USA", "cn": "China", "uk": "Vereinigtes Königreich", "intl": "International", "jp": "Japan", "au": "Australien", "ca": "Kanada", "br": "Brasilien", "me": "Naher Osten", "sea": "Südostasien",
+REGIONS = {"kr": "Korea", "eu": "EU", "us": "USA", "cn": "China", "uk": "Vereinigtes Königreich", "intl": "Normen", "jp": "Japan", "au": "Australien", "ca": "Kanada", "br": "Brasilien", "me": "Naher Osten", "sea": "Südostasien",
            "ar": "Argentinien", "il": "Israel", "ke": "Kenia", "mx": "Mexiko", "za": "Südafrika", "tw": "Taiwan"}
 MAP = {"a0": "Software", "a1": "Cybersicherheit", "a2": "Anwendungsfehler", "b0": "Fehlfunktion", "b1": "Unbefugter Zugriff", "b2": "Anwendungsfehler",
        "c0": "Eingabeprüfung", "c1": "Zugriffskontrolle", "c2": "Warnhinweis in der Oberfläche", "d0": "Integrationstest", "d1": "Schwachstellenscan", "d2": "Gebrauchstauglichkeitsstudie",

@@ -436,6 +436,7 @@ def news_page(lang):
     c = Ctx(lang, "news.html"); t = c.t
     items = "".join(news_li(c, n, i) for i, n in enumerate(NEWS))
     used = [k for k in REGIONS if any(n["region"] == k for n in NEWS)]
+    used = [k for k in used if k != "intl"] + [k for k in used if k == "intl"]  # 표준 버튼은 맨 뒤
     chips = f'<button type="button" class="chip on" data-r="all">{t["all"]}</button>' + "".join(
         f'<button type="button" class="chip" data-r="{k}">{REGIONS[k][lang]}</button>' for k in used)
     body = f'''<div class="wrap"><div class="page-head"><h1>{t["ins_h"]}</h1><p class="lead">{t["ins_p"]}</p>
