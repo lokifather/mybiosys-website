@@ -197,4 +197,6 @@ LIB.append({"slug": "cecp-annual-overview-2022-2023", "date": "2024-03-25",
  "title": {"ko": "임상평가 자문절차(CECP) 대상 기기 연간 개요 (2022년 7월~2023년 6월)",
            "en": "Annual overview of devices subject to the clinical evaluation consultation procedure (CECP) - July 2022 – June 2023"},
  "links": [{"label": {"ko": "원문(PDF)", "en": "Original (PDF)"},
-            "url": "https://health.ec.europa.eu/document/download/4c43abea-b989-434b-9ac1-94134bf1a538_en?filename=md_annual-overview-cecp-2022-2023_en.pdf"}]})
+            "url": "https://health.ec.europa.eu/document/download/4c43abea-b989-434b-9ac1-94134bf1a538_en?filename=md_annual-overview-cecp-2022-2023_en.pdf"},
+           {"label": {"ko": "공고 페이지", "en": "Announcement page"},
+            "url": "https://health.ec.europa.eu/latest-updates/annual-overview-devices-subject-clinical-evaluation-consultation-procedure-cecp-july-2022-june-2023-2024-03-25_en"}]})
