@@ -183,4 +183,4 @@ LIB.append({"slug": "cecp-ema-ex-0000236104", "date": "2025-03-12",
               "ru": "Предназначен для увеличения диаметра просвета коронарных артерий у пациентов с симптомной ишемической болезнью сердца.",
               "fr": "Destiné à améliorer le diamètre luminal coronaire chez les patients atteints d'une cardiopathie ischémique symptomatique.",
               "de": "Bestimmt zur Verbesserung des koronaren Lumendurchmessers bei Patienten mit symptomatischer ischämischer Herzerkrankung."},
-  "orig": "https://health.ec.europa.eu/document/download/a274863e-c578-4f6d-a525-1c3b5c0aebb6_en?filename=cecp-2025-0000236104_opinion_en_0.pdf", "page": None})
+  "orig": "https://health.ec.europa.eu/document/download/a274863e-c578-4f6d-a525-1c3b5c0aebb6_en?filename=cecp-2025-0000236104_opinion_en_0.pdf", "page": "https://health.ec.europa.eu/latest-updates/expert-decision-and-opinion-context-clinical-evaluation-consultation-procedure-cecp-2025-03-12_en"})
