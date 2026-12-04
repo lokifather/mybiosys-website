@@ -6786,5 +6786,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "eu-mdcg-2026-7-td-assessment-report-psur-eudamed",
+  "date": "2026-11-26",
+  "region": "eu",
+  "svc": "technical-documentation",
+  "ko": {
+   "title": "MDCG 2026-7 발간: 기술문서 평가 보고서 및 Eudamed용 PSUR 평가 (MDR)",
+   "sum": "유럽집행위원회 보건식품안전총국이 2026년 11월 26일 MDR 관련 신규 지침 문서 MDCG 2026-7을 발표했습니다.",
+   "points": [
+    "문서 제목은 「Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)」이며 번호는 MDCG 2026-7, 문서 표기 시점은 2026년 11월입니다. 의료기기조정그룹(MDCG)이 승인한 문서입니다.",
+    "지침은 인증기관(NB)이 작성해 제조업자에게 제공하는 기술문서 평가 보고서(TDAR)에 기록해야 하는 최소 요소를 설명합니다.",
+    "적용 범위는 MDR 부속서 II·III에 따라 작성되는 제조업자 기술문서에 대한 인증기관의 평가이며, 부속서 IX 제4·5절, 부속서 X 제3절의 적합성평가 절차와 IIa/IIb 등급 기기의 표본 평가(부속서 IX 제2.3·3.5절, 부속서 XI(A) 제10절)를 포함합니다.",
+    "부록에는 인증기관이 평가 내용을 Eudamed에 첨부파일로 업로드하는 경우에 쓰는 PSUR 평가 템플릿이 있으며, MDR 제86조 제2항에 따른 PSUR 평가 내용이 함께 제공됩니다."
+   ],
+   "check": "세부 내용은 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "MDCG 2026-7 published: Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
+   "sum": "On 26 November 2026 the European Commission's Directorate-General for Health and Food Safety announced MDCG 2026-7, a new guidance document relating to the MDR.",
+   "points": [
+    "The document is titled \"Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)\", numbered MDCG 2026-7 and dated November 2026. It has been endorsed by the Medical Device Coordination Group (MDCG).",
+    "The guidance describes the minimum set of elements to be recorded in technical documentation assessment reports (TDARs) that notified bodies (NBs) write and provide to the manufacturer.",
+    "Its scope is the notified body's assessment of the manufacturer's technical documentation drawn up under MDR Annexes II and III, covering the conformity assessment procedures in Annex IX Sections 4 and 5 and Annex X Section 3, and sampling-basis assessments of class IIa/IIb devices (Annex IX Sections 2.3 and 3.5; Annex XI(A) Section 10).",
+    "The Appendix contains a PSUR evaluation template for cases where notified bodies upload their evaluation as an attachment in Eudamed, and also provides notified body PSUR evaluation content under Article 86(2) of the MDR."
+   ],
+   "check": "Check the original document for details."
+  },
+  "zh": {
+   "title": "发布MDCG 2026-7:技术文档评估报告及Eudamed用PSUR评估(MDR)",
+   "sum": "2026年11月26日,欧盟委员会卫生与食品安全总司公布了与MDR相关的新指南文件MDCG 2026-7。",
+   "points": [
+    "文件标题为“Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)”,编号MDCG 2026-7,文件标注时间为2026年11月。该文件已获医疗器械协调小组(MDCG)认可。",
+    "该指南说明公告机构(NB)编写并提供给制造商的技术文档评估报告(TDAR)中应记录的最低要素。",
+    "适用范围为公告机构对依据MDR附件II和III编制的制造商技术文档的评估,涵盖附件IX第4、5节和附件X第3节的符合性评定程序,以及IIa/IIb类器械的抽样评估(附件IX第2.3、3.5节;附件XI(A)第10节)。",
+    "附录包含公告机构将其评估作为附件上传至Eudamed时使用的PSUR评估模板,并提供MDR第86条第2款所述的公告机构PSUR评估内容。"
+   ],
+   "check": "详细内容请查阅原文。"
+  },
+  "ja": {
+   "title": "MDCG 2026-7公表:技術文書評価報告書およびEudamed向けPSUR評価(MDR)",
+   "sum": "2026年11月26日、欧州委員会保健・食品安全総局は、MDRに関する新しいガイダンス文書MDCG 2026-7を発表しました。",
+   "points": [
+    "文書のタイトルは「Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)」で、番号はMDCG 2026-7、文書の日付表記は2026年11月です。医療機器調整グループ(MDCG)が承認した文書です。",
+    "本ガイダンスは、認証機関(NB)が作成し製造業者に提供する技術文書評価報告書(TDAR)に記録すべき最小限の要素を説明しています。",
+    "適用範囲は、MDR附属書IIおよびIIIに基づき作成される製造業者の技術文書に対する認証機関の評価で、附属書IX第4・5節および附属書X第3節の適合性評価手順、ならびにIIa/IIb クラス機器のサンプリングに基づく評価(附属書IX第2.3・3.5節、附属書XI(A)第10節)を含みます。",
+    "付録には、認証機関が評価をEudamedに添付ファイルとしてアップロードする場合に用いるPSUR評価テンプレートがあり、MDR第86条第2項に基づく認証機関のPSUR評価内容も示されています。"
+   ],
+   "check": "詳細は原文をご確認ください。"
+  },
+  "es": {
+   "title": "Publicado MDCG 2026-7: informe de evaluación de la documentación técnica y evaluación de PSUR para Eudamed (MDR)",
+   "sum": "El 26 de noviembre de 2026, la Dirección General de Salud y Seguridad Alimentaria de la Comisión Europea anunció MDCG 2026-7, un nuevo documento de orientación relacionado con el MDR.",
+   "points": [
+    "El documento se titula «Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)», lleva el número MDCG 2026-7 y está fechado en noviembre de 2026. Ha sido refrendado por el Grupo de Coordinación de Productos Sanitarios (MDCG).",
+    "La guía describe el conjunto mínimo de elementos que deben constar en los informes de evaluación de la documentación técnica (TDAR) que elaboran los organismos notificados (NB) y entregan al fabricante.",
+    "Su ámbito es la evaluación por el organismo notificado de la documentación técnica del fabricante elaborada conforme a los Anexos II y III del MDR, e incluye los procedimientos de evaluación de la conformidad de las secciones 4 y 5 del Anexo IX y la sección 3 del Anexo X, así como las evaluaciones por muestreo de productos de clase IIa/IIb (Anexo IX, secciones 2.3 y 3.5; Anexo XI(A), sección 10).",
+    "El Apéndice contiene una plantilla de evaluación de PSUR para los casos en que los organismos notificados cargan su evaluación como archivo adjunto en Eudamed, y también ofrece el contenido de la evaluación de PSUR por el organismo notificado conforme al artículo 86, apartado 2, del MDR."
+   ],
+   "check": "Consulte el documento original para más detalles."
+  },
+  "pt": {
+   "title": "Publicado o MDCG 2026-7: relatório de avaliação da documentação técnica e avaliação de PSUR para o Eudamed (MDR)",
+   "sum": "Em 26 de novembro de 2026, a Direção-Geral da Saúde e da Segurança Alimentar da Comissão Europeia anunciou o MDCG 2026-7, um novo documento de orientação relativo ao MDR.",
+   "points": [
+    "O documento intitula-se «Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)», tem o número MDCG 2026-7 e está datado de novembro de 2026. Foi aprovado pelo Grupo de Coordenação dos Dispositivos Médicos (MDCG).",
+    "A orientação descreve o conjunto mínimo de elementos a documentar nos relatórios de avaliação da documentação técnica (TDAR) elaborados pelos organismos notificados (NB) e fornecidos ao fabricante.",
+    "O âmbito é a avaliação, pelo organismo notificado, da documentação técnica do fabricante elaborada nos termos dos Anexos II e III do MDR, abrangendo os procedimentos de avaliação da conformidade do Anexo IX, secções 4 e 5, e do Anexo X, secção 3, e as avaliações por amostragem de dispositivos de classe IIa/IIb (Anexo IX, secções 2.3 e 3.5; Anexo XI(A), secção 10).",
+    "O Apêndice inclui um modelo de avaliação de PSUR para os casos em que os organismos notificados carregam a sua avaliação como anexo no Eudamed, e apresenta também o conteúdo da avaliação de PSUR pelo organismo notificado nos termos do artigo 86.º, n.º 2, do MDR."
+   ],
+   "check": "Consulte o documento original para mais detalhes."
+  },
+  "ru": {
+   "title": "Опубликован MDCG 2026-7: отчёт об оценке технической документации и оценка PSUR для Eudamed (MDR)",
+   "sum": "26 ноября 2026 года Генеральный директорат по здравоохранению и безопасности пищевых продуктов Европейской комиссии объявил о новом руководящем документе MDCG 2026-7, относящемся к MDR.",
+   "points": [
+    "Документ называется «Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)», имеет номер MDCG 2026-7 и датирован ноябрём 2026 года. Документ одобрен Координационной группой по медицинским изделиям (MDCG).",
+    "В руководстве описан минимальный набор элементов, которые должны быть отражены в отчётах об оценке технической документации (TDAR), составляемых уполномоченными органами (NB) и предоставляемых производителю.",
+    "Сфера применения — оценка уполномоченным органом технической документации производителя, составленной в соответствии с Приложениями II и III MDR; она охватывает процедуры оценки соответствия по Приложению IX, разделы 4 и 5, и Приложению X, раздел 3, а также выборочную оценку изделий классов IIa/IIb (Приложение IX, разделы 2.3 и 3.5; Приложение XI(A), раздел 10).",
+    "В Приложении содержится шаблон оценки PSUR для случаев, когда уполномоченные органы загружают свою оценку в Eudamed в виде вложения, а также приведено содержание оценки PSUR уполномоченным органом согласно статье 86(2) MDR."
+   ],
+   "check": "Подробности см. в оригинальном документе."
+  },
+  "fr": {
+   "title": "Publication du MDCG 2026-7 : rapport d'évaluation de la documentation technique et évaluation des PSUR pour Eudamed (MDR)",
+   "sum": "Le 26 novembre 2026, la direction générale de la santé et de la sécurité alimentaire de la Commission européenne a annoncé le MDCG 2026-7, un nouveau document d'orientation relatif au MDR.",
+   "points": [
+    "Le document s'intitule « Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR) », porte le numéro MDCG 2026-7 et est daté de novembre 2026. Il a été approuvé par le Groupe de coordination en matière de dispositifs médicaux (MDCG).",
+    "Le guide décrit l'ensemble minimal d'éléments à consigner dans les rapports d'évaluation de la documentation technique (TDAR) rédigés par les organismes notifiés (NB) et remis au fabricant.",
+    "Son champ d'application est l'évaluation par l'organisme notifié de la documentation technique du fabricant établie conformément aux annexes II et III du MDR ; il couvre les procédures d'évaluation de la conformité de l'annexe IX, sections 4 et 5, et de l'annexe X, section 3, ainsi que les évaluations par échantillonnage des dispositifs de classe IIa/IIb (annexe IX, sections 2.3 et 3.5 ; annexe XI(A), section 10).",
+    "L'appendice contient un modèle d'évaluation des PSUR pour les cas où les organismes notifiés téléversent leur évaluation en pièce jointe dans Eudamed, et fournit aussi le contenu de l'évaluation des PSUR par l'organisme notifié conformément à l'article 86, paragraphe 2, du MDR."
+   ],
+   "check": "Consultez le document original pour plus de détails."
+  },
+  "de": {
+   "title": "MDCG 2026-7 veröffentlicht: Bewertungsbericht zur technischen Dokumentation und PSUR-Bewertung für Eudamed (MDR)",
+   "sum": "Am 26. November 2026 hat die Generaldirektion Gesundheit und Lebensmittelsicherheit der Europäischen Kommission das neue Leitliniendokument MDCG 2026-7 zur MDR bekannt gegeben.",
+   "points": [
+    "Das Dokument trägt den Titel „Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)“, die Nummer MDCG 2026-7 und ist auf November 2026 datiert. Es wurde von der Koordinierungsgruppe Medizinprodukte (MDCG) gebilligt.",
+    "Der Leitfaden beschreibt die Mindestelemente, die in den von Benannten Stellen (NB) erstellten und dem Hersteller übermittelten Bewertungsberichten zur technischen Dokumentation (TDAR) zu dokumentieren sind.",
+    "Der Anwendungsbereich ist die Bewertung der nach MDR-Anhängen II und III erstellten technischen Dokumentation des Herstellers durch die Benannte Stelle; er umfasst die Konformitätsbewertungsverfahren nach Anhang IX Abschnitte 4 und 5 sowie Anhang X Abschnitt 3 und Stichprobenbewertungen von Produkten der Klassen IIa/IIb (Anhang IX Abschnitte 2.3 und 3.5; Anhang XI(A) Abschnitt 10).",
+    "Der Anhang enthält eine Vorlage zur PSUR-Bewertung für Fälle, in denen Benannte Stellen ihre Bewertung als Anlage in Eudamed hochladen, und enthält außerdem den Inhalt der PSUR-Bewertung der Benannten Stelle nach Artikel 86 Absatz 2 der MDR."
+   ],
+   "check": "Details sind dem Originaldokument zu entnehmen."
+  },
+  "src": [
+   [
+    "유럽집행위원회 보건식품안전총국 (MDCG 2026-7)",
+    "European Commission, DG Health and Food Safety (MDCG 2026-7)",
+    "https://health.ec.europa.eu/document/download/311ef51e-b9bf-4cea-9f20-2c1d58cae6d9_en?filename=mdcg_2026-7_en.pdf",
+    {
+     "zh": "欧盟委员会卫生与食品安全总司(MDCG 2026-7)",
+     "ja": "欧州委員会 保健・食品安全総局(MDCG 2026-7)",
+     "es": "Comisión Europea, DG de Salud y Seguridad Alimentaria (MDCG 2026-7)",
+     "pt": "Comissão Europeia, DG da Saúde e da Segurança Alimentar (MDCG 2026-7)",
+     "ru": "Европейская комиссия, ГД по здравоохранению и безопасности пищевых продуктов (MDCG 2026-7)",
+     "fr": "Commission européenne, DG Santé et sécurité alimentaire (MDCG 2026-7)",
+     "de": "Europäische Kommission, GD Gesundheit und Lebensmittelsicherheit (MDCG 2026-7)"
+    }
+   ]
+  ]
  }
 ]
