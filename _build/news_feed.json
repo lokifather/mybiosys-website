@@ -6907,5 +6907,126 @@
     }
    ]
   ]
+ },
+ {
+  "slug": "us-fda-adamts13-activity-test-system-class-ii-final-order",
+  "date": "2026-12-21",
+  "region": "us",
+  "svc": "qms",
+  "ko": {
+   "title": "FDA, ADAMTS13 활성 검사 시스템을 2등급으로 분류하는 최종 명령 연방관보 게재",
+   "sum": "미국 FDA가 2026년 12월 21일 연방관보에 ADAMTS13 활성 검사 시스템을 2등급(특별관리)으로 분류하는 최종 명령을 게재했습니다.",
+   "points": [
+    "문서는 21 CFR Part 864에 제864.7297항을 추가하며, 연방관보 91 FR 83968, 문서 번호 2026-25943, 서류철 번호 FDA-2026-N-14788입니다.",
+    "대상 기기는 혈전성 미세혈관병증 평가 대상 환자의 혈액에서 ADAMTS13 활성을 검출하는 체외진단기기이며, 혈전성 혈소판감소성 자반증(TTP)의 진단 및 관리를 보조합니다.",
+    "FDA는 2024년 2월 28일 Technozym ADAMTS13 Activity 기기에 대한 De Novo 요청(2023년 4월 6일 접수)에 따라 분류 명령을 발행했습니다.",
+    "특별관리 항목은 설계 검증 및 유효성 확인(임상 성능, 간섭, 정밀도)과 지정된 제한 문구를 포함한 표시사항이며, 이 유형의 기기는 510(k) 제출 대상입니다. 시행일은 2026년 12월 21일입니다."
+   ],
+   "check": "세부 내용은 원문에서 확인하세요."
+  },
+  "en": {
+   "title": "FDA publishes final order in the Federal Register classifying the ADAMTS13 activity test system as class II",
+   "sum": "On 21 December 2026 the US FDA published in the Federal Register a final order classifying the ADAMTS13 activity test system into class II (special controls).",
+   "points": [
+    "The document adds 21 CFR 864.7297 to 21 CFR Part 864 (91 FR 83968, Document No. 2026-25943, Docket No. FDA-2026-N-14788).",
+    "The device is an in vitro diagnostic that detects ADAMTS13 activity in blood from patients being evaluated for thrombotic microangiopathy, and aids in diagnosing and managing thrombotic thrombocytopenic purpura (TTP).",
+    "FDA issued the classification order on 28 February 2024 in response to a De Novo request received on 6 April 2023 for the Technozym ADAMTS13 Activity device.",
+    "The special controls are design verification and validation (clinical performance, interference and precision) and labeling with specified limiting statements; devices of this type require a 510(k) submission. The effective date is 21 December 2026."
+   ],
+   "check": "Check the original document for details."
+  },
+  "zh": {
+   "title": "FDA在联邦公报发布将ADAMTS13活性检测系统分类为II类的最终命令",
+   "sum": "2026年12月21日,美国FDA在联邦公报发布最终命令,将ADAMTS13活性检测系统分类为II类(特殊控制)。",
+   "points": [
+    "该文件在21 CFR Part 864中新增第864.7297节(91 FR 83968,文件编号2026-25943,案卷编号FDA-2026-N-14788)。",
+    "该器械为体外诊断器械,用于检测正在接受血栓性微血管病评估的患者血液中的ADAMTS13活性,辅助诊断和管理血栓性血小板减少性紫癜(TTP)。",
+    "FDA于2024年2月28日针对Technozym ADAMTS13 Activity器械的De Novo申请(2023年4月6日收到)发布了分类命令。",
+    "特殊控制包括设计验证与确认(临床性能、干扰和精密度)以及带有指定限制性声明的标签;此类器械需提交510(k)。生效日期为2026年12月21日。"
+   ],
+   "check": "详细内容请查阅原文。"
+  },
+  "ja": {
+   "title": "FDA、ADAMTS13活性検査システムをクラスIIに分類する最終命令を連邦官報に掲載",
+   "sum": "2026年12月21日、米国FDAはADAMTS13活性検査システムをクラスII(特別管理)に分類する最終命令を連邦官報に掲載しました。",
+   "points": [
+    "本文書は21 CFR Part 864に第864.7297条を追加します(91 FR 83968、文書番号2026-25943、docket番号FDA-2026-N-14788)。",
+    "対象機器は、血栓性微小血管症の評価を受けている患者の血液中のADAMTS13活性を検出する体外診断用機器で、血栓性血小板減少性紫斑病(TTP)の診断および管理を補助します。",
+    "FDAは、Technozym ADAMTS13 Activity機器に対するDe Novo申請(2023年4月6日受領)を受けて、2024年2月28日に分類命令を発行しました。",
+    "特別管理は、設計検証およびバリデーション(臨床性能、干渉、精度)と、指定された制限表示を含む表示です。この種の機器は510(k)の提出が必要です。施行日は2026年12月21日です。"
+   ],
+   "check": "詳細は原文をご確認ください。"
+  },
+  "es": {
+   "title": "La FDA publica en el Federal Register una orden final que clasifica el sistema de prueba de actividad de ADAMTS13 como clase II",
+   "sum": "El 21 de diciembre de 2026 la FDA de EE. UU. publicó en el Federal Register una orden final que clasifica el sistema de prueba de actividad de ADAMTS13 en la clase II (controles especiales).",
+   "points": [
+    "El documento añade el 21 CFR 864.7297 al 21 CFR Part 864 (91 FR 83968, documento n.º 2026-25943, expediente FDA-2026-N-14788).",
+    "El producto es un dispositivo de diagnóstico in vitro que detecta la actividad de ADAMTS13 en sangre de pacientes evaluados por microangiopatía trombótica y ayuda al diagnóstico y manejo de la púrpura trombocitopénica trombótica (PTT).",
+    "La FDA emitió la orden de clasificación el 28 de febrero de 2024 en respuesta a una solicitud De Novo recibida el 6 de abril de 2023 para el dispositivo Technozym ADAMTS13 Activity.",
+    "Los controles especiales son la verificación y validación del diseño (rendimiento clínico, interferencia y precisión) y un etiquetado con declaraciones limitantes especificadas; este tipo de dispositivos requiere una notificación 510(k). La fecha de entrada en vigor es el 21 de diciembre de 2026."
+   ],
+   "check": "Consulte el documento original para más detalles."
+  },
+  "pt": {
+   "title": "A FDA publica no Federal Register uma ordem final que classifica o sistema de teste de atividade da ADAMTS13 como classe II",
+   "sum": "Em 21 de dezembro de 2026, a FDA dos EUA publicou no Federal Register uma ordem final que classifica o sistema de teste de atividade da ADAMTS13 na classe II (controlos especiais).",
+   "points": [
+    "O documento acrescenta o 21 CFR 864.7297 ao 21 CFR Part 864 (91 FR 83968, documento n.º 2026-25943, processo FDA-2026-N-14788).",
+    "O dispositivo é um dispositivo de diagnóstico in vitro que deteta a atividade da ADAMTS13 no sangue de doentes avaliados para microangiopatia trombótica e auxilia o diagnóstico e a gestão da púrpura trombocitopénica trombótica (PTT).",
+    "A FDA emitiu a ordem de classificação em 28 de fevereiro de 2024, em resposta a um pedido De Novo recebido em 6 de abril de 2023 para o dispositivo Technozym ADAMTS13 Activity.",
+    "Os controlos especiais são a verificação e validação do projeto (desempenho clínico, interferência e precisão) e a rotulagem com declarações limitativas especificadas; este tipo de dispositivo requer a apresentação de um 510(k). A data de entrada em vigor é 21 de dezembro de 2026."
+   ],
+   "check": "Consulte o documento original para mais detalhes."
+  },
+  "ru": {
+   "title": "FDA опубликовало в Federal Register окончательный приказ о классификации системы для определения активности ADAMTS13 как класса II",
+   "sum": "21 декабря 2026 года FDA США опубликовало в Federal Register окончательный приказ, относящий систему для определения активности ADAMTS13 к классу II (особые меры контроля).",
+   "points": [
+    "Документ добавляет 21 CFR 864.7297 в 21 CFR Part 864 (91 FR 83968, документ № 2026-25943, досье FDA-2026-N-14788).",
+    "Изделие представляет собой диагностическое изделие in vitro, определяющее активность ADAMTS13 в крови пациентов, обследуемых на тромботическую микроангиопатию, и помогающее в диагностике и ведении тромботической тромбоцитопенической пурпуры (ТТП).",
+    "FDA издало приказ о классификации 28 февраля 2024 года в ответ на запрос De Novo, полученный 6 апреля 2023 года, в отношении изделия Technozym ADAMTS13 Activity.",
+    "Особые меры контроля: верификация и валидация конструкции (клиническая эффективность, интерференция и прецизионность) и маркировка с указанными ограничительными заявлениями; для изделий этого типа требуется уведомление 510(k). Дата вступления в силу — 21 декабря 2026 года."
+   ],
+   "check": "Подробности см. в оригинальном документе."
+  },
+  "fr": {
+   "title": "La FDA publie au Federal Register une ordonnance finale classant le système d'essai d'activité de l'ADAMTS13 en classe II",
+   "sum": "Le 21 décembre 2026, la FDA américaine a publié au Federal Register une ordonnance finale classant le système d'essai d'activité de l'ADAMTS13 en classe II (contrôles spéciaux).",
+   "points": [
+    "Le document ajoute le 21 CFR 864.7297 au 21 CFR Part 864 (91 FR 83968, document n° 2026-25943, dossier FDA-2026-N-14788).",
+    "Le dispositif est un dispositif de diagnostic in vitro qui détecte l'activité de l'ADAMTS13 dans le sang de patients évalués pour une microangiopathie thrombotique et aide au diagnostic et à la prise en charge du purpura thrombotique thrombocytopénique (PTT).",
+    "La FDA a émis l'ordonnance de classification le 28 février 2024 en réponse à une demande De Novo reçue le 6 avril 2023 pour le dispositif Technozym ADAMTS13 Activity.",
+    "Les contrôles spéciaux sont la vérification et la validation de la conception (performance clinique, interférence et précision) et l'étiquetage comportant des mentions limitatives spécifiées ; ce type de dispositif nécessite une notification 510(k). La date d'entrée en vigueur est le 21 décembre 2026."
+   ],
+   "check": "Consultez le document original pour plus de détails."
+  },
+  "de": {
+   "title": "FDA veröffentlicht im Federal Register eine endgültige Anordnung zur Einstufung des ADAMTS13-Aktivitätstestsystems in Klasse II",
+   "sum": "Am 21. Dezember 2026 hat die US-amerikanische FDA im Federal Register eine endgültige Anordnung veröffentlicht, die das ADAMTS13-Aktivitätstestsystem in Klasse II (besondere Kontrollen) einstuft.",
+   "points": [
+    "Das Dokument fügt 21 CFR 864.7297 zu 21 CFR Part 864 hinzu (91 FR 83968, Dokument-Nr. 2026-25943, Docket FDA-2026-N-14788).",
+    "Das Produkt ist ein In-vitro-Diagnostikum, das die ADAMTS13-Aktivität im Blut von Patienten mit Abklärung auf thrombotische Mikroangiopathie nachweist und bei der Diagnose und Behandlung der thrombotisch-thrombozytopenischen Purpura (TTP) unterstützt.",
+    "Die FDA erließ die Einstufungsanordnung am 28. Februar 2024 auf einen am 6. April 2023 eingegangenen De-Novo-Antrag für das Produkt Technozym ADAMTS13 Activity.",
+    "Die besonderen Kontrollen sind Design-Verifizierung und -Validierung (klinische Leistung, Interferenz und Präzision) sowie eine Kennzeichnung mit festgelegten einschränkenden Aussagen; für Produkte dieser Art ist eine 510(k)-Einreichung erforderlich. Das Inkrafttreten ist der 21. Dezember 2026."
+   ],
+   "check": "Einzelheiten bitte dem Originaldokument entnehmen."
+  },
+  "src": [
+   [
+    "미국 FDA 연방관보 (문서 번호 2026-25943)",
+    "US FDA, Federal Register (Document No. 2026-25943)",
+    "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+    {
+     "zh": "美国FDA 联邦公报(文件编号2026-25943)",
+     "ja": "米国FDA 連邦官報(文書番号2026-25943)",
+     "es": "FDA de EE. UU., Federal Register (documento n.º 2026-25943)",
+     "pt": "FDA dos EUA, Federal Register (documento n.º 2026-25943)",
+     "ru": "FDA США, Federal Register (документ № 2026-25943)",
+     "fr": "FDA américaine, Federal Register (document n° 2026-25943)",
+     "de": "US-FDA, Federal Register (Dokument-Nr. 2026-25943)"
+    }
+   ]
+  ]
  }
 ]
