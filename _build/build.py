@@ -94,7 +94,7 @@ STD_EN["GSPR 체크리스트"] = _GSPR["en"]; i18n_zh.STD["GSPR 체크리스트"
 for _m in NEWLANG: _m.STD["GSPR 체크리스트"] = _GSPR[_m.LANG]
 STD_EN.update(STD_EXTRA["en"]); i18n_zh.STD.update(STD_EXTRA["zh"]); i18n_ja.STD.update(STD_EXTRA["ja"])
 STDMAP = {"en": STD_EN, "zh": i18n_zh.STD, "ja": i18n_ja.STD, **{_m.LANG: _m.STD for _m in NEWLANG}}
-GA_ID = ""  # Google Analytics 4 측정 ID (예: "G-XXXXXXXXXX"). 비워 두면 분석 코드가 삽입되지 않는다.
+GA_ID = "G-0ZSYQPD4N1"  # Google Analytics 4 측정 ID (예: "G-XXXXXXXXXX"). 비워 두면 분석 코드가 삽입되지 않는다.
 
 def ga_snippet():
     if not GA_ID:
@@ -456,9 +456,25 @@ def news_page(lang):
 <p class="muted note">{t["news_note"]}</p></div>'''
     page(c, t["ins_page_title"], t["ins_page_desc"], body)
 
+GA_PRIVACY = {
+ "ko": ("8. 방문 통계 도구", "회사는 웹사이트 이용 현황을 파악하기 위해 Google Analytics를 사용합니다. 이 과정에서 쿠키와 방문 페이지, 접속 환경 등 이용 정보가 Google에 전송되어 처리될 수 있으며, 이름·이메일 등 문의 내용은 전송되지 않습니다. 브라우저 설정에서 쿠키를 차단하거나 Google이 제공하는 차단 도구를 설치해 수집을 거부할 수 있습니다."),
+ "en": ("8. Visit statistics tool", "The Company uses Google Analytics to understand how the website is used. Cookies and usage information such as pages visited and browsing environment may be sent to and processed by Google; the name, email and message you enter in the contact form are not sent. You can refuse collection by blocking cookies in your browser settings or by installing the opt-out tool provided by Google."),
+ "zh": ("8. 访问统计工具", "公司使用Google Analytics了解网站的使用情况。Cookie以及访问页面、浏览环境等使用信息可能会被发送至Google并由其处理;您在咨询表单中填写的姓名、电子邮件和咨询内容不会被发送。您可以通过浏览器设置阻止Cookie,或安装Google提供的退出工具来拒绝收集。"),
+ "ja": ("8. アクセス解析ツール", "当社はウェブサイトの利用状況を把握するためにGoogle Analyticsを使用しています。Cookieや閲覧ページ、閲覧環境などの利用情報がGoogleに送信され、処理される場合があります。お問い合わせフォームに入力されたお名前、メールアドレス、お問い合わせ内容は送信されません。ブラウザの設定でCookieを無効にするか、Googleが提供するオプトアウトツールを導入することで、収集を拒否できます。"),
+ "es": ("8. Herramienta de estadísticas de visitas", "La Empresa utiliza Google Analytics para conocer el uso del sitio web. Las cookies y la información de uso, como las páginas visitadas y el entorno de navegación, pueden enviarse a Google y ser tratadas por este; el nombre, el correo electrónico y el mensaje que introduzca en el formulario de contacto no se envían. Puede rechazar la recopilación bloqueando las cookies en la configuración del navegador o instalando la herramienta de exclusión que ofrece Google."),
+ "pt": ("8. Ferramenta de estatísticas de visitas", "A Empresa utiliza o Google Analytics para conhecer a utilização do sítio Web. Os cookies e as informações de utilização, como as páginas visitadas e o ambiente de navegação, podem ser enviados à Google e por esta tratados; o nome, o e-mail e a mensagem que introduzir no formulário de contacto não são enviados. Pode recusar a recolha bloqueando os cookies nas definições do navegador ou instalando a ferramenta de exclusão disponibilizada pela Google."),
+ "ru": ("8. Инструмент статистики посещений", "Компания использует Google Analytics, чтобы понимать, как используется сайт. Файлы cookie и сведения об использовании, такие как посещённые страницы и среда просмотра, могут передаваться в Google и обрабатываться им; имя, адрес электронной почты и текст сообщения, введённые в форме обращения, не передаются. Вы можете отказаться от сбора, заблокировав cookie в настройках браузера или установив инструмент отказа, предоставляемый Google."),
+ "fr": ("8. Outil de statistiques de visite", "La Société utilise Google Analytics pour comprendre l'utilisation du site Web. Les cookies et les informations d'utilisation, telles que les pages consultées et l'environnement de navigation, peuvent être transmis à Google et traités par celui-ci ; le nom, l'adresse e-mail et le message saisis dans le formulaire de contact ne sont pas transmis. Vous pouvez refuser cette collecte en bloquant les cookies dans les paramètres de votre navigateur ou en installant l'outil de désactivation proposé par Google."),
+ "de": ("8. Tool zur Besuchsstatistik", "Das Unternehmen verwendet Google Analytics, um die Nutzung der Website zu verstehen. Cookies und Nutzungsinformationen wie besuchte Seiten und Browserumgebung können an Google übermittelt und dort verarbeitet werden; Name, E-Mail-Adresse und Nachricht aus dem Kontaktformular werden nicht übermittelt. Sie können die Erfassung ablehnen, indem Sie Cookies in den Browsereinstellungen blockieren oder das von Google bereitgestellte Deaktivierungs-Add-on installieren."),
+}
+
 def privacy(lang):
     c = Ctx(lang, "privacy.html"); d = PRIVACY[lang]
-    inner = blocks(d["body"]).replace("{email}", f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
+    body_items = list(d["body"])
+    if GA_ID:
+        h, tx = GA_PRIVACY[lang]
+        body_items[-1:-1] = [("h2", h), ("p", tx)]
+    inner = blocks(body_items).replace("{email}", f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
     body = f'<div class="wrap"><div class="page-head"><h1 style="font-size:clamp(2rem,4.5vw,3.4rem)">{d["title"]}</h1></div><div class="legal">{inner}</div></div>'
     page(c, f'{d["title"]} | mybiosys', d["title"], body)
 
