@@ -92,6 +92,7 @@
         topic: form.elements.topic.options[form.elements.topic.selectedIndex].text,
         message: form.elements.message.value.trim()
       };
+      if (window.gtag) gtag('event', 'form_submit_attempt', { topic: d.topic });
       var endpoint = form.getAttribute('data-endpoint');
       if (endpoint) {
         say(form.getAttribute('data-msg-sending'), '');
@@ -110,6 +111,7 @@
         }).then(function (res) {
           if (!res || res.success === false) throw new Error('bad');
           form.reset();
+          if (window.gtag) gtag('event', 'generate_lead', { method: 'web_form', topic: d.topic });
           say(form.getAttribute('data-msg-ok'), 'ok');
         }).catch(function () { say(form.getAttribute('data-msg-err'), 'err'); });
       } else {
@@ -136,3 +138,9 @@
     });
   });
 })();
+
+// Analytics events: email / phone link clicks
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="mailto:"], a[href^="tel:"]');
+  if (a && window.gtag) gtag('event', 'contact_click', { type: a.getAttribute('href').split(':')[0] });
+});

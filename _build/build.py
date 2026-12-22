@@ -94,6 +94,16 @@ STD_EN["GSPR 체크리스트"] = _GSPR["en"]; i18n_zh.STD["GSPR 체크리스트"
 for _m in NEWLANG: _m.STD["GSPR 체크리스트"] = _GSPR[_m.LANG]
 STD_EN.update(STD_EXTRA["en"]); i18n_zh.STD.update(STD_EXTRA["zh"]); i18n_ja.STD.update(STD_EXTRA["ja"])
 STDMAP = {"en": STD_EN, "zh": i18n_zh.STD, "ja": i18n_ja.STD, **{_m.LANG: _m.STD for _m in NEWLANG}}
+GA_ID = ""  # Google Analytics 4 측정 ID (예: "G-XXXXXXXXXX"). 비워 두면 분석 코드가 삽입되지 않는다.
+
+def ga_snippet():
+    if not GA_ID:
+        return ""
+    return ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
+            '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+            'gtag("js",new Date());gtag("config","%s");</script>' % (GA_ID, GA_ID))
+
+
 def std_for(sv, lang):
     return [STDMAP.get(lang, {}).get(x, x) for x in sv["std"]]
 
@@ -215,6 +225,7 @@ def page(c, title, desc, body, schema=None):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5/700.css">
 <link rel="stylesheet" href="{c.asset("css/style.css")}?v={ASSET_V["css"]}">
 {sch}
+{ga_snippet()}
 </head>
 <body class="{"home" if c.logical == "index.html" else "inner"}">
 {header(c)}
