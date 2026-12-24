@@ -3,6 +3,7 @@ import importlib
 import i18n_src, os, json, posixpath, html, re
 from content import *
 from news import *
+import kr_guide
 
 OUT = os.environ.get("SITE_OUT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 esc = html.escape
@@ -43,6 +44,7 @@ UI["en"]["h1"] = "We design medical device compliance as [[one system]]"
 for _m, _hl in ((i18n_zh, "一个完整体系"), (i18n_ja, "ひとつの体系")):
     UI[_m.LANG] = dict(_m.UI)
 for _m in NEWLANG: UI[_m.LANG] = dict(_m.UI)
+for _lg in kr_guide.KG_UI: UI[_lg]["nav_kr"] = kr_guide.KG_UI[_lg]["nav"]
 UI["zh"]["hero_tag"] = "医疗器械法规咨询"; UI["ja"]["hero_tag"] = "医療機器規制コンサルティング"
 UI["zh"]["h1"] = "把医疗器械法规合规设计成[[一个完整体系]]"
 UI["ja"]["h1"] = "医療機器の規制対応を、[[ひとつの体系]]として設計します"
@@ -163,6 +165,7 @@ def header(c):
 <nav class="nav" id="nav" aria-label="main">
 <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">{t["nav_services"]}</button><ul class="dd-menu">{menu}</ul></div>
 <a href="{c.link("news.html")}"{cur("news.html")}>{t["nav_insights"]}</a>
+<a href="{c.link("kr-guide.html")}"{" aria-current=page" if c.logical.startswith("kr-guide") else ""}>{t["nav_kr"]}</a>
 <a href="{c.link("index.html", "#contact")}">{t["nav_contact"]}</a>
 </nav>
 <a class="pill fill cta-pill" href="{c.link("index.html", "#contact")}">{t["cta_contact"]}</a>
@@ -181,7 +184,7 @@ def footer(c):
 <div class="cols">
 <div><a class="logo" href="{c.link("index.html")}">{logo_svg()}<img class="wm" src="{c.asset("img/wordmark-white.png")}" alt="mybiosys" width="720" height="154"></a><p>{t["foot_about"]}</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>{t["foot_services"]}</h2><ul>{svc}</ul></div>
-<div><h2>{t["foot_info"]}</h2><ul><li><a href="{c.link("news.html")}">{t["nav_insights"]}</a></li><li><a href="{c.link("privacy.html")}">{t["privacy"]}</a></li>{li}</ul></div>
+<div><h2>{t["foot_info"]}</h2><ul><li><a href="{c.link("news.html")}">{t["nav_insights"]}</a></li><li><a href="{c.link("kr-guide.html")}">{t["nav_kr"]}</a></li><li><a href="{c.link("privacy.html")}">{t["privacy"]}</a></li>{li}</ul></div>
 </div>
 <p class="copy">© 2026 mybiosys</p>
 </div></footer>'''
@@ -456,6 +459,57 @@ def news_page(lang):
 <p class="muted note">{t["news_note"]}</p></div>'''
     page(c, t["ins_page_title"], t["ins_page_desc"], body)
 
+
+def kg_block(lang, b):
+    k = b[0]
+    if k == "p": return f"<p>{esc(b[1][lang])}</p>"
+    if k == "ul": return '<ul class="bullets">' + "".join(f"<li>{esc(x[lang])}</li>" for x in b[1]) + "</ul>"
+    if k == "ol": return '<ol class="bullets">' + "".join(f"<li>{esc(x[lang])}</li>" for x in b[1]) + "</ol>"
+    if k == "table":
+        d = b[1]
+        head = "".join(f"<th scope=\"col\">{esc(x)}</th>" for x in d["head"][lang])
+        rows = "".join("<tr>" + "".join((f"<th scope=\"row\">{esc(x)}</th>" if i == 0 else f"<td>{esc(x)}</td>") for i, x in enumerate(r[lang])) + "</tr>" for r in d["rows"])
+        return f'<div class="tbl-wrap"><table class="kg-table"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+    return ""
+
+def kg_hub(lang):
+    c = Ctx(lang, "kr-guide.html"); t = c.t; u = kr_guide.KG_UI[lang]
+    items = "".join(f'<li class="news-item"><time datetime="{g["date"]}">{g["date"]}</time><div><h3><a href="{c.link("kr-guide/" + g["slug"] + ".html")}">{esc(g["title"][lang])}</a></h3><p>{esc(g["lead"][lang])}</p><p class="more-link"><a href="{c.link("kr-guide/" + g["slug"] + ".html")}">{t["nd_more"]}</a></p></div></li>' for g in kr_guide.GUIDE)
+    body = f'''<div class="wrap"><div class="page-head"><h1>{u["hub_h"]}</h1><p class="lead">{u["hub_p"]}</p>
+<p class="muted" style="margin-top:12px;font-size:.92rem">{u["upd"]}: {kr_guide.KG_UPDATED}</p></div>
+<ul class="news">{items}</ul><p class="muted note">{u["note"]}</p></div>'''
+    page(c, u["hub_title"], u["hub_p"][:150], body)
+
+def kg_detail(lang, g):
+    c = Ctx(lang, f"kr-guide/{g['slug']}.html"); t = c.t; u = kr_guide.KG_UI[lang]
+    toc = "".join(f'<li><a href="#{sec["id"]}">{esc(sec["h"][lang])}</a></li>' for sec in g["sections"])
+    secs = "".join(f'<section id="{sec["id"]}"><h2>{esc(sec["h"][lang])}</h2>' + "".join(kg_block(lang, b) for b in sec["blocks"]) + "</section>" for sec in g["sections"])
+    def _sn(x):
+        k, e, uu = x[0], x[1], x[2]
+        if lang == "ko": return k
+        if lang == "en": return e
+        return (x[3] if len(x) > 3 else {}).get(lang) or e
+    srcs = "".join(f'<li><a href="{x[2]}" target="_blank" rel="noopener">{esc(_sn(x))}</a></li>' for x in g["src"])
+    s = next(x for x in SERVICES if x["slug"] == g["svc"])
+    ask = c.link("index.html") + f"?topic={g['svc']}#contact"
+    body = f'''<div class="wrap"><div class="page-head">
+<p class="crumb"><a href="{c.link("index.html")}">{t["crumb_home"]}</a> / <a href="{c.link("kr-guide.html")}">{u["nav"]}</a></p>
+<p class="meta"><time datetime="{g["date"]}">{u["upd"]}: {g["date"]}</time></p>
+<h1 class="nd-title">{esc(g["title"][lang])}</h1><p class="lead">{esc(g["lead"][lang])}</p></div>
+<div class="two"><div>
+<nav class="kg-toc" aria-label="{u["toc"]}"><h2>{u["toc"]}</h2><ol>{toc}</ol></nav>
+{secs}
+<p class="muted note">{u["note"]}</p>
+<p style="margin-top:28px"><a class="btn-ghost" href="{c.link("kr-guide.html")}">{u["back"]}</a></p></div>
+<aside><div class="aside-box"><h2>{u["src"]}</h2><ul class="srcs">{srcs}</ul>
+<p class="rel"><b>{t["nd_related"]}</b> <a href="{c.link("services/" + s["slug"] + ".html")}">{s[lang]["name"]}</a></p>
+<p class="rel">{u["checked"]}: {g["date"]}</p>
+<a class="btn lime" href="{ask}">{u["ask"]}</a></div></aside></div></div>'''
+    sch = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"][lang][:110], "description": g["lead"][lang][:150], "dateModified": g["date"],
+           "inLanguage": t["html_lang"], "mainEntityOfPage": "https://" + DOMAIN + "/" + c.cur,
+           "publisher": {"@type": "Organization", "name": "mybiosys", "url": f"https://{DOMAIN}/"}, "citation": [x[2] for x in g["src"]]}
+    page(c, f'{g["title"][lang]} | mybiosys', g["lead"][lang][:150], body, sch)
+
 GA_PRIVACY = {
  "ko": ("8. 방문 통계 도구", "회사는 웹사이트 이용 현황을 파악하기 위해 Google Analytics를 사용합니다. 이 과정에서 쿠키와 방문 페이지, 접속 환경 등 이용 정보가 Google에 전송되어 처리될 수 있으며, 이름·이메일 등 문의 내용은 전송되지 않습니다. 브라우저 설정에서 쿠키를 차단하거나 Google이 제공하는 차단 도구를 설치해 수집을 거부할 수 있습니다."),
  "en": ("8. Visit statistics tool", "The Company uses Google Analytics to understand how the website is used. Cookies and usage information such as pages visited and browsing environment may be sent to and processed by Google; the name, email and message you enter in the contact form are not sent. You can refuse collection by blocking cookies in your browser settings or by installing the opt-out tool provided by Google."),
@@ -498,7 +552,8 @@ def notfound():
     open(p, "w", encoding="utf-8").write(s)
 
 for lang in LANGS:
-    home(lang); news_page(lang); privacy(lang)
+    home(lang); news_page(lang); privacy(lang); kg_hub(lang)
+    for g in kr_guide.GUIDE: kg_detail(lang, g)
     for n in NEWS: news_detail(lang, n)
     for s in SERVICES: service(lang, s)
 notfound()
@@ -507,8 +562,9 @@ open(os.path.join(OUT, "favicon.svg"), "w").write(logo_svg("#1D2640", True))
 open(os.path.join(OUT, "CNAME"), "w").write(DOMAIN + "\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n")
-_pages = ["index.html", "news.html", "privacy.html"] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
+_pages = ["index.html", "news.html", "kr-guide.html", "privacy.html"] + [f"kr-guide/{g['slug']}.html" for g in kr_guide.GUIDE] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
 _mod = {f"news/{n['slug']}.html": n["date"] for n in NEWS}
+_mod.update({f"kr-guide/{g['slug']}.html": g["date"] for g in kr_guide.GUIDE}); _mod["kr-guide.html"] = kr_guide.KG_UPDATED
 _ent = []
 for lp in _pages:
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="https://{DOMAIN}/{out_path(lg, lp)}"/>' for lg in LANGS)

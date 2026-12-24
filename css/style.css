@@ -632,3 +632,19 @@ a:hover{color:var(--mintd)}
 /* region filter buttons: lavender only on hover */
 .chip:hover{background:#D9CFF3}
 .chip.on,.chip.on:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* 한국 규정 가이드 */
+.kg-toc{border:1px solid var(--rule);border-radius:10px;padding:18px 22px;margin:0 0 36px}
+.kg-toc h2{font-size:1.05rem!important;margin:0 0 10px!important}
+.kg-toc ol{margin:0;padding-left:1.3em;line-height:1.9}
+.two ol.bullets{padding-left:1.5em}
+.tbl-wrap{overflow-x:auto;margin:18px 0 24px}
+.kg-table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+.kg-table th,.kg-table td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top;line-height:1.6}
+.kg-table thead th{background:var(--navy);color:#fff;font-weight:600}
+.kg-table tbody th{font-weight:600;background:rgba(0,0,0,.03)}
+.two section[id]{scroll-margin-top:90px}
+.two section p{line-height:1.8}
+.two>div,.two>aside{min-width:0}
+.two ol.bullets{list-style:decimal}
+.two ol.bullets li::marker{content:normal}
