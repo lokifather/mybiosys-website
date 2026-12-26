@@ -334,3 +334,19 @@ GUIDE = [
  "src": [_S_EMEDI, _S_ENG, _S_PUB, _S_ACT, _S_REG],
 },
 ]
+
+# --- 2026-12-26: 3법 개요 페이지 추가, 의료기기법 페이지에 고시 개정 표시 추가 ---
+import kr_guide_acts
+GUIDE[0]["sections"][0]["blocks"][0][1].append(L(
+    "식약처 제개정고시등 목록에는 「의료기기 허가·신고·심사 등에 관한 규정」 일부개정고시 알림(제2026-91호)이 2026. 12. 22.자로 표시되어 있습니다.",
+    "The MFDS list of enacted and amended notifications shows a partial amendment notice (No. 2026-91) of the 'Regulation on Approval, Notification and Review of Medical Devices', dated 22 December 2026.",
+    "MFDS制定·修订公告列表显示,《医疗器械许可·申报·审评等相关规定》的部分修订公告通知(第2026-91号),日期为2026年12月22日。",
+    "MFDSの制定・改正告示の一覧には、「医療機器の許可・届出・審査等に関する規定」の一部改正告示の通知(第2026-91号)が2026年12月22日付で表示されています。",
+    "La lista de notificaciones promulgadas y modificadas del MFDS muestra un aviso de modificación parcial (n.º 2026-91) del «Reglamento sobre autorización, notificación y evaluación de productos sanitarios», con fecha 22 de diciembre de 2026.",
+    "A lista de notificações promulgadas e alteradas do MFDS apresenta um aviso de alteração parcial (n.º 2026-91) do «Regulamento sobre autorização, notificação e avaliação de dispositivos médicos», com data de 22 de dezembro de 2026.",
+    "В списке принятых и изменённых уведомлений MFDS значится извещение о частичном изменении (№ 2026-91) «Положения о разрешении, уведомлении и экспертизе медицинских изделий» от 22 декабря 2026 года.",
+    "La liste des notifications édictées et modifiées du MFDS mentionne un avis de modification partielle (n° 2026-91) du « Règlement relatif à l'autorisation, à la déclaration et à l'évaluation des dispositifs médicaux », daté du 22 décembre 2026.",
+    "Die Liste erlassener und geänderter Bekanntmachungen des MFDS verzeichnet eine Mitteilung über die Teiländerung (Nr. 2026-91) der „Vorschrift zu Zulassung, Anzeige und Prüfung von Medizinprodukten“ vom 22. Dezember 2026."))
+GUIDE[0]["src"].append(kr_guide_acts._S_NOTICE)
+GUIDE.insert(0, kr_guide_acts.PAGE)
+KG_UPDATED = "2026-12-26"
