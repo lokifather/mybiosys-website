@@ -472,16 +472,8 @@ def kg_block(lang, b):
         return f'<div class="tbl-wrap"><table class="kg-table"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
     return ""
 
-def kg_hub(lang):
-    c = Ctx(lang, "kr-guide.html"); t = c.t; u = kr_guide.KG_UI[lang]
-    items = "".join(f'<li class="news-item"><time datetime="{g["date"]}">{g["date"]}</time><div><h3><a href="{c.link("kr-guide/" + g["slug"] + ".html")}">{esc(g["title"][lang])}</a></h3><p>{esc(g["lead"][lang])}</p><p class="more-link"><a href="{c.link("kr-guide/" + g["slug"] + ".html")}">{t["nd_more"]}</a></p></div></li>' for g in kr_guide.GUIDE)
-    body = f'''<div class="wrap"><div class="page-head"><h1>{u["hub_h"]}</h1><p class="lead">{u["hub_p"]}</p>
-<p class="muted" style="margin-top:12px;font-size:.92rem">{u["upd"]}: {kr_guide.KG_UPDATED}</p></div>
-<ul class="news">{items}</ul><p class="muted note">{u["note"]}</p></div>'''
-    page(c, u["hub_title"], u["hub_p"][:150], body)
-
 def kg_detail(lang, g):
-    c = Ctx(lang, f"kr-guide/{g['slug']}.html"); t = c.t; u = kr_guide.KG_UI[lang]
+    c = Ctx(lang, "kr-guide.html"); t = c.t; u = kr_guide.KG_UI[lang]
     toc = "".join(f'<li><a href="#{sec["id"]}">{esc(sec["h"][lang])}</a></li>' for sec in g["sections"])
     secs = "".join(f'<section id="{sec["id"]}"><h2>{esc(sec["h"][lang])}</h2>' + "".join(kg_block(lang, b) for b in sec["blocks"]) + "</section>" for sec in g["sections"])
     def _sn(x):
@@ -493,14 +485,14 @@ def kg_detail(lang, g):
     s = next(x for x in SERVICES if x["slug"] == g["svc"])
     ask = c.link("index.html") + f"?topic={g['svc']}#contact"
     body = f'''<div class="wrap"><div class="page-head">
-<p class="crumb"><a href="{c.link("index.html")}">{t["crumb_home"]}</a> / <a href="{c.link("kr-guide.html")}">{u["nav"]}</a></p>
+<p class="crumb"><a href="{c.link("index.html")}">{t["crumb_home"]}</a> / {u["nav"]}</p>
 <p class="meta"><time datetime="{g["date"]}">{u["upd"]}: {g["date"]}</time></p>
 <h1 class="nd-title">{esc(g["title"][lang])}</h1><p class="lead">{esc(g["lead"][lang])}</p></div>
 <div class="two"><div>
 <nav class="kg-toc" aria-label="{u["toc"]}"><h2>{u["toc"]}</h2><ol>{toc}</ol></nav>
 {secs}
 <p class="muted note">{u["note"]}</p>
-<p style="margin-top:28px"><a class="btn-ghost" href="{c.link("kr-guide.html")}">{u["back"]}</a></p></div>
+</div>
 <aside><div class="aside-box"><h2>{u["src"]}</h2><ul class="srcs">{srcs}</ul>
 <p class="rel"><b>{t["nd_related"]}</b> <a href="{c.link("services/" + s["slug"] + ".html")}">{s[lang]["name"]}</a></p>
 <p class="rel">{u["checked"]}: {g["date"]}</p>
@@ -552,8 +544,11 @@ def notfound():
     open(p, "w", encoding="utf-8").write(s)
 
 for lang in LANGS:
-    home(lang); news_page(lang); privacy(lang); kg_hub(lang)
+    home(lang); news_page(lang); privacy(lang)
     for g in kr_guide.GUIDE: kg_detail(lang, g)
+    for _old, _frag in (("approval-and-classification", "#framework"), ("three-acts", "")):
+        _d = os.path.join(OUT, out_path(lang, f"kr-guide/{_old}.html")); os.makedirs(os.path.dirname(_d), exist_ok=True)
+        open(_d, "w", encoding="utf-8").write(f'<!DOCTYPE html><html lang="{UI[lang]["html_lang"]}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://{DOMAIN}/{out_path(lang, "kr-guide.html")}"><meta http-equiv="refresh" content="0; url=../kr-guide.html{_frag}"><title>{UI[lang]["nav_kr"]}</title></head><body><a href="../kr-guide.html{_frag}">{UI[lang]["nav_kr"]}</a></body></html>')
     for n in NEWS: news_detail(lang, n)
     for s in SERVICES: service(lang, s)
 notfound()
@@ -562,9 +557,9 @@ open(os.path.join(OUT, "favicon.svg"), "w").write(logo_svg("#1D2640", True))
 open(os.path.join(OUT, "CNAME"), "w").write(DOMAIN + "\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n")
-_pages = ["index.html", "news.html", "kr-guide.html", "privacy.html"] + [f"kr-guide/{g['slug']}.html" for g in kr_guide.GUIDE] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
+_pages = ["index.html", "news.html", "kr-guide.html", "privacy.html"] + [f"services/{s['slug']}.html" for s in SERVICES] + [f"news/{n['slug']}.html" for n in NEWS]
 _mod = {f"news/{n['slug']}.html": n["date"] for n in NEWS}
-_mod.update({f"kr-guide/{g['slug']}.html": g["date"] for g in kr_guide.GUIDE}); _mod["kr-guide.html"] = kr_guide.KG_UPDATED
+_mod["kr-guide.html"] = kr_guide.KG_UPDATED
 _ent = []
 for lp in _pages:
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="https://{DOMAIN}/{out_path(lg, lp)}"/>' for lg in LANGS)

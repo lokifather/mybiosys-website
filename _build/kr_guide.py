@@ -348,5 +348,24 @@ GUIDE[0]["sections"][0]["blocks"][0][1].append(L(
     "La liste des notifications édictées et modifiées du MFDS mentionne un avis de modification partielle (n° 2026-91) du « Règlement relatif à l'autorisation, à la déclaration et à l'évaluation des dispositifs médicaux », daté du 22 décembre 2026.",
     "Die Liste erlassener und geänderter Bekanntmachungen des MFDS verzeichnet eine Mitteilung über die Teiländerung (Nr. 2026-91) der „Vorschrift zu Zulassung, Anzeige und Prüfung von Medizinprodukten“ vom 22. Dezember 2026."))
 GUIDE[0]["src"].append(kr_guide_acts._S_NOTICE)
-GUIDE.insert(0, kr_guide_acts.PAGE)
+# 한 페이지 구성: 3법 개요 + 의료기기법 인허가 절차·등급 분류를 하나로 합친다.
+_acts = kr_guide_acts.PAGE; _appr = GUIDE[0]
+_pre = [dict(sec, h=L(*[kr_guide_acts.NAME["md"][g] + " · " + sec["h"][g] for g in _ORDER])) for sec in _appr["sections"]]
+_asec = {sec["id"]: sec for sec in _acts["sections"]}
+_sections = [_asec["acts"], _asec["relation"], _asec["md"]] + _pre + [_asec["ivd"], _asec["dmp"]]
+_src, _seen = [], set()
+for _x in _acts["src"] + _appr["src"]:
+    if _x[2] not in _seen: _seen.add(_x[2]); _src.append(_x)
+GUIDE = [{"slug": "", "date": "2026-12-26", "svc": "license-holder",
+  "title": L(*[KG_UI[g]["hub_h"] for g in _ORDER]),
+  "lead": L("의료기기법, 체외진단의료기기법, 디지털의료제품법의 법 체계와 의료기기 인허가 절차·등급 분류를 식약처와 국가법령정보센터의 공식 자료에 적힌 대로 한 페이지에 정리했습니다.",
+            "The legal framework of the Medical Devices Act, the In Vitro Diagnostic Medical Devices Act and the Digital Medical Products Act, together with medical device approval procedures and classification, on one page as stated in official materials of MFDS and the Korea Law Information Center.",
+            "按MFDS和国家法令信息中心官方资料的记载,将《医疗器械法》《体外诊断医疗器械法》《数字医疗产品法》的法律体系以及医疗器械审批程序与分类整理在一页中。",
+            "医療機器法、体外診断用医療機器法、デジタル医療製品法の法体系と、医療機器の許可手続・等級分類を、MFDSと国家法令情報センターの公式資料の記載どおりに1ページに整理しました。",
+            "El marco legal de la Ley de Productos Sanitarios, la Ley de Productos Sanitarios para Diagnóstico In Vitro y la Ley de Productos Médicos Digitales, junto con los procedimientos de autorización y la clasificación de productos sanitarios, en una sola página, tal como constan en materiales oficiales del MFDS y del Centro de Información Legislativa de Corea.",
+            "O enquadramento legal da Lei dos Dispositivos Médicos, da Lei dos Dispositivos Médicos para Diagnóstico In Vitro e da Lei dos Produtos Médicos Digitais, juntamente com os procedimentos de autorização e a classificação de dispositivos médicos, numa só página, conforme constam de materiais oficiais do MFDS e do Centro de Informação Legislativa da Coreia.",
+            "Правовая основа Закона о медицинских изделиях, Закона о медицинских изделиях для диагностики in vitro и Закона о цифровых медицинских продуктах, а также процедуры разрешения и классификация медицинских изделий — на одной странице по официальным материалам MFDS и Корейского центра правовой информации.",
+            "Le cadre juridique de la loi sur les dispositifs médicaux, de la loi sur les dispositifs médicaux de diagnostic in vitro et de la loi sur les produits médicaux numériques, ainsi que les procédures d'autorisation et la classification des dispositifs médicaux, sur une seule page, tels qu'indiqués dans les documents officiels du MFDS et du Centre coréen d'information législative.",
+            "Rechtsrahmen des Medizinproduktegesetzes, des Gesetzes über In-vitro-Diagnostika und des Gesetzes über digitale medizinische Produkte sowie Zulassungsverfahren und Klassifizierung von Medizinprodukten auf einer Seite, wie in offiziellen Unterlagen des MFDS und des Korea Law Information Center angegeben."),
+  "sections": _sections, "src": _src}]
 KG_UPDATED = "2026-12-26"
