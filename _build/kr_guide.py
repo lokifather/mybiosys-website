@@ -356,7 +356,7 @@ _sections = [_asec["acts"], _asec["relation"], _asec["md"]] + _pre + [_asec["ivd
 _src, _seen = [], set()
 for _x in _acts["src"] + _appr["src"]:
     if _x[2] not in _seen: _seen.add(_x[2]); _src.append(_x)
-GUIDE = [{"slug": "", "date": "2026-12-26", "svc": "license-holder",
+GUIDE = [{"slug": "", "date": "2026-12-28", "svc": "license-holder",
   "title": L(*[KG_UI[g]["hub_h"] for g in _ORDER]),
   "lead": L("의료기기법, 체외진단의료기기법, 디지털의료제품법의 법 체계와 의료기기 인허가 절차·등급 분류를 식약처와 국가법령정보센터의 공식 자료에 적힌 대로 한 페이지에 정리했습니다.",
             "The legal framework of the Medical Devices Act, the In Vitro Diagnostic Medical Devices Act and the Digital Medical Products Act, together with medical device approval procedures and classification, on one page as stated in official materials of MFDS and the Korea Law Information Center.",
@@ -368,4 +368,4 @@ GUIDE = [{"slug": "", "date": "2026-12-26", "svc": "license-holder",
             "Le cadre juridique de la loi sur les dispositifs médicaux, de la loi sur les dispositifs médicaux de diagnostic in vitro et de la loi sur les produits médicaux numériques, ainsi que les procédures d'autorisation et la classification des dispositifs médicaux, sur une seule page, tels qu'indiqués dans les documents officiels du MFDS et du Centre coréen d'information législative.",
             "Rechtsrahmen des Medizinproduktegesetzes, des Gesetzes über In-vitro-Diagnostika und des Gesetzes über digitale medizinische Produkte sowie Zulassungsverfahren und Klassifizierung von Medizinprodukten auf einer Seite, wie in offiziellen Unterlagen des MFDS und des Korea Law Information Center angegeben."),
   "sections": _sections, "src": _src}]
-KG_UPDATED = "2026-12-26"
+KG_UPDATED = "2026-12-28"
