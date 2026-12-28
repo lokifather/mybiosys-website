@@ -369,3 +369,8 @@ GUIDE = [{"slug": "", "date": "2026-12-28", "svc": "license-holder",
             "Rechtsrahmen des Medizinproduktegesetzes, des Gesetzes über In-vitro-Diagnostika und des Gesetzes über digitale medizinische Produkte sowie Zulassungsverfahren und Klassifizierung von Medizinprodukten auf einer Seite, wie in offiziellen Unterlagen des MFDS und des Korea Law Information Center angegeben."),
   "sections": _sections, "src": _src}]
 KG_UPDATED = "2026-12-28"
+
+# 법령·고시 원문 검토 반영
+import kr_guide_rules
+kr_guide_rules.apply(GUIDE[0])
+KG_UPDATED = GUIDE[0]["date"] = "2026-12-28"
