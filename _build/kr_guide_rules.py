@@ -103,7 +103,7 @@ DMP_EXTRA = sec("dmp-detail","dmp", L("등급·심사·보안 고시","Classific
 # ── 고시 목록: (국문명, 영문명, 번호, 시행일) ──
 MD_N = [
 ("의료기기 품목 및 품목별 등급에 관한 규정","Device items and classes","2026-18","2026-03-09"),
-("의료기기 허가·신고·심사 등에 관한 규정","Approval, notification and review","2026-34","2026-04-28"),
+("의료기기 허가·신고·심사 등에 관한 규정","Approval, notification and review","2026-91","2026-12-22"),
 ("의료기기 제조 및 품질관리 기준","Manufacturing and quality management (GMP)","2026-46","2026-07-01"),
 ("의료기기 제조 및 품질관리 관련 기관 지정 등에 관한 규정","Designation of GMP-related bodies","2026-47","2026-07-01"),
 ("의료기기 기술문서심사기관 지정 및 운영 등에 관한 규정","Technical documentation review bodies","2026-53","2026-07-21"),
@@ -165,6 +165,16 @@ def _notices():
             out.append(R({g: (ko if g == "ko" else en) for g in _ORDER}, no, d))
         return ["table", {"head": L(["고시·훈령·예규","번호","시행일"],["Notice","No.","In force"],["公告","编号","施行日"],["告示","番号","施行日"],["Aviso","N.º","En vigor"],["Aviso","N.º","Em vigor"],["Уведомление","№","Действует с"],["Avis","N°","En vigueur"],["Bekanntmachung","Nr.","In Kraft"]), "rows": out}]
     blocks = [P(L("검토한 원문의 번호와 시행일입니다.","Numbers and effective dates as shown in the texts reviewed. Titles are unofficial English translations.","所审阅原文中的编号和施行日。名称为非官方英译。","確認した原文の番号と施行日です。名称は非公式の英訳です。","Números y fechas según los textos revisados. Títulos en traducción no oficial al inglés.","Números e datas conforme os textos analisados. Títulos em tradução não oficial para inglês.","Номера и даты по изученным текстам. Названия — неофициальный перевод на английский.","Numéros et dates d'après les textes examinés. Titres en traduction anglaise non officielle.","Nummern und Daten laut geprüften Texten. Titel als inoffizielle englische Übersetzung."))]
+    blocks.append(P(L(
+     "의료기기 허가·신고·심사 규정은 2026-12-22 제2026-91호로 개정되었습니다. 이 페이지의 해당 내용은 직전 제2026-34호 원문을 기준으로 합니다.",
+     "The medical device approval, notification and review regulation was amended on 22 December 2026 (No. 2026-91). The related content on this page is based on the text of the previous No. 2026-34.",
+     "医疗器械许可、申报、审评规定已于2026年12月22日修订(第2026-91号)。本页相关内容以此前的第2026-34号原文为依据。",
+     "医療機器の許可・申告・審査に関する規定は2026年12月22日に改正されました(第2026-91号)。本ページの該当内容は直前の第2026-34号の原文に基づきます。",
+     "El reglamento de autorización y evaluación se modificó el 22-12-2026 (n.º 2026-91). El contenido relacionado se basa en el texto anterior n.º 2026-34.",
+     "O regulamento de autorização e avaliação foi alterado em 22-12-2026 (n.º 2026-91). O conteúdo relacionado baseia-se no texto anterior n.º 2026-34.",
+     "Положение о разрешении и экспертизе изменено 22.12.2026 (№ 2026-91). Соответствующие сведения на странице основаны на предыдущей редакции № 2026-34.",
+     "Le règlement d'autorisation et d'examen a été modifié le 22 décembre 2026 (n° 2026-91). Le contenu correspondant repose sur le texte précédent n° 2026-34.",
+     "Die Zulassungs- und Prüfvorschrift wurde am 22.12.2026 geändert (Nr. 2026-91). Die betreffenden Angaben beruhen auf der vorherigen Fassung Nr. 2026-34.")))
     for law, rows in (("md", MD_N), ("ivd", IVD_N), ("dmp", DMP_N)):
         blocks += [P(NAME[law]), tbl(rows)]
     return {"id": "notices", "h": L("주요 고시 목록","List of key notices","主要公告目录","主な告示一覧","Lista de avisos principales","Lista dos principais avisos","Перечень основных уведомлений","Liste des principaux avis","Wichtige Bekanntmachungen"), "blocks": blocks}

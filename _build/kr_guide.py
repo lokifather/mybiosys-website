@@ -375,4 +375,4 @@ import kr_guide_rules
 kr_guide_rules.apply(GUIDE[0])
 import kr_guide_v2
 kr_guide_v2.apply(GUIDE[0])
-KG_UPDATED = GUIDE[0]["date"] = "2026-12-28"
+KG_UPDATED = GUIDE[0]["date"] = "2026-12-30"
